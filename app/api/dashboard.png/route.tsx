@@ -1,8 +1,10 @@
 import { ImageResponse } from "next/og";
 import { NextRequest } from "next/server";
 import { solarToLunar } from "@/lib/lunar";
-import { fetchWeather } from "@/lib/weather";
-import { fetchNotionTasks } from "@/lib/notion";
+import { fetchWeather, WeatherData } from "@/lib/weather";
+import { fetchNotionTasks, NotionTask } from "@/lib/notion";
+
+export const runtime = "edge";
 
 export async function GET(req: NextRequest) {
   try {
@@ -37,7 +39,7 @@ export async function GET(req: NextRequest) {
     const yearPct = (((vnTime.getTime() - startOfYear) / (endOfYear - startOfYear)) * 100).toFixed(1);
     const daysLeft = Math.ceil((endOfYear - vnTime.getTime()) / (1000 * 3600 * 24));
 
-    let weather = null;
+    let weather: WeatherData | null = null;
     if (showWeather) {
       try {
         weather = await fetchWeather(lat, lon);
@@ -46,7 +48,7 @@ export async function GET(req: NextRequest) {
       }
     }
 
-    let tasks = [];
+    let tasks: NotionTask[] = [];
     try {
       tasks = await fetchNotionTasks(undefined, undefined, filterMode, limit);
     } catch {
@@ -312,7 +314,6 @@ export async function GET(req: NextRequest) {
     );
   } catch (err: unknown) {
     const errorMsg = err instanceof Error ? err.message : String(err);
-    console.error("Dashboard render error:", errorMsg);
     return new Response(JSON.stringify({ error: errorMsg }), {
       status: 500,
       headers: { "Content-Type": "application/json" }
