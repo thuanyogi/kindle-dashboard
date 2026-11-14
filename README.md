@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📖 Kindle Dashboard Hub (Notion Tasks + E-Ink Preview)
 
-## Getting Started
+Hệ thống biến máy đọc sách **Kindle** thành màn hình để bàn thông minh, hiển thị:
+- **Việc cần làm từ Notion** (Database `Tasks`, phân loại theo Hôm nay, Next, Doing).
+- **Lịch Âm Việt Nam** (Ngày tháng âm, Can Chi năm/ngày theo thuật toán Hồ Ngọc Đức).
+- **Thời tiết & Chất lượng không khí (AQI)** thời gian thực (Open-Meteo API).
+- **Thanh tiến độ năm (%)** và đếm ngược số ngày còn lại trong năm.
+- **Tâm thế / Câu châm ngôn** truyền cảm hứng làm việc mỗi ngày.
+- **Trang web điều khiển (Control Center)**: Mở trên điện thoại/máy tính để tùy biến những gì muốn hiển thị và xem trước tức thì (WYSIWYG).
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 1. Triển khai lên Vercel (1 phút)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. Đẩy repo này lên tài khoản GitHub của bạn.
+2. Mở [vercel.com](https://vercel.com) → **Add New Project** → Chọn repo `kindle-dashboard`.
+3. Trong phần **Environment Variables**, thêm 2 biến:
+   - `NOTION_API_KEY`: Token tích hợp Notion của bạn (dạng `ntn_...` hoặc `secret_...` lấy từ [notion.so/profile/integrations](https://www.notion.so/profile/integrations)).
+   - `NOTION_DATABASE_ID`: `4537cb6a-2c98-4999-9137-9be0f221306a` (hoặc ID bảng Tasks của bạn).
+4. Bấm **Deploy**.
+   - Bạn sẽ nhận được đường link Web App: `https://your-app.vercel.app`
+   - Link xuất ảnh cho Kindle: `https://your-app.vercel.app/api/dashboard.png`
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+> *Lưu ý*: Nhớ vào trang Notion, mở bảng `Tasks` → Bấm `...` góc phải trên → **Add connection** → Chọn tên Integration bạn vừa tạo để cấp quyền đọc Task.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📱 2. Cài đặt lên Kindle (Chỉ làm 1 lần)
 
-To learn more about Next.js, take a look at the following resources:
+1. Mở file **`kindle/dashboard/config.sh`**:
+   - Sửa dòng `IMAGE_URL`:
+     ```bash
+     IMAGE_URL="https://your-app.vercel.app/api/dashboard.png"
+     ```
+   - Chu kỳ làm mới đã được đặt sẵn là **4 tiếng / lần** (`INTERVAL_MIN=240`) để tiết kiệm pin tối đa (dùng 2–3 tuần không cần sạc).
+2. Cắm Kindle vào máy tính qua cáp USB:
+   - Chép cả thư mục **`kindle/dashboard/`** vào **thư mục gốc ổ Kindle** (thành `Kindle/dashboard/`).
+   - Chép file **`kindle/documents/Dashboard.sh`** vào thư mục **`documents/`** của Kindle.
+3. Rút cáp USB. Trong Thư viện sách của Kindle sẽ xuất hiện "cuốn sách" **Dashboard Lich & Todo**.
+4. Bấm vào sách để kích hoạt Dashboard.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎮 3. Làm chủ & Tùy biến nội dung
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Tùy biến**: Truy cập vào trang web `https://your-app.vercel.app` để:
+  - Bật/tắt các module (Thời tiết, Lịch âm, Thanh tiến độ năm, Ghi chú tâm thế).
+  - Chọn lọc task theo chế độ: Việc hôm nay + Next, Chỉ việc Doing, hoặc Việc ưu tiên cao.
+  - Chọn khu vực thời tiết (TP.HCM, Hà Nội, Đà Nẵng).
+- **Chủ động cập nhật ngay lập tức (Nút Push)**:
+  - Khi bạn vừa chỉnh sửa trên Web hoặc vừa thêm task trên Notion, chỉ cần **bấm nút nguồn Kindle 1 lần (hoặc mở lại Dashboard trong Thư viện)**: Kindle sẽ thức dậy, bật Wi-Fi tải ảnh mới nhất về màn hình trong 5-10 giây rồi ngủ tiếp!
+- **Thoát về máy đọc sách bình thường**: Bấm nút nguồn 1 lần (nếu đang ở màn hình Dashboard).
