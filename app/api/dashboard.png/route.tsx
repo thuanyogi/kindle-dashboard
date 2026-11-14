@@ -89,7 +89,7 @@ export async function GET(req: NextRequest) {
               }}
             >
               <div style={{ display: "flex", flexDirection: "column" }}>
-                <div style={{ fontSize: "56px", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.1 }}>
+                <div style={{ display: "flex", fontSize: "56px", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.1 }}>
                   {dateStr}
                 </div>
                 <div
@@ -103,10 +103,11 @@ export async function GET(req: NextRequest) {
                     marginTop: "8px",
                   }}
                 >
-                  <span>{timeStr}</span>
+                  <span style={{ display: "flex" }}>{timeStr}</span>
                   {showLunar && (
                     <span
                       style={{
+                        display: "flex",
                         backgroundColor: "#111111",
                         color: "#f5f4ef",
                         padding: "2px 10px",
@@ -124,13 +125,16 @@ export async function GET(req: NextRequest) {
 
               {showWeather && weather && (
                 <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
-                  <div style={{ fontSize: "52px", fontWeight: 800, lineHeight: 1 }}>{weather.temp}°C</div>
-                  <div style={{ fontSize: "20px", fontWeight: 600, color: "#444444", marginTop: "6px" }}>
-                    {weather.desc} • {weather.tmin}°-{weather.tmax}°
+                  <div style={{ display: "flex", fontSize: "52px", fontWeight: 800, lineHeight: 1 }}>
+                    {`${weather.temp}°C`}
+                  </div>
+                  <div style={{ display: "flex", fontSize: "20px", fontWeight: 600, color: "#444444", marginTop: "6px" }}>
+                    {`${weather.desc} • ${weather.tmin}°-${weather.tmax}°`}
                   </div>
                   {weather.aqi && (
                     <div
                       style={{
+                        display: "flex",
                         border: "2px solid #111111",
                         borderRadius: "14px",
                         padding: "2px 12px",
@@ -139,7 +143,7 @@ export async function GET(req: NextRequest) {
                         marginTop: "6px",
                       }}
                     >
-                      AQI {weather.aqi} ({weather.aqiText})
+                      {`AQI ${weather.aqi} (${weather.aqiText})`}
                     </div>
                   )}
                 </div>
@@ -157,7 +161,9 @@ export async function GET(req: NextRequest) {
                   borderTop: "2px dashed #cccccc",
                 }}
               >
-                <div style={{ fontSize: "20px", fontWeight: 700, color: "#444444" }}>Năm {vnTime.getFullYear()}: {yearPct}%</div>
+                <div style={{ display: "flex", fontSize: "20px", fontWeight: 700, color: "#444444" }}>
+                  {`Năm ${vnTime.getFullYear()}: ${yearPct}%`}
+                </div>
                 <div
                   style={{
                     flex: 1,
@@ -167,9 +173,11 @@ export async function GET(req: NextRequest) {
                     padding: "2px",
                   }}
                 >
-                  <div style={{ width: `${yearPct}%`, height: "100%", backgroundColor: "#111111" }} />
+                  <div style={{ width: `${yearPct}%`, height: "100%", backgroundColor: "#111111", display: "flex" }} />
                 </div>
-                <div style={{ fontSize: "20px", fontWeight: 700, color: "#444444" }}>Còn {daysLeft} ngày</div>
+                <div style={{ display: "flex", fontSize: "20px", fontWeight: 700, color: "#444444" }}>
+                  {`Còn ${daysLeft} ngày`}
+                </div>
               </div>
             )}
           </div>
@@ -186,11 +194,12 @@ export async function GET(req: NextRequest) {
                 marginBottom: "20px",
               }}
             >
-              <div style={{ fontSize: "24px", fontWeight: 800, letterSpacing: "1.5px", textTransform: "uppercase" }}>
+              <div style={{ display: "flex", fontSize: "24px", fontWeight: 800, letterSpacing: "1.5px", textTransform: "uppercase" }}>
                 {title}
               </div>
               <div
                 style={{
+                  display: "flex",
                   fontSize: "18px",
                   fontWeight: 700,
                   border: "2px solid #555555",
@@ -198,7 +207,7 @@ export async function GET(req: NextRequest) {
                   borderRadius: "6px",
                 }}
               >
-                Notion Tasks ({tasks.length})
+                {`Notion Tasks (${tasks.length})`}
               </div>
             </div>
 
@@ -223,9 +232,10 @@ export async function GET(req: NextRequest) {
                         height: "26px",
                         border: "3px solid #111111",
                         borderRadius: "6px",
+                        display: "flex",
                       }}
                     />
-                    <div style={{ fontSize: "26px", fontWeight: 600, color: "#111111", lineHeight: 1.3 }}>
+                    <div style={{ display: "flex", fontSize: "26px", fontWeight: 600, color: "#111111", lineHeight: 1.3 }}>
                       {task.title}
                     </div>
                   </div>
@@ -233,6 +243,7 @@ export async function GET(req: NextRequest) {
                   {task.tag && (
                     <div
                       style={{
+                        display: "flex",
                         fontSize: "18px",
                         fontWeight: 700,
                         backgroundColor: task.status === "Doing" ? "#111111" : "#e5e5dc",
@@ -264,6 +275,7 @@ export async function GET(req: NextRequest) {
               >
                 <div
                   style={{
+                    display: "flex",
                     fontSize: "18px",
                     fontWeight: 800,
                     textTransform: "uppercase",
@@ -272,17 +284,18 @@ export async function GET(req: NextRequest) {
                     color: "#555555",
                   }}
                 >
-                  💡 TÂM THẾ HÔM NAY
+                  {"💡 TÂM THẾ HÔM NAY"}
                 </div>
                 <div
                   style={{
+                    display: "flex",
                     fontSize: "24px",
                     fontStyle: "italic",
                     lineHeight: 1.4,
                     color: "#222222",
                   }}
                 >
-                  “{quote}”
+                  {`“${quote}”`}
                 </div>
               </div>
             )}
@@ -302,8 +315,8 @@ export async function GET(req: NextRequest) {
               color: "#666666",
             }}
           >
-            <div>Cập nhật: {timeStr} • Tần suất: 4 tiếng/lần • Vercel Edge</div>
-            <div>Wi-Fi OFF • Pin e-Ink tối ưu</div>
+            <div style={{ display: "flex" }}>{`Cập nhật: ${timeStr} • Tần suất: 4 tiếng/lần • Vercel Edge`}</div>
+            <div style={{ display: "flex" }}>{"Wi-Fi OFF • Pin e-Ink tối ưu"}</div>
           </div>
         </div>
       ),
