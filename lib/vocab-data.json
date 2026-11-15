@@ -1,0 +1,802 @@
+[
+  {
+    "word": "appreciation",
+    "meaning": "sự cảm kích",
+    "ipa": "/əˌpriːʃiˈeɪʃn/",
+    "pos": "noun",
+    "example": "The manager expressed her appreciation for the team's hard work.",
+    "status": "To Learn"
+  },
+  {
+    "word": "durable",
+    "meaning": "bền vững",
+    "ipa": "/ˈdʊrəbəl/",
+    "pos": "adj",
+    "example": "The company bought durable laptops for its sales team.",
+    "status": "To Learn"
+  },
+  {
+    "word": "get in touch",
+    "meaning": "liên lạc",
+    "ipa": "/ɡet ɪn tʌtʃ/",
+    "pos": "verb",
+    "example": "Please get in touch with the organizer if you have any questions.",
+    "status": "To Learn"
+  },
+  {
+    "word": "casually",
+    "meaning": "bình thường, không trang trọng",
+    "ipa": "/ˈkæʒuəli/",
+    "pos": "adv",
+    "example": "Employees may dress casually on Fridays.",
+    "status": "To Learn"
+  },
+  {
+    "word": "search",
+    "meaning": "tìm kiếm",
+    "ipa": "/sɜːrtʃ/",
+    "pos": "verb",
+    "example": "Use the search bar to search for the file by name.",
+    "status": "To Learn"
+  },
+  {
+    "word": "session",
+    "meaning": "phiên, kỳ",
+    "ipa": "/ˈseʃn/",
+    "pos": "noun",
+    "example": "The afternoon session will focus on new marketing strategies.",
+    "status": "To Learn"
+  },
+  {
+    "word": "delete",
+    "meaning": "xóa",
+    "ipa": "/dɪˈliːt/",
+    "pos": "verb",
+    "example": "You should delete old files to free up disk space.",
+    "status": "To Learn"
+  },
+  {
+    "word": "capacity",
+    "meaning": "dung lượng",
+    "ipa": "/kəˈpæsəti/",
+    "pos": "noun",
+    "example": "This server has a storage capacity of two terabytes.",
+    "status": "To Learn"
+  },
+  {
+    "word": "reduction",
+    "meaning": "sự giảm bớt",
+    "ipa": "/rɪˈdʌkʃən/",
+    "pos": "noun",
+    "example": "The new system led to a reduction in printing costs.",
+    "status": "To Learn"
+  },
+  {
+    "word": "stock",
+    "meaning": "tích trữ",
+    "ipa": "/stɑːk/",
+    "pos": "verb",
+    "example": "The supply room is stocked with paper and ink cartridges.",
+    "status": "To Learn"
+  },
+  {
+    "word": "replace",
+    "meaning": "thay thế",
+    "ipa": "/rɪˈpleɪs/",
+    "pos": "verb",
+    "example": "We need to replace the old printer with a faster model.",
+    "status": "To Learn"
+  },
+  {
+    "word": "process",
+    "meaning": "xử lý",
+    "ipa": "/ˈprɑːses/",
+    "pos": "verb",
+    "example": "It takes about three days to process a refund request.",
+    "status": "To Learn"
+  },
+  {
+    "word": "network",
+    "meaning": "mạng lưới",
+    "ipa": "/ˈnetwərk/",
+    "pos": "noun",
+    "example": "The company is building a network of suppliers across Asia.",
+    "status": "To Learn"
+  },
+  {
+    "word": "physically",
+    "meaning": "một cách vật lý",
+    "ipa": "/ˈfɪzɪkli/",
+    "pos": "adv",
+    "example": "Employees must be physically present at the training session.",
+    "status": "To Learn"
+  },
+  {
+    "word": "attend",
+    "meaning": "tham dự",
+    "ipa": "/əˈtend/",
+    "pos": "verb",
+    "example": "Over 300 managers will attend the annual conference.",
+    "status": "To Learn"
+  },
+  {
+    "word": "code",
+    "meaning": "quy tắc",
+    "ipa": "/koʊd/",
+    "pos": "noun",
+    "example": "All staff members must follow the company's dress code.",
+    "status": "To Learn"
+  },
+  {
+    "word": "glimpse",
+    "meaning": "cái nhìn lướt qua",
+    "ipa": "/ɡlɪmps/",
+    "pos": "noun",
+    "example": "We caught a glimpse of the new office before it officially opened.",
+    "status": "To Learn"
+  },
+  {
+    "word": "figure out",
+    "meaning": "hiểu ra",
+    "ipa": "/ˈfɪɡjər aʊt/",
+    "pos": "verb",
+    "example": "The technician figured out why the printer kept jamming.",
+    "status": "To Learn"
+  },
+  {
+    "word": "display",
+    "meaning": "hiển thị",
+    "ipa": "/dɪˈspleɪ/",
+    "pos": "verb",
+    "example": "The screen displays the flight schedule in real time.",
+    "status": "To Learn"
+  },
+  {
+    "word": "warning",
+    "meaning": "cảnh báo",
+    "ipa": "/ˈwɔːrnɪŋ/",
+    "pos": "noun",
+    "example": "A warning appeared on the screen before the system restarted.",
+    "status": "To Learn"
+  },
+  {
+    "word": "allocate",
+    "meaning": "phân bổ",
+    "ipa": "/ˈæləkeɪt/",
+    "pos": "verb",
+    "example": "The manager allocated more funds to the IT department this year.",
+    "status": "To Learn"
+  },
+  {
+    "word": "affordable",
+    "meaning": "chi trả được",
+    "ipa": "/əˈfɔːrdəbəl/",
+    "pos": "adj",
+    "example": "The new printer is affordable enough for every department.",
+    "status": "To Learn"
+  },
+  {
+    "word": "select",
+    "meaning": "chọn",
+    "ipa": "/səˈlekt/",
+    "pos": "verb",
+    "example": "The committee will select a speaker for the opening session.",
+    "status": "To Learn"
+  },
+  {
+    "word": "association",
+    "meaning": "kết hợp",
+    "ipa": "/əˌsoʊsiˈeɪʃn/",
+    "pos": "noun",
+    "example": "The company has a long association with the hotel chain.",
+    "status": "To Learn"
+  },
+  {
+    "word": "initiative",
+    "meaning": "bước đầu, sự khởi đầu",
+    "ipa": "/ɪˈnɪʃətɪv/",
+    "pos": "noun",
+    "example": "The new recycling initiative starts next month.",
+    "status": "To Learn"
+  },
+  {
+    "word": "register",
+    "meaning": "đăng ký",
+    "ipa": "/ˈredʒɪstər/",
+    "pos": "verb",
+    "example": "Please register online before the end of this week.",
+    "status": "To Learn"
+  },
+  {
+    "word": "hold",
+    "meaning": "chứa đựng",
+    "ipa": "/hoʊld/",
+    "pos": "verb",
+    "example": "The new convention center can hold more than 1,000 participants.",
+    "status": "To Learn"
+  },
+  {
+    "word": "as needed",
+    "meaning": "cần thiết",
+    "ipa": "/əz ˈniːdɪd/",
+    "pos": "adv",
+    "example": "Please order replacement toner as needed.",
+    "status": "To Learn"
+  },
+  {
+    "word": "location",
+    "meaning": "địa điểm",
+    "ipa": "/loʊˈkeɪʃn/",
+    "pos": "noun",
+    "example": "The location of the conference has not been announced yet.",
+    "status": "To Learn"
+  },
+  {
+    "word": "facilitate",
+    "meaning": "làm cho thuận tiện",
+    "ipa": "/fəˈsɪlɪteɪt/",
+    "pos": "verb",
+    "example": "The new software facilitates communication between branch offices.",
+    "status": "To Learn"
+  },
+  {
+    "word": "practice",
+    "meaning": "luyện tập",
+    "ipa": "/ˈpræktɪs/",
+    "pos": "verb",
+    "example": "New employees practice answering customer calls every morning.",
+    "status": "To Learn"
+  },
+  {
+    "word": "ignore",
+    "meaning": "lờ đi",
+    "ipa": "/ɪɡˈnɔːr/",
+    "pos": "verb",
+    "example": "Do not ignore the error message on the screen.",
+    "status": "To Learn"
+  },
+  {
+    "word": "take part in",
+    "meaning": "tham gia",
+    "ipa": "/teɪk pɑːrt ɪn/",
+    "pos": "verb",
+    "example": "All employees are encouraged to take part in the workshop.",
+    "status": "To Learn"
+  },
+  {
+    "word": "shut down",
+    "meaning": "tắt máy",
+    "ipa": "/ʃʌt daʊn/",
+    "pos": "verb",
+    "example": "Remember to shut down your computer before you leave the office.",
+    "status": "To Learn"
+  },
+  {
+    "word": "access",
+    "meaning": "truy cập",
+    "ipa": "/ˈækses/",
+    "pos": "verb",
+    "example": "Employees can access the database from any office computer.",
+    "status": "To Learn"
+  },
+  {
+    "word": "outdated",
+    "meaning": "lỗi thời",
+    "ipa": "/ˌaʊtˈdeɪtɪd/",
+    "pos": "adj",
+    "example": "The outdated manual has been replaced with an online guide.",
+    "status": "To Learn"
+  },
+  {
+    "word": "revolution",
+    "meaning": "cuộc cách mạng",
+    "ipa": "/ˌrevəˈluːʃn/",
+    "pos": "noun",
+    "example": "The internet caused a revolution in the way people do business.",
+    "status": "To Learn"
+  },
+  {
+    "word": "expose",
+    "meaning": "giúp trải nghiệm",
+    "ipa": "/ɪkˈspoʊz/",
+    "pos": "verb",
+    "example": "The training program will expose new hires to real customer cases.",
+    "status": "To Learn"
+  },
+  {
+    "word": "verbal",
+    "meaning": "bằng lời nói",
+    "ipa": "/ˈvɜːrbəl/",
+    "pos": "adj",
+    "example": "Please confirm your verbal agreement with a signed contract.",
+    "status": "To Learn"
+  },
+  {
+    "word": "compatible",
+    "meaning": "tương thích",
+    "ipa": "/kəmˈpætəbəl/",
+    "pos": "adj",
+    "example": "Please check that the software is compatible with your operating system.",
+    "status": "To Learn"
+  },
+  {
+    "word": "recur",
+    "meaning": "tái diễn",
+    "ipa": "/rɪˈkɜːr/",
+    "pos": "verb",
+    "example": "If the error recurs, please contact technical support.",
+    "status": "To Learn"
+  },
+  {
+    "word": "disk",
+    "meaning": "đĩa",
+    "ipa": "/dɪsk/",
+    "pos": "noun",
+    "example": "Please save the file on the disk before you leave the office.",
+    "status": "To Learn"
+  },
+  {
+    "word": "duplicate",
+    "meaning": "sao chép chính xác",
+    "ipa": "/ˈduːplɪkeɪt/",
+    "pos": "verb",
+    "example": "Please do not duplicate this document without permission.",
+    "status": "To Learn"
+  },
+  {
+    "word": "be in charge of",
+    "meaning": "đảm nhiệm",
+    "ipa": "/bi ɪn ˈtʃɑːrdʒ əv/",
+    "pos": "verb",
+    "example": "Ms. Lee is in charge of the office equipment budget.",
+    "status": "To Learn"
+  },
+  {
+    "word": "reinforce",
+    "meaning": "tăng cường",
+    "ipa": "/ˌriːɪnˈfɔːrs/",
+    "pos": "verb",
+    "example": "The workshop will reinforce the skills learned in the training course.",
+    "status": "To Learn"
+  },
+  {
+    "word": "overcrowded",
+    "meaning": "chật ních",
+    "ipa": "/ˌoʊvərˈkraʊdɪd/",
+    "pos": "adj",
+    "example": "The meeting room was overcrowded, so some people had to stand.",
+    "status": "To Learn"
+  },
+  {
+    "word": "failure",
+    "meaning": "thất bại",
+    "ipa": "/ˈfeɪljər/",
+    "pos": "noun",
+    "example": "A power failure caused the system to stop working.",
+    "status": "To Learn"
+  },
+  {
+    "word": "popularity",
+    "meaning": "tính phổ biến",
+    "ipa": "/ˌpɑːpjəˈlærəti/",
+    "pos": "noun",
+    "example": "The popularity of online shopping has grown rapidly in recent years.",
+    "status": "To Learn"
+  },
+  {
+    "word": "provider",
+    "meaning": "nhà cung cấp",
+    "ipa": "/prəˈvaɪdər/",
+    "pos": "noun",
+    "example": "Our internet provider offers faster service at no extra cost.",
+    "status": "To Learn"
+  },
+  {
+    "word": "bring in",
+    "meaning": "tuyển dụng",
+    "ipa": "/brɪŋ ɪn/",
+    "pos": "verb",
+    "example": "The company plans to bring in new staff for the holiday season.",
+    "status": "To Learn"
+  },
+  {
+    "word": "recruit",
+    "meaning": "tuyển dụng",
+    "ipa": "/rɪˈkrut/",
+    "pos": "verb",
+    "example": "The firm plans to recruit twenty new sales representatives this year.",
+    "status": "To Learn"
+  },
+  {
+    "word": "accomplish",
+    "meaning": "hoàn thành",
+    "ipa": "/əˈkɑmplɪʃ/",
+    "pos": "verb",
+    "example": "She accomplished all of her goals within her first year at the company.",
+    "status": "To Learn"
+  },
+  {
+    "word": "layout",
+    "meaning": "cách bố trí",
+    "ipa": "/ˈleɪaʊt/",
+    "pos": "noun",
+    "example": "The new layout of the office makes it easier to work together.",
+    "status": "To Learn"
+  },
+  {
+    "word": "candidate",
+    "meaning": "ứng viên",
+    "ipa": "/ˈkændɪdeɪt/",
+    "pos": "noun",
+    "example": "The hiring manager will interview the top three candidates next week.",
+    "status": "To Learn"
+  },
+  {
+    "word": "store",
+    "meaning": "lưu trữ",
+    "ipa": "/stɔːr/",
+    "pos": "verb",
+    "example": "You can store up to 10,000 files on this hard drive.",
+    "status": "To Learn"
+  },
+  {
+    "word": "assemble",
+    "meaning": "tập hợp",
+    "ipa": "/əˈsembəl/",
+    "pos": "verb",
+    "example": "Please assemble all the documents before the meeting starts.",
+    "status": "To Learn"
+  },
+  {
+    "word": "bring together",
+    "meaning": "tập hợp lại",
+    "ipa": "/brɪŋ təˈɡeðər/",
+    "pos": "verb",
+    "example": "The workshop brings together managers from all departments to share ideas.",
+    "status": "To Learn"
+  },
+  {
+    "word": "commensurate",
+    "meaning": "tương xứng với",
+    "ipa": "/kəˈmenʃərət/",
+    "pos": "adj",
+    "example": "The salary will be commensurate with experience and qualifications.",
+    "status": "To Learn"
+  },
+  {
+    "word": "abundant",
+    "meaning": "rất nhiều",
+    "ipa": "/əˈbʌndənt/",
+    "pos": "adj",
+    "example": "There was an abundant supply of qualified candidates for the job.",
+    "status": "To Learn"
+  },
+  {
+    "word": "come up with",
+    "meaning": "nghĩ ra",
+    "ipa": "/kʌm ʌp wɪð/",
+    "pos": "verb",
+    "example": "The team needs to come up with a new plan to attract more applicants.",
+    "status": "To Learn"
+  },
+  {
+    "word": "register",
+    "meaning": "đăng ký",
+    "ipa": "/ˈredʒɪstər/",
+    "pos": "verb",
+    "example": "Please register for the conference before Friday.",
+    "status": "To Learn"
+  },
+  {
+    "word": "fold",
+    "meaning": "gấp, gập",
+    "ipa": "/foʊld/",
+    "pos": "verb",
+    "example": "Fold the letter in half before you put it in the envelope.",
+    "status": "To Learn"
+  },
+  {
+    "word": "time-consuming",
+    "meaning": "tốn nhiều thời gian",
+    "ipa": "/ˈtaɪmkənsumɪŋ/",
+    "pos": "adj",
+    "example": "Reviewing hundreds of applications is a time-consuming process.",
+    "status": "To Learn"
+  },
+  {
+    "word": "revise",
+    "meaning": "sửa lại",
+    "ipa": "/rɪˈvaɪz/",
+    "pos": "verb",
+    "example": "The secretary revised the letter and sent it again.",
+    "status": "To Learn"
+  },
+  {
+    "word": "qualification",
+    "meaning": "phẩm chất, tư cách, khả năng",
+    "ipa": "/ˌkwɑlɪfɪˈkeɪʃən/",
+    "pos": "noun",
+    "example": "A degree in engineering is a required qualification for this role.",
+    "status": "To Learn"
+  },
+  {
+    "word": "express",
+    "meaning": "tốc hành",
+    "ipa": "/ɪkˈspres/",
+    "pos": "adj",
+    "example": "We sent the contract by express mail so it would arrive tomorrow.",
+    "status": "To Learn"
+  },
+  {
+    "word": "proof",
+    "meaning": "tìm lỗi",
+    "ipa": "/pruːf/",
+    "pos": "noun",
+    "example": "Please check the proof of the brochure carefully for any errors.",
+    "status": "To Learn"
+  },
+  {
+    "word": "profile",
+    "meaning": "mô tả sơ lược",
+    "ipa": "/ˈproʊfaɪl/",
+    "pos": "noun",
+    "example": "Please review the candidate's profile before the interview.",
+    "status": "To Learn"
+  },
+  {
+    "word": "match",
+    "meaning": "sự tương xứng, thích hợp",
+    "ipa": "/mætʃ/",
+    "pos": "noun",
+    "example": "Her skills are a perfect match for the requirements of the position.",
+    "status": "To Learn"
+  },
+  {
+    "word": "skill",
+    "meaning": "kỹ năng",
+    "ipa": "/skɪl/",
+    "pos": "noun",
+    "example": "Good communication skills are essential for this position.",
+    "status": "To Learn"
+  },
+  {
+    "word": "mention",
+    "meaning": "đề cập",
+    "ipa": "/ˈmenʃn/",
+    "pos": "verb",
+    "example": "Please mention the order number in your email.",
+    "status": "To Learn"
+  },
+  {
+    "word": "petition",
+    "meaning": "sự kiến nghị",
+    "ipa": "/pəˈtɪʃn/",
+    "pos": "noun",
+    "example": "The employees signed a petition asking for longer lunch breaks.",
+    "status": "To Learn"
+  },
+  {
+    "word": "sharp",
+    "meaning": "nhạy bén, thông minh",
+    "ipa": "/ʃɑːrp/",
+    "pos": "adj",
+    "example": "She has a sharp mind and solves problems quickly.",
+    "status": "To Learn"
+  },
+  {
+    "word": "complication",
+    "meaning": "sự phức tạp",
+    "ipa": "/ˌkɑːmpləˈkeɪʃn/",
+    "pos": "noun",
+    "example": "A complication with the delivery delayed the shipment by two days.",
+    "status": "To Learn"
+  },
+  {
+    "word": "submit",
+    "meaning": "nộp",
+    "ipa": "/səbˈmɪt/",
+    "pos": "verb",
+    "example": "Applicants must submit their résumés by Friday.",
+    "status": "To Learn"
+  },
+  {
+    "word": "software",
+    "meaning": "phần mềm",
+    "ipa": "/ˈsɔːftwer/",
+    "pos": "noun",
+    "example": "The IT team installed new accounting software last week.",
+    "status": "To Learn"
+  },
+  {
+    "word": "beforehand",
+    "meaning": "trước, từ trước",
+    "ipa": "/bɪˈfɔːrhænd/",
+    "pos": "adv",
+    "example": "The manager asked us to read the report beforehand.",
+    "status": "To Learn"
+  },
+  {
+    "word": "technical",
+    "meaning": "thuộc về kỹ thuật",
+    "ipa": "/ˈteknɪkl/",
+    "pos": "adj",
+    "example": "Please contact the technical support team if the system fails.",
+    "status": "To Learn"
+  },
+  {
+    "word": "courier",
+    "meaning": "người đưa thư, chuyển phát",
+    "ipa": "/ˈkʊriər/",
+    "pos": "noun",
+    "example": "The courier delivered the package to our office this morning.",
+    "status": "To Learn"
+  },
+  {
+    "word": "risk",
+    "meaning": "rủi ro",
+    "ipa": "/rɪsk/",
+    "pos": "noun",
+    "example": "There is a risk that the shipment will arrive late.",
+    "status": "To Learn"
+  },
+  {
+    "word": "evaluate",
+    "meaning": "đánh giá",
+    "ipa": "/ɪˈvæljueɪt/",
+    "pos": "verb",
+    "example": "We need to evaluate the results before making a final decision.",
+    "status": "To Learn"
+  },
+  {
+    "word": "satisfaction",
+    "meaning": "sự thỏa mãn",
+    "ipa": "/ˌsætɪsˈfækʃn/",
+    "pos": "noun",
+    "example": "Customer satisfaction is our top priority in every department.",
+    "status": "To Learn"
+  },
+  {
+    "word": "characteristic",
+    "meaning": "đặc điểm",
+    "ipa": "/ˌkærəktəˈrɪstɪk/",
+    "pos": "noun",
+    "example": "One characteristic of this laptop is its long battery life.",
+    "status": "To Learn"
+  },
+  {
+    "word": "productive",
+    "meaning": "có năng suất",
+    "ipa": "/prəˈdʌktɪv/",
+    "pos": "adj",
+    "example": "The meeting was very productive, and we agreed on a clear action plan.",
+    "status": "To Learn"
+  },
+  {
+    "word": "obligate",
+    "meaning": "bắt buộc",
+    "ipa": "/ˈɑːblɪɡeɪt/",
+    "pos": "verb",
+    "example": "The contract obligates the supplier to deliver the goods by Friday.",
+    "status": "To Learn"
+  },
+  {
+    "word": "vary",
+    "meaning": "thay đổi",
+    "ipa": "/ˈveri/",
+    "pos": "verb",
+    "example": "Prices vary depending on the model you choose.",
+    "status": "To Learn"
+  },
+  {
+    "word": "frequently",
+    "meaning": "thường xuyên",
+    "ipa": "/ˈfriːkwəntli/",
+    "pos": "adv",
+    "example": "Customers frequently ask about the return policy.",
+    "status": "To Learn"
+  },
+  {
+    "word": "primarily",
+    "meaning": "chủ yếu",
+    "ipa": "/praɪˈmerəli/",
+    "pos": "adv",
+    "example": "Our clients are primarily small businesses in the region.",
+    "status": "To Learn"
+  },
+  {
+    "word": "competition",
+    "meaning": "cạnh tranh",
+    "ipa": "/ˌkɑːmpəˈtɪʃn/",
+    "pos": "noun",
+    "example": "Competition in the smartphone market is becoming more intense every year.",
+    "status": "To Learn"
+  },
+  {
+    "word": "compare",
+    "meaning": "so sánh",
+    "ipa": "/kəmˈper/",
+    "pos": "verb",
+    "example": "Please compare the prices before you decide which supplier to use.",
+    "status": "To Learn"
+  },
+  {
+    "word": "attract",
+    "meaning": "thu hút",
+    "ipa": "/əˈtrækt/",
+    "pos": "verb",
+    "example": "The new advertisement is designed to attract young customers.",
+    "status": "To Learn"
+  },
+  {
+    "word": "demonstrate",
+    "meaning": "chứng minh",
+    "ipa": "/ˈdemənstreɪt/",
+    "pos": "verb",
+    "example": "The sales manager will demonstrate how the new software works.",
+    "status": "To Learn"
+  },
+  {
+    "word": "protect",
+    "meaning": "bảo vệ",
+    "ipa": "/prəˈtekt/",
+    "pos": "verb",
+    "example": "A phone case protects your device from damage.",
+    "status": "To Learn"
+  },
+  {
+    "word": "accommodate",
+    "meaning": "đáp ứng",
+    "ipa": "/əˈkɑːmədeɪt/",
+    "pos": "verb",
+    "example": "The conference hall can accommodate up to 500 guests.",
+    "status": "To Learn"
+  },
+  {
+    "word": "gather",
+    "meaning": "tập hợp",
+    "ipa": "/ˈɡæðər/",
+    "pos": "verb",
+    "example": "Please gather all the reports before the meeting starts.",
+    "status": "To Learn"
+  },
+  {
+    "word": "specific",
+    "meaning": "rõ ràng",
+    "ipa": "/spəˈsɪfɪk/",
+    "pos": "adj",
+    "example": "Please give me the specific date of the meeting.",
+    "status": "To Learn"
+  },
+  {
+    "word": "consume",
+    "meaning": "tiêu thụ",
+    "ipa": "/kənˈsuːm/",
+    "pos": "verb",
+    "example": "Consumers tend to consume more organic products than they did five years ago.",
+    "status": "To Learn"
+  },
+  {
+    "word": "consider",
+    "meaning": "xem xét",
+    "ipa": "/kənˈsɪdər/",
+    "pos": "verb",
+    "example": "Please consider our extended warranty before you buy the TV.",
+    "status": "To Learn"
+  },
+  {
+    "word": "arrangement",
+    "meaning": "sắp xếp",
+    "ipa": "/əˈreɪndʒmənt/",
+    "pos": "noun",
+    "example": "The travel agency made all the arrangements for the conference.",
+    "status": "To Learn"
+  },
+  {
+    "word": "party",
+    "meaning": "bên",
+    "ipa": "/ˈpɑːrti/",
+    "pos": "noun",
+    "example": "Each party must sign the contract before Friday.",
+    "status": "To Learn"
+  }
+]

@@ -4,6 +4,7 @@ import { solarToLunar } from "@/lib/lunar";
 import { fetchWeather, WeatherData } from "@/lib/weather";
 import { fetchNotionTasks, NotionTask } from "@/lib/notion";
 import { getCloudSettings } from "@/lib/cloud-settings";
+import { getWordOfTheDay } from "@/lib/vocab";
 
 export const runtime = "edge";
 
@@ -22,6 +23,7 @@ export async function GET(req: NextRequest) {
     const showLunar = searchParams.get("lunar") !== "0";
     const showProgress = searchParams.get("progress") !== "0";
     const showQuote = searchParams.get("quoteBox") !== "0";
+    const showVocab = searchParams.get("vocab") !== "0";
     const width = parseInt(searchParams.get("w") || "1072", 10);
     const height = parseInt(searchParams.get("h") || "1448", 10);
 
@@ -54,6 +56,7 @@ export async function GET(req: NextRequest) {
     const endOfYear = new Date(vnTime.getFullYear() + 1, 0, 1).getTime();
     const yearPct = (((vnTime.getTime() - startOfYear) / (endOfYear - startOfYear)) * 100).toFixed(1);
     const daysLeft = Math.ceil((endOfYear - vnTime.getTime()) / (1000 * 3600 * 24));
+    const vocabCard = getWordOfTheDay(vnTime);
 
     let weather: WeatherData | null = null;
     if (showWeather) {
@@ -282,6 +285,134 @@ export async function GET(req: NextRequest) {
               )}
             </div>
           </div>
+
+          
+          {/* Vocabulary Card */}
+          {showVocab && vocabCard && (
+            <div
+              style={{
+                marginTop: "24px",
+                border: "3.5px solid #000000",
+                borderRadius: "14px",
+                padding: "18px 22px",
+                display: "flex",
+                flexDirection: "column",
+                backgroundColor: "#ffffff",
+                boxShadow: "4px 4px 0px #000000",
+              }}
+            >
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  borderBottom: "2px solid #e5e5e5",
+                  paddingBottom: "8px",
+                  marginBottom: "12px",
+                }}
+              >
+                <div
+                  style={{
+                    display: "flex",
+                    fontSize: "17px",
+                    fontWeight: 900,
+                    letterSpacing: "1.5px",
+                    textTransform: "uppercase",
+                    color: "#000000",
+                  }}
+                >
+                  📖 TỪ VỰNG HÔM NAY
+                </div>
+                <div
+                  style={{
+                    display: "flex",
+                    fontSize: "15px",
+                    fontWeight: 900,
+                    backgroundColor: "#000000",
+                    color: "#f5f4ef",
+                    padding: "2px 10px",
+                    borderRadius: "5px",
+                  }}
+                >
+                  {vocabCard.status || "To Learn"}
+                </div>
+              </div>
+
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                <div style={{ display: "flex", flexDirection: "column", flex: 1, paddingRight: "16px" }}>
+                  <div style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
+                    <span style={{ display: "flex", fontSize: "32px", fontWeight: 900, fontFamily: "serif", color: "#000000" }}>
+                      {vocabCard.word}
+                    </span>
+                    {vocabCard.ipa && (
+                      <span style={{ display: "flex", fontSize: "19px", fontStyle: "italic", color: "#444444", fontWeight: 700 }}>
+                        {vocabCard.ipa}
+                      </span>
+                    )}
+                    {vocabCard.pos && (
+                      <span style={{ display: "flex", fontSize: "17px", fontWeight: 800, color: "#666666" }}>
+                        {`(${vocabCard.pos})`}
+                      </span>
+                    )}
+                  </div>
+
+                  <div style={{ display: "flex", fontSize: "21px", fontWeight: 800, color: "#000000", marginTop: "4px" }}>
+                    {vocabCard.meaning}
+                  </div>
+
+                  {vocabCard.example && (
+                    <div
+                      style={{
+                        display: "flex",
+                        fontSize: "18px",
+                        fontStyle: "italic",
+                        fontWeight: 700,
+                        color: "#222222",
+                        marginTop: "8px",
+                        paddingLeft: "12px",
+                        borderLeft: "4px solid #888888",
+                        fontFamily: "serif",
+                      }}
+                    >
+                      {`"${vocabCard.example}"`}
+                    </div>
+                  )}
+                </div>
+
+                {/* E-ink friendly sketch doodle frame */}
+                <div
+                  style={{
+                    width: "115px",
+                    height: "95px",
+                    border: "2.5px solid #000000",
+                    borderRadius: "8px",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    backgroundColor: "#faf9f6",
+                    flexShrink: 0,
+                  }}
+                >
+                  <svg
+                    width="60"
+                    height="60"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#000000"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                    <path d="M8 7h8" />
+                    <path d="M8 11h8" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          )}
+
 
           {/* Quote / Reflection Box */}
           {showQuote && (
