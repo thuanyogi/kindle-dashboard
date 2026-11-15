@@ -3,6 +3,7 @@ import { NextRequest } from "next/server";
 import { solarToLunar } from "@/lib/lunar";
 import { fetchWeather, WeatherData } from "@/lib/weather";
 import { fetchNotionTasks, NotionTask } from "@/lib/notion";
+import { getCloudSettings } from "@/lib/cloud-settings";
 
 export const runtime = "edge";
 
@@ -10,9 +11,12 @@ export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
 
-    const title = searchParams.get("title") || "⚡ TẬP TRUNG HÔM NAY";
-    const quote = searchParams.get("quote") || "Tập trung cao độ vào những việc có giá trị lâu dài. Giảm bớt sự phân tâm.";
-    const filterMode = searchParams.get("filter") || "today_next";
+    // Always check Cloud Settings first so web edits apply to Kindle automatically
+    const cloud = await getCloudSettings();
+
+    const title = searchParams.get("title") || cloud.title || "⚡ TẬP TRUNG HÔM NAY";
+    const quote = searchParams.get("quote") || cloud.quote || "Tập trung cao độ vào những việc có giá trị lâu dài. Giảm bớt sự phân tâm một cách vô ích";
+    const filterMode = searchParams.get("filter") || cloud.filterMode || "all_active";
     const limit = parseInt(searchParams.get("limit") || "5", 10);
     const showWeather = searchParams.get("weather") !== "0";
     const showLunar = searchParams.get("lunar") !== "0";
@@ -20,8 +24,20 @@ export async function GET(req: NextRequest) {
     const showQuote = searchParams.get("quoteBox") !== "0";
     const width = parseInt(searchParams.get("w") || "1072", 10);
     const height = parseInt(searchParams.get("h") || "1448", 10);
-    const lat = parseFloat(searchParams.get("lat") || "10.7769");
-    const lon = parseFloat(searchParams.get("lon") || "106.7009");
+
+    let lat = 21.0285;
+    let lon = 105.8542;
+    const loc = searchParams.get("loc") || cloud.location;
+    if (loc === "hcm") {
+      lat = 10.7769;
+      lon = 106.7009;
+    } else if (loc === "danang") {
+      lat = 16.0544;
+      lon = 108.2022;
+    } else if (searchParams.get("lat") && searchParams.get("lon")) {
+      lat = parseFloat(searchParams.get("lat")!);
+      lon = parseFloat(searchParams.get("lon")!);
+    }
 
     const now = new Date();
     const utc = now.getTime() + now.getTimezoneOffset() * 60000;
