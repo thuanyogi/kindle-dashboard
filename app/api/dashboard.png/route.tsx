@@ -23,7 +23,11 @@ export async function GET(req: NextRequest) {
     const showLunar = searchParams.get("lunar") !== "0";
     const showProgress = searchParams.get("progress") !== "0";
     const showQuote = searchParams.get("quoteBox") !== "0";
-    const showVocab = searchParams.get("vocab") !== "0";
+    const showVocab = searchParams.get("vocab") !== null
+      ? searchParams.get("vocab") !== "0"
+      : cloud.showVocab !== undefined
+      ? cloud.showVocab
+      : true;
     const width = parseInt(searchParams.get("w") || "1072", 10);
     const height = parseInt(searchParams.get("h") || "1448", 10);
 
@@ -57,6 +61,23 @@ export async function GET(req: NextRequest) {
     const yearPct = (((vnTime.getTime() - startOfYear) / (endOfYear - startOfYear)) * 100).toFixed(1);
     const daysLeft = Math.ceil((endOfYear - vnTime.getTime()) / (1000 * 3600 * 24));
     const vocabCard = getWordOfTheDay(vnTime);
+
+    let vocabImageDataUri: string | null = null;
+    if (showVocab && vocabCard?.image) {
+      try {
+        const origin = req.nextUrl?.origin || "https://kindle-dashboard-sigma.vercel.app";
+        const imgUrl = `${origin}${vocabCard.image}`;
+        const imgRes = await fetch(imgUrl);
+        if (imgRes.ok) {
+          const ab = await imgRes.arrayBuffer();
+          const b64 = Buffer.from(ab).toString("base64");
+          const mime = vocabCard.image.endsWith(".png") ? "image/png" : "image/jpeg";
+          vocabImageDataUri = `data:${mime};base64,${b64}`;
+        }
+      } catch (err) {
+        console.warn("Failed to load vocab image data URI:", err);
+      }
+    }
 
     let weather: WeatherData | null = null;
     if (showWeather) {
@@ -286,7 +307,6 @@ export async function GET(req: NextRequest) {
             </div>
           </div>
 
-          
           {/* Vocabulary Card */}
           {showVocab && vocabCard && (
             <div
@@ -379,40 +399,53 @@ export async function GET(req: NextRequest) {
                   )}
                 </div>
 
-                {/* E-ink friendly sketch doodle frame */}
+                {/* E-ink sketch drawing illustration from Notion */}
                 <div
                   style={{
-                    width: "115px",
-                    height: "95px",
+                    width: "150px",
+                    height: "115px",
                     border: "2.5px solid #000000",
                     borderRadius: "8px",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     backgroundColor: "#faf9f6",
+                    overflow: "hidden",
                     flexShrink: 0,
                   }}
                 >
-                  <svg
-                    width="60"
-                    height="60"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="#000000"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-                    <path d="M8 7h8" />
-                    <path d="M8 11h8" />
-                  </svg>
+                  {vocabImageDataUri ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={vocabImageDataUri}
+                      alt={vocabCard.word}
+                      style={{
+                        width: "140px",
+                        height: "105px",
+                        objectFit: "contain",
+                      }}
+                    />
+                  ) : (
+                    <svg
+                      width="54"
+                      height="54"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#000000"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                      <path d="M8 7h8" />
+                      <path d="M8 11h8" />
+                    </svg>
+                  )}
                 </div>
               </div>
             </div>
           )}
-
 
           {/* Quote / Reflection Box */}
           {showQuote && (
@@ -430,7 +463,7 @@ export async function GET(req: NextRequest) {
               <div
                 style={{
                   display: "flex",
-                  fontSize: "17px",
+                  fontSize: "16px",
                   fontWeight: 900,
                   letterSpacing: "1.5px",
                   textTransform: "uppercase",
@@ -443,12 +476,12 @@ export async function GET(req: NextRequest) {
               <div
                 style={{
                   display: "flex",
-                  fontSize: "21px",
+                  fontSize: "23px",
                   fontStyle: "italic",
                   lineHeight: "1.4",
                   color: "#000000",
-                  fontWeight: 700,
                   fontFamily: "serif",
+                  fontWeight: 700,
                 }}
               >
                 {`“${quote}”`}
@@ -456,22 +489,26 @@ export async function GET(req: NextRequest) {
             </div>
           )}
 
-          {/* Footer Info */}
+          {/* Footer Metadata */}
           <div
             style={{
               display: "flex",
               justifyContent: "space-between",
               alignItems: "center",
               marginTop: "24px",
-              paddingTop: "16px",
+              paddingTop: "14px",
               borderTop: "2px solid #999999",
-              fontSize: "16px",
-              fontWeight: 800,
+              fontSize: "17px",
               color: "#333333",
+              fontWeight: 800,
             }}
           >
-            <div style={{ display: "flex" }}>Chu kỳ: 4 tiếng/lần • Vercel Serverless</div>
-            <div style={{ display: "flex" }}>Wi-Fi OFF • Pin E-Ink tối ưu</div>
+            <div style={{ display: "flex" }}>
+              {`Chu kỳ: 4 tiếng/lần • Vercel Serverless`}
+            </div>
+            <div style={{ display: "flex" }}>
+              {`Kindle Paperwhite 3 • Wi-Fi OFF • Pin bền`}
+            </div>
           </div>
         </div>
       ),
@@ -480,27 +517,9 @@ export async function GET(req: NextRequest) {
         height,
       }
     );
-  } catch (error) {
-    console.error("Dashboard render error:", error);
-    return new ImageResponse(
-      (
-        <div
-          style={{
-            width: "100%",
-            height: "100%",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            backgroundColor: "#f5f4ef",
-            color: "#000000",
-            fontSize: "36px",
-            fontWeight: 800,
-          }}
-        >
-          Lỗi tải dữ liệu Dashboard. Vui lòng kiểm tra lại Notion.
-        </div>
-      ),
-      { width: 1072, height: 1448 }
-    );
+  } catch (err: unknown) {
+    const errorMsg = err instanceof Error ? err.message : String(err);
+    console.error("Dashboard render error:", errorMsg);
+    return new Response(`Render error: ${errorMsg}`, { status: 500 });
   }
 }

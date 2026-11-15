@@ -1,11 +1,1029 @@
 [
   {
+    "word": "conservative",
+    "meaning": "bảo thủ, dè dặt",
+    "ipa": "/kənˈsɜːrvətɪv/",
+    "pos": "adj",
+    "example": "Conservative investors prefer low-risk bonds to volatile stocks.",
+    "status": "To Learn",
+    "image": "/vocab/255_conservative.png"
+  },
+  {
+    "word": "return",
+    "meaning": "lợi nhuận",
+    "ipa": "/rɪˈtɜːrn/",
+    "pos": "noun",
+    "example": "The fund offers an annual return of about 6%.",
+    "status": "To Learn",
+    "image": "/vocab/262_return.png"
+  },
+  {
+    "word": "resource",
+    "meaning": "tài nguyên, nguồn lực",
+    "ipa": "/ˈriːsɔːrs/",
+    "pos": "noun",
+    "example": "The country has rich natural resources, including oil and gas.",
+    "status": "To Learn",
+    "image": "/vocab/261_resource.png"
+  },
+  {
+    "word": "aggressively",
+    "meaning": "hùng hổ, hung hăng",
+    "ipa": "/əˈɡresɪvli/",
+    "pos": "adv",
+    "example": "The company aggressively expanded into overseas markets last year.",
+    "status": "To Learn",
+    "image": "/vocab/252_aggressively.png"
+  },
+  {
+    "word": "wisely",
+    "meaning": "một cách khôn ngoan",
+    "ipa": "/ˈwaɪzli/",
+    "pos": "adv",
+    "example": "Invest your money wisely and check your portfolio regularly.",
+    "status": "To Learn",
+    "image": "/vocab/263_wisely.png"
+  },
+  {
+    "word": "commit",
+    "meaning": "cam kết",
+    "ipa": "/kəˈmɪt/",
+    "pos": "verb",
+    "example": "The firm committed $2 million to the new investment fund.",
+    "status": "To Learn",
+    "image": "/vocab/254_commit.png"
+  },
+  {
+    "word": "long-term",
+    "meaning": "dài hạn, lâu dài",
+    "ipa": "/ˈlɔːŋ tɜːrm/",
+    "pos": "adj",
+    "example": "This is a long-term investment that will pay off in ten years.",
+    "status": "To Learn",
+    "image": "/vocab/258_long-term.png"
+  },
+  {
+    "word": "attitude",
+    "meaning": "thái độ",
+    "ipa": "/ˈætɪtuːd/",
+    "pos": "noun",
+    "example": "A positive attitude toward risk is important for successful investors.",
+    "status": "To Learn",
+    "image": "/vocab/253_attitude.png"
+  },
+  {
+    "word": "pull out",
+    "meaning": "rút khỏi, ngừng tham gia",
+    "ipa": "/ˈpʊl aʊt/",
+    "pos": "verb",
+    "example": "The investor decided to pull out of the project after the market fell.",
+    "status": "To Learn",
+    "image": "/vocab/260_pull-out.png"
+  },
+  {
+    "word": "fund",
+    "meaning": "quỹ",
+    "ipa": "/fʌnd/",
+    "pos": "noun",
+    "example": "She put her savings into a retirement fund.",
+    "status": "To Learn",
+    "image": "/vocab/256_fund.png"
+  },
+  {
+    "word": "invest",
+    "meaning": "đầu tư",
+    "ipa": "/ɪnˈvest/",
+    "pos": "verb",
+    "example": "Many employees invest part of their salary in company shares.",
+    "status": "To Learn",
+    "image": "/vocab/257_invest.png"
+  },
+  {
+    "word": "turnover",
+    "meaning": "doanh thu",
+    "ipa": "/ˈtɜːrnoʊvər/",
+    "pos": "noun",
+    "example": "The firm's annual turnover doubled after the expansion.",
+    "status": "To Learn",
+    "image": "/vocab/251_turnover.png"
+  },
+  {
+    "word": "portfolio",
+    "meaning": "danh sách vốn đầu tư",
+    "ipa": "/pɔːrtˈfoʊlioʊ/",
+    "pos": "noun",
+    "example": "A balanced portfolio includes both stocks and bonds.",
+    "status": "To Learn",
+    "image": "/vocab/259_portfolio.png"
+  },
+  {
+    "word": "deduct",
+    "meaning": "khấu trừ",
+    "ipa": "/dɪˈdʌkt/",
+    "pos": "verb",
+    "example": "The bank will deduct the monthly fee from your account.",
+    "status": "To Learn",
+    "image": "/vocab/232_deduct.png"
+  },
+  {
+    "word": "mistake",
+    "meaning": "nhầm lẫn",
+    "ipa": "/mɪˈsteɪk/",
+    "pos": "noun",
+    "example": "There was a mistake in the invoice total.",
+    "status": "To Learn",
+    "image": "/vocab/211_mistake.png"
+  },
+  {
+    "word": "automatically",
+    "meaning": "tự động",
+    "ipa": "/ˌɔːtəˈmætɪkli/",
+    "pos": "adv",
+    "example": "The warehouse system automatically updates the stock levels after each delivery.",
+    "status": "To Learn",
+    "image": "/vocab/217_automatically.png"
+  },
+  {
+    "word": "balance",
+    "meaning": "tiền trong tài khoản",
+    "ipa": "/ˈbæləns/",
+    "pos": "noun",
+    "example": "Please check your account balance before making a payment.",
+    "status": "To Learn",
+    "image": "/vocab/229_balance.png"
+  },
+  {
+    "word": "impose",
+    "meaning": "bắt buộc",
+    "ipa": "/ɪmˈpoʊz/",
+    "pos": "verb",
+    "example": "The bank imposed a late fee on the overdue invoice.",
+    "status": "To Learn",
+    "image": "/vocab/210_impose.png"
+  },
+  {
+    "word": "supply",
+    "meaning": "nguồn hàng",
+    "ipa": "/səˈplaɪ/",
+    "pos": "noun",
+    "example": "Our main supply of paper comes from a factory in the north.",
+    "status": "To Learn",
+    "image": "/vocab/203_supply.png"
+  },
+  {
+    "word": "outstanding",
+    "meaning": "còn tồn đọng, chưa giải quyết",
+    "ipa": "/aʊtˈstændɪŋ/",
+    "pos": "adj",
+    "example": "Please pay the outstanding balance on your account by Friday.",
+    "status": "To Learn",
+    "image": "/vocab/248_outstanding.png"
+  },
+  {
+    "word": "mortgage",
+    "meaning": "trả góp (thế chấp)",
+    "ipa": "/ˈmɔːrɡɪdʒ/",
+    "pos": "noun",
+    "example": "They took out a 20-year mortgage to buy their first house.",
+    "status": "To Learn",
+    "image": "/vocab/235_mortgage.png"
+  },
+  {
+    "word": "subtract",
+    "meaning": "trừ đi",
+    "ipa": "/səbˈtrækt/",
+    "pos": "verb",
+    "example": "Subtract the damaged items from the total before you submit the report.",
+    "status": "To Learn",
+    "image": "/vocab/225_subtract.png"
+  },
+  {
+    "word": "reconcile",
+    "meaning": "cân đối",
+    "ipa": "/ˈrekənsaɪl/",
+    "pos": "verb",
+    "example": "Please reconcile the bank statement with the company records.",
+    "status": "To Learn",
+    "image": "/vocab/250_reconcile.png"
+  },
+  {
+    "word": "reflection",
+    "meaning": "ảnh phản chiếu",
+    "ipa": "/rɪˈflekʃən/",
+    "pos": "noun",
+    "example": "She saw her reflection in the glass door of the storage room.",
+    "status": "To Learn",
+    "image": "/vocab/222_reflection.png"
+  },
+  {
+    "word": "promptly",
+    "meaning": "đúng lúc",
+    "ipa": "/ˈprɑːmptli/",
+    "pos": "adv",
+    "example": "Please pay the invoice promptly to avoid a late fee.",
+    "status": "To Learn",
+    "image": "/vocab/213_promptly.png"
+  },
+  {
+    "word": "discrepancy",
+    "meaning": "khác biệt",
+    "ipa": "/dɪˈskrepənsi/",
+    "pos": "noun",
+    "example": "The manager found a discrepancy between the stock records and the actual count.",
+    "status": "To Learn",
+    "image": "/vocab/219_discrepancy.png"
+  },
+  {
+    "word": "customer",
+    "meaning": "khách hàng",
+    "ipa": "/ˈkʌstəmər/",
+    "pos": "noun",
+    "example": "The customer asked for a copy of the invoice.",
+    "status": "To Learn",
+    "image": "/vocab/206_customer.png"
+  },
+  {
+    "word": "disturb",
+    "meaning": "làm phiền",
+    "ipa": "/dɪˈstɜːrb/",
+    "pos": "verb",
+    "example": "Please do not disturb the staff while they are counting the inventory.",
+    "status": "To Learn",
+    "image": "/vocab/220_disturb.png"
+  },
+  {
+    "word": "asset",
+    "meaning": "tài sản",
+    "ipa": "/ˈæset/",
+    "pos": "noun",
+    "example": "The new office building is the company's most valuable asset.",
+    "status": "To Learn",
+    "image": "/vocab/242_asset.png"
+  },
+  {
+    "word": "ship",
+    "meaning": "giao hàng",
+    "ipa": "/ʃɪp/",
+    "pos": "verb",
+    "example": "We ship all orders within two business days.",
+    "status": "To Learn",
+    "image": "/vocab/201_ship.png"
+  },
+  {
+    "word": "dividend",
+    "meaning": "lãi từ cổ phần",
+    "ipa": "/ˈdɪvəˌdend/",
+    "pos": "noun",
+    "example": "Shareholders received a dividend of two dollars per share.",
+    "status": "To Learn",
+    "image": "/vocab/233_dividend.png"
+  },
+  {
+    "word": "terms",
+    "meaning": "điều kiện",
+    "ipa": "/tɜːrmz/",
+    "pos": "noun",
+    "example": "The payment terms are stated on the invoice.",
+    "status": "To Learn",
+    "image": "/vocab/215_terms.png"
+  },
+  {
+    "word": "run",
+    "meaning": "vận hành, thực hiện",
+    "ipa": "/rʌn/",
+    "pos": "verb",
+    "example": "Mr. Lee runs the warehouse and manages all the inventory records.",
+    "status": "To Learn",
+    "image": "/vocab/223_run.png"
+  },
+  {
+    "word": "signature",
+    "meaning": "chữ ký",
+    "ipa": "/ˈsɪɡnətʃər/",
+    "pos": "noun",
+    "example": "Please sign your signature at the bottom of the form.",
+    "status": "To Learn",
+    "image": "/vocab/237_signature.png"
+  },
+  {
+    "word": "adjustment",
+    "meaning": "điều chỉnh",
+    "ipa": "/əˈdʒʌstmənt/",
+    "pos": "noun",
+    "example": "A small adjustment to the inventory count fixed the error in the report.",
+    "status": "To Learn",
+    "image": "/vocab/216_adjustment.png"
+  },
+  {
+    "word": "charge",
+    "meaning": "tính phí",
+    "ipa": "/tʃɑːrdʒ/",
+    "pos": "verb",
+    "example": "The hotel charges extra for room service.",
+    "status": "To Learn",
+    "image": "/vocab/204_charge.png"
+  },
+  {
+    "word": "build up",
+    "meaning": "gia tăng",
+    "ipa": "/ˈbɪld ʌp/",
+    "pos": "verb",
+    "example": "The company built up a strong client base over the decade.",
+    "status": "To Learn",
+    "image": "/vocab/245_build-up.png"
+  },
+  {
+    "word": "efficient",
+    "meaning": "hiệu quả",
+    "ipa": "/ɪˈfɪʃənt/",
+    "pos": "adj",
+    "example": "The new billing system is much more efficient.",
+    "status": "To Learn",
+    "image": "/vocab/208_efficient.png"
+  },
+  {
+    "word": "discount",
+    "meaning": "giảm giá",
+    "ipa": "/ˈdɪskaʊnt/",
+    "pos": "noun",
+    "example": "The store offers a 10% discount on all electronics.",
+    "status": "To Learn",
+    "image": "/vocab/207_discount.png"
+  },
+  {
+    "word": "accumulate",
+    "meaning": "tích lũy, thu thập",
+    "ipa": "/əˈkjuːmjəleɪt/",
+    "pos": "verb",
+    "example": "The company accumulated a large cash reserve over the past five years.",
+    "status": "To Learn",
+    "image": "/vocab/241_accumulate.png"
+  },
+  {
+    "word": "profitably",
+    "meaning": "có lợi, sinh lời",
+    "ipa": "/ˈprɑːfɪtəbli/",
+    "pos": "adv",
+    "example": "The new branch has been operating profitably since its first year.",
+    "status": "To Learn",
+    "image": "/vocab/249_profitably.png"
+  },
+  {
+    "word": "budget",
+    "meaning": "ngân sách",
+    "ipa": "/ˈbʌdʒɪt/",
+    "pos": "noun",
+    "example": "The marketing team must stay within its annual budget.",
+    "status": "To Learn",
+    "image": "/vocab/244_budget.png"
+  },
+  {
+    "word": "compile",
+    "meaning": "tổng hợp",
+    "ipa": "/kəmˈpaɪl/",
+    "pos": "verb",
+    "example": "The accountant compiled the monthly sales report.",
+    "status": "To Learn",
+    "image": "/vocab/205_compile.png"
+  },
+  {
+    "word": "sufficiently",
+    "meaning": "đầy đủ",
+    "ipa": "/səˈfɪʃəntli/",
+    "pos": "adv",
+    "example": "The warehouse is sufficiently stocked for the holiday season.",
+    "status": "To Learn",
+    "image": "/vocab/202_sufficiently.png"
+  },
+  {
+    "word": "down payment",
+    "meaning": "phần tiền trả trước",
+    "ipa": "/ˈdaʊn ˈpeɪmənt/",
+    "pos": "noun",
+    "example": "He made a down payment of $5,000 on his new apartment.",
+    "status": "To Learn",
+    "image": "/vocab/234_down-payment.png"
+  },
+  {
+    "word": "estimate",
+    "meaning": "ước lượng",
+    "ipa": "/ˈestəmeɪt/",
+    "pos": "verb",
+    "example": "The supplier estimated the total cost at $500.",
+    "status": "To Learn",
+    "image": "/vocab/209_estimate.png"
+  },
+  {
+    "word": "order",
+    "meaning": "đơn đặt hàng",
+    "ipa": "/ˈɔːrdər/",
+    "pos": "noun",
+    "example": "Please confirm your order before Friday.",
+    "status": "To Learn",
+    "image": "/vocab/212_order.png"
+  },
+  {
+    "word": "crucial",
+    "meaning": "then chốt",
+    "ipa": "/ˈkruːʃəl/",
+    "pos": "adj",
+    "example": "It is crucial to check the inventory before the end of the month.",
+    "status": "To Learn",
+    "image": "/vocab/218_crucial.png"
+  },
+  {
+    "word": "cautiously",
+    "meaning": "thận trọng",
+    "ipa": "/ˈkɔːʃəsli/",
+    "pos": "adv",
+    "example": "Invest your money cautiously and check the terms carefully.",
+    "status": "To Learn",
+    "image": "/vocab/231_cautiously.png"
+  },
+  {
+    "word": "take out",
+    "meaning": "lấy ra, rút ra",
+    "ipa": "/teɪk aʊt/",
+    "pos": "verb",
+    "example": "He took out $200 from the ATM yesterday.",
+    "status": "To Learn",
+    "image": "/vocab/238_take-out.png"
+  },
+  {
+    "word": "restricted",
+    "meaning": "hạn chế",
+    "ipa": "/rɪˈstrɪktɪd/",
+    "pos": "adj",
+    "example": "Access to the bank vault is restricted to senior staff only.",
+    "status": "To Learn",
+    "image": "/vocab/236_restricted.png"
+  },
+  {
+    "word": "tedious",
+    "meaning": "tẻ nhạt, chán",
+    "ipa": "/ˈtiːdiəs/",
+    "pos": "adj",
+    "example": "Counting thousands of items by hand is a tedious job.",
+    "status": "To Learn",
+    "image": "/vocab/226_tedious.png"
+  },
+  {
+    "word": "borrow",
+    "meaning": "mượn, vay",
+    "ipa": "/ˈbɑːroʊ/",
+    "pos": "verb",
+    "example": "She borrowed money from the bank to buy a new car.",
+    "status": "To Learn",
+    "image": "/vocab/230_borrow.png"
+  },
+  {
+    "word": "client",
+    "meaning": "khách hàng (của dịch vụ)",
+    "ipa": "/ˈklaɪənt/",
+    "pos": "noun",
+    "example": "Our firm provides tax advice to more than 200 clients.",
+    "status": "To Learn",
+    "image": "/vocab/246_client.png"
+  },
+  {
+    "word": "debt",
+    "meaning": "món nợ",
+    "ipa": "/det/",
+    "pos": "noun",
+    "example": "The company repaid its debt ahead of schedule.",
+    "status": "To Learn",
+    "image": "/vocab/247_debt.png"
+  },
+  {
+    "word": "liability",
+    "meaning": "nghĩa vụ, trách nhiệm",
+    "ipa": "/ˌlaɪəˈbɪləti/",
+    "pos": "noun",
+    "example": "The company accepted liability for the damaged goods in the warehouse.",
+    "status": "To Learn",
+    "image": "/vocab/221_liability.png"
+  },
+  {
+    "word": "verify",
+    "meaning": "xác thực",
+    "ipa": "/ˈverəfaɪ/",
+    "pos": "verb",
+    "example": "Please verify the shipment details before signing the delivery form.",
+    "status": "To Learn",
+    "image": "/vocab/227_verify.png"
+  },
+  {
+    "word": "accounting",
+    "meaning": "kế toán",
+    "ipa": "/əˈkaʊntɪŋ/",
+    "pos": "noun",
+    "example": "The accounting department prepares the monthly financial statements.",
+    "status": "To Learn",
+    "image": "/vocab/240_accounting.png"
+  },
+  {
+    "word": "accept",
+    "meaning": "chấp nhận",
+    "ipa": "/əkˈsept/",
+    "pos": "verb",
+    "example": "The bank accepts applications for new accounts online.",
+    "status": "To Learn",
+    "image": "/vocab/228_accept.png"
+  },
+  {
+    "word": "transaction",
+    "meaning": "thương vụ, giao dịch",
+    "ipa": "/trænˈzækʃən/",
+    "pos": "noun",
+    "example": "All transactions are recorded in your monthly statement.",
+    "status": "To Learn",
+    "image": "/vocab/239_transaction.png"
+  },
+  {
+    "word": "scan",
+    "meaning": "xem lướt qua",
+    "ipa": "/skæn/",
+    "pos": "verb",
+    "example": "The clerk scanned the barcode on each box as it arrived.",
+    "status": "To Learn",
+    "image": "/vocab/224_scan.png"
+  },
+  {
+    "word": "rectify",
+    "meaning": "sửa chữa",
+    "ipa": "/ˈrektəfaɪ/",
+    "pos": "verb",
+    "example": "The company rectified the billing error right away.",
+    "status": "To Learn",
+    "image": "/vocab/214_rectify.png"
+  },
+  {
+    "word": "audit",
+    "meaning": "kiểm toán",
+    "ipa": "/ˈɔːdɪt/",
+    "pos": "noun",
+    "example": "An independent firm will audit the company's accounts in March.",
+    "status": "To Learn",
+    "image": "/vocab/243_audit.png"
+  },
+  {
+    "word": "source",
+    "meaning": "nguồn",
+    "ipa": "/sɔːrs/",
+    "pos": "noun",
+    "example": "Our main source of paper is a local wholesaler.",
+    "status": "To Learn",
+    "image": "/vocab/190_source.png"
+  },
+  {
+    "word": "dedication",
+    "meaning": "sự cống hiến",
+    "ipa": "/ˌdedɪˈkeɪʃn/",
+    "pos": "noun",
+    "example": "His dedication to customer service earned him the Employee of the Year award.",
+    "status": "To Learn",
+    "image": "/vocab/161_dedication.png"
+  },
+  {
+    "word": "productive",
+    "meaning": "có năng suất",
+    "ipa": "/prəˈdʌktɪv/",
+    "pos": "adj",
+    "example": "The new software has made the whole department more productive.",
+    "status": "To Learn",
+    "image": "/vocab/165_productive.png"
+  },
+  {
+    "word": "mandatory",
+    "meaning": "bắt buộc",
+    "ipa": "/ˈmændətɔri/",
+    "pos": "adj",
+    "example": "It is mandatory for all employees to wear a name badge at work.",
+    "status": "To Learn",
+    "image": "/vocab/177_mandatory.png"
+  },
+  {
+    "word": "trend",
+    "meaning": "xu hướng",
+    "ipa": "/trend/",
+    "pos": "noun",
+    "example": "Online shopping is a growing trend among young consumers.",
+    "status": "To Learn",
+    "image": "/vocab/180_trend.png"
+  },
+  {
+    "word": "contribute",
+    "meaning": "đóng góp",
+    "ipa": "/kənˈtrɪbjuːt/",
+    "pos": "verb",
+    "example": "All employees are encouraged to contribute ideas at the monthly meeting.",
+    "status": "To Learn",
+    "image": "/vocab/160_contribute.png"
+  },
+  {
+    "word": "expand",
+    "meaning": "mở rộng",
+    "ipa": "/ɪkˈspænd/",
+    "pos": "verb",
+    "example": "The company plans to expand its chain of stores into three new cities.",
+    "status": "To Learn",
+    "image": "/vocab/174_expand.png"
+  },
+  {
+    "word": "maintain",
+    "meaning": "duy trì",
+    "ipa": "/meɪnˈteɪn/",
+    "pos": "verb",
+    "example": "We maintain a list of approved suppliers for office goods.",
+    "status": "To Learn",
+    "image": "/vocab/185_maintain.png"
+  },
+  {
+    "word": "merit",
+    "meaning": "sự xuất sắc",
+    "ipa": "/ˈmerɪt/",
+    "pos": "noun",
+    "example": "Promotions are based on merit, not on how long you have worked here.",
+    "status": "To Learn",
+    "image": "/vocab/163_merit.png"
+  },
+  {
+    "word": "behavior",
+    "meaning": "cách cư xử",
+    "ipa": "/bɪˈheɪvjər/",
+    "pos": "noun",
+    "example": "The survey studies consumer behavior during the holiday season.",
+    "status": "To Learn",
+    "image": "/vocab/171_behavior.png"
+  },
+  {
+    "word": "integral",
+    "meaning": "thiết yếu",
+    "ipa": "/ˈɪntɪɡrəl/",
+    "pos": "adj",
+    "example": "Fast shipping is an integral part of our customer service.",
+    "status": "To Learn",
+    "image": "/vocab/196_integral.png"
+  },
+  {
+    "word": "quality",
+    "meaning": "chất lượng",
+    "ipa": "/ˈkwɑːləti/",
+    "pos": "noun",
+    "example": "We check the quality of every shipment before payment.",
+    "status": "To Learn",
+    "image": "/vocab/188_quality.png"
+  },
+  {
+    "word": "strict",
+    "meaning": "nghiêm ngặt",
+    "ipa": "/strɪkt/",
+    "pos": "adj",
+    "example": "The store has a strict return policy for electronic items.",
+    "status": "To Learn",
+    "image": "/vocab/179_strict.png"
+  },
+  {
+    "word": "smooth",
+    "meaning": "trôi chảy, suôn sẻ",
+    "ipa": "/smuːð/",
+    "pos": "adj",
+    "example": "The new ordering system ensures a smooth delivery process.",
+    "status": "To Learn",
+    "image": "/vocab/189_smooth.png"
+  },
+  {
+    "word": "checkout",
+    "meaning": "quầy thanh toán",
+    "ipa": "/ˈtʃekaʊt/",
+    "pos": "noun",
+    "example": "Please proceed to the checkout counter to pay for your items.",
+    "status": "To Learn",
+    "image": "/vocab/172_checkout.png"
+  },
+  {
+    "word": "comfort",
+    "meaning": "an ủi",
+    "ipa": "/ˈkʌmfərt/",
+    "pos": "verb",
+    "example": "The manager comforted the upset customer and offered a full refund.",
+    "status": "To Learn",
+    "image": "/vocab/173_comfort.png"
+  },
+  {
+    "word": "achievement",
+    "meaning": "thành tựu",
+    "ipa": "/əˈtʃiːvmənt/",
+    "pos": "noun",
+    "example": "Her greatest achievement was leading the team to record sales last year.",
+    "status": "To Learn",
+    "image": "/vocab/159_achievement.png"
+  },
+  {
+    "word": "minimize",
+    "meaning": "giảm thiểu",
+    "ipa": "/ˈmɪnəmaɪz/",
+    "pos": "verb",
+    "example": "The new system helps minimize shipping costs and delivery time.",
+    "status": "To Learn",
+    "image": "/vocab/198_minimize.png"
+  },
+  {
+    "word": "catalog",
+    "meaning": "danh mục",
+    "ipa": "/ˈkætlɔːɡ/",
+    "pos": "noun",
+    "example": "Our new product catalog lists over five hundred items available for order.",
+    "status": "To Learn",
+    "image": "/vocab/194_catalog.png"
+  },
+  {
+    "word": "delicately",
+    "meaning": "một cách khéo léo",
+    "ipa": "/ˈdelɪkətli/",
+    "pos": "adv",
+    "example": "The HR director delicately explained the new pay policy to the staff.",
+    "status": "To Learn",
+    "image": "/vocab/151_delicately.png"
+  },
+  {
+    "word": "value",
+    "meaning": "định giá",
+    "ipa": "/ˈvæljuː/",
+    "pos": "verb",
+    "example": "The property was valued at over two million dollars.",
+    "status": "To Learn",
+    "image": "/vocab/168_value.png"
+  },
+  {
+    "word": "enterprise",
+    "meaning": "công ty",
+    "ipa": "/ˈentərpraɪz/",
+    "pos": "noun",
+    "example": "The small enterprise supplies office equipment to local schools.",
+    "status": "To Learn",
+    "image": "/vocab/182_enterprise.png"
+  },
+  {
+    "word": "loyal",
+    "meaning": "trung thành",
+    "ipa": "/ˈlɔɪəl/",
+    "pos": "adj",
+    "example": "The company rewards its loyal customers with special discounts.",
+    "status": "To Learn",
+    "image": "/vocab/162_loyal.png"
+  },
+  {
+    "word": "essential",
+    "meaning": "thiết yếu",
+    "ipa": "/ɪˈsenʃəl/",
+    "pos": "adj",
+    "example": "It is essential to keep enough stationery in stock.",
+    "status": "To Learn",
+    "image": "/vocab/183_essential.png"
+  },
+  {
+    "word": "promote",
+    "meaning": "thăng chức",
+    "ipa": "/prəˈmoʊt/",
+    "pos": "verb",
+    "example": "She was promoted to regional manager after five years with the company.",
+    "status": "To Learn",
+    "image": "/vocab/166_promote.png"
+  },
+  {
+    "word": "prerequisite",
+    "meaning": "điều kiện tiên quyết",
+    "ipa": "/ˌpriːˈrekwəzɪt/",
+    "pos": "noun",
+    "example": "A purchase order is a prerequisite for ordering supplies.",
+    "status": "To Learn",
+    "image": "/vocab/187_prerequisite.png"
+  },
+  {
+    "word": "diversify",
+    "meaning": "đa dạng hóa",
+    "ipa": "/daɪˈvɜːrsəfaɪ/",
+    "pos": "verb",
+    "example": "The company plans to diversify its product line next year.",
+    "status": "To Learn",
+    "image": "/vocab/181_diversify.png"
+  },
+  {
+    "word": "obvious",
+    "meaning": "rõ ràng",
+    "ipa": "/ˈɑːbviəs/",
+    "pos": "adj",
+    "example": "It was obvious from the report that sales had improved this quarter.",
+    "status": "To Learn",
+    "image": "/vocab/164_obvious.png"
+  },
+  {
+    "word": "carrier",
+    "meaning": "người vận chuyển, hãng vận",
+    "ipa": "/ˈkæriər/",
+    "pos": "noun",
+    "example": "The carrier delivered the package to our office yesterday afternoon.",
+    "status": "To Learn",
+    "image": "/vocab/193_carrier.png"
+  },
+  {
+    "word": "bear",
+    "meaning": "chịu đựng",
+    "ipa": "/ber/",
+    "pos": "verb",
+    "example": "The company had to bear the extra cost of the delayed shipment.",
+    "status": "To Learn",
+    "image": "/vocab/170_bear.png"
+  },
+  {
+    "word": "vest",
+    "meaning": "trao quyền cho",
+    "ipa": "/vest/",
+    "pos": "verb",
+    "example": "Your pension benefits vest after five years with the company.",
+    "status": "To Learn",
+    "image": "/vocab/157_vest.png"
+  },
+  {
+    "word": "accurately",
+    "meaning": "chính xác",
+    "ipa": "/ˈækjərətli/",
+    "pos": "adv",
+    "example": "Please fill in the shipping address accurately to avoid delivery delays.",
+    "status": "To Learn",
+    "image": "/vocab/192_accurately.png"
+  },
+  {
+    "word": "on hand",
+    "meaning": "sẵn có",
+    "ipa": "/ɑːn hænd/",
+    "pos": "adj",
+    "example": "We have fifty units on hand and can ship them today.",
+    "status": "To Learn",
+    "image": "/vocab/199_on-hand.png"
+  },
+  {
+    "word": "retire",
+    "meaning": "nghỉ hưu",
+    "ipa": "/rɪˈtaɪər/",
+    "pos": "verb",
+    "example": "Mr. Tanaka plans to retire at the end of this year.",
+    "status": "To Learn",
+    "image": "/vocab/156_retire.png"
+  },
+  {
+    "word": "inventory",
+    "meaning": "hàng tồn kho",
+    "ipa": "/ˈɪnvəntɔːri/",
+    "pos": "noun",
+    "example": "We check our inventory at the end of every month.",
+    "status": "To Learn",
+    "image": "/vocab/197_inventory.png"
+  },
+  {
+    "word": "raise",
+    "meaning": "sự tăng lương",
+    "ipa": "/reɪz/",
+    "pos": "noun",
+    "example": "She received a 10% raise after her performance review.",
+    "status": "To Learn",
+    "image": "/vocab/155_raise.png"
+  },
+  {
+    "word": "eligible",
+    "meaning": "đủ tư cách",
+    "ipa": "/ˈelɪdʒəbl/",
+    "pos": "adj",
+    "example": "Employees with five years of service are eligible for a pension.",
+    "status": "To Learn",
+    "image": "/vocab/152_eligible.png"
+  },
+  {
+    "word": "obtain",
+    "meaning": "thu được",
+    "ipa": "/əbˈteɪn/",
+    "pos": "verb",
+    "example": "You can obtain a discount by ordering in bulk.",
+    "status": "To Learn",
+    "image": "/vocab/186_obtain.png"
+  },
+  {
+    "word": "merchandise",
+    "meaning": "hàng hóa",
+    "ipa": "/ˈmɜrtʃəndaɪs/",
+    "pos": "noun",
+    "example": "The store displays its newest merchandise in the front window.",
+    "status": "To Learn",
+    "image": "/vocab/178_merchandise.png"
+  },
+  {
+    "word": "recognition",
+    "meaning": "sự công nhận",
+    "ipa": "/ˌrekəɡˈnɪʃn/",
+    "pos": "noun",
+    "example": "The award was given in recognition of her outstanding work.",
+    "status": "To Learn",
+    "image": "/vocab/167_recognition.png"
+  },
+  {
+    "word": "flexible",
+    "meaning": "linh động",
+    "ipa": "/ˈfleksəbl/",
+    "pos": "adj",
+    "example": "The firm offers flexible working hours and remote options.",
+    "status": "To Learn",
+    "image": "/vocab/153_flexible.png"
+  },
+  {
+    "word": "negotiate",
+    "meaning": "thương lượng",
+    "ipa": "/nəˈɡoʊʃieɪt/",
+    "pos": "verb",
+    "example": "The union will negotiate higher wages with management next week.",
+    "status": "To Learn",
+    "image": "/vocab/154_negotiate.png"
+  },
+  {
+    "word": "bargain",
+    "meaning": "mặc cả",
+    "ipa": "/ˈbɑrɡən/",
+    "pos": "verb",
+    "example": "The customer tried to bargain for a lower price at the market.",
+    "status": "To Learn",
+    "image": "/vocab/169_bargain.png"
+  },
+  {
+    "word": "item",
+    "meaning": "món hàng",
+    "ipa": "/ˈaɪtəm/",
+    "pos": "noun",
+    "example": "Please return the item to the store within 30 days for a full refund.",
+    "status": "To Learn",
+    "image": "/vocab/176_item.png"
+  },
+  {
+    "word": "stationery",
+    "meaning": "văn phòng phẩm",
+    "ipa": "/ˈsteɪʃəneri/",
+    "pos": "noun",
+    "example": "Please order more stationery before the end of the month.",
+    "status": "To Learn",
+    "image": "/vocab/191_stationery.png"
+  },
+  {
+    "word": "remember",
+    "meaning": "nhớ",
+    "ipa": "/rɪˈmembər/",
+    "pos": "verb",
+    "example": "Please remember to include the order number in your email.",
+    "status": "To Learn",
+    "image": "/vocab/200_remember.png"
+  },
+  {
+    "word": "wage",
+    "meaning": "tiền lương",
+    "ipa": "/weɪdʒ/",
+    "pos": "noun",
+    "example": "The minimum wage will increase in January.",
+    "status": "To Learn",
+    "image": "/vocab/158_wage.png"
+  },
+  {
+    "word": "fulfill",
+    "meaning": "hoàn thành",
+    "ipa": "/fʊlˈfɪl/",
+    "pos": "verb",
+    "example": "The warehouse team fulfilled all of yesterday's orders before noon.",
+    "status": "To Learn",
+    "image": "/vocab/195_fulfill.png"
+  },
+  {
+    "word": "explore",
+    "meaning": "khám phá",
+    "ipa": "/ɪkˈsplɔr/",
+    "pos": "verb",
+    "example": "We are exploring new ways to improve the shopping experience.",
+    "status": "To Learn",
+    "image": "/vocab/175_explore.png"
+  },
+  {
+    "word": "function",
+    "meaning": "hoạt động",
+    "ipa": "/ˈfʌŋkʃən/",
+    "pos": "verb",
+    "example": "The new printer functions well even after heavy use.",
+    "status": "To Learn",
+    "image": "/vocab/184_function.png"
+  },
+  {
     "word": "appreciation",
     "meaning": "sự cảm kích",
     "ipa": "/əˌpriːʃiˈeɪʃn/",
     "pos": "noun",
     "example": "The manager expressed her appreciation for the team's hard work.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/084_appreciation.png"
   },
   {
     "word": "durable",
@@ -13,7 +1031,8 @@
     "ipa": "/ˈdʊrəbəl/",
     "pos": "adj",
     "example": "The company bought durable laptops for its sales team.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/077_durable.png"
   },
   {
     "word": "get in touch",
@@ -21,7 +1040,8 @@
     "ipa": "/ɡet ɪn tʌtʃ/",
     "pos": "verb",
     "example": "Please get in touch with the organizer if you have any questions.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/053_get-in-touch.png"
   },
   {
     "word": "casually",
@@ -29,7 +1049,8 @@
     "ipa": "/ˈkæʒuəli/",
     "pos": "adv",
     "example": "Employees may dress casually on Fridays.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/086_casually.png"
   },
   {
     "word": "search",
@@ -37,7 +1058,8 @@
     "ipa": "/sɜːrtʃ/",
     "pos": "verb",
     "example": "Use the search bar to search for the file by name.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/070_search.png"
   },
   {
     "word": "session",
@@ -45,7 +1067,8 @@
     "ipa": "/ˈseʃn/",
     "pos": "noun",
     "example": "The afternoon session will focus on new marketing strategies.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/059_session.png"
   },
   {
     "word": "delete",
@@ -53,7 +1076,8 @@
     "ipa": "/dɪˈliːt/",
     "pos": "verb",
     "example": "You should delete old files to free up disk space.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/064_delete.png"
   },
   {
     "word": "capacity",
@@ -61,7 +1085,8 @@
     "ipa": "/kəˈpæsəti/",
     "pos": "noun",
     "example": "This server has a storage capacity of two terabytes.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/076_capacity.png"
   },
   {
     "word": "reduction",
@@ -69,7 +1094,8 @@
     "ipa": "/rɪˈdʌkʃən/",
     "pos": "noun",
     "example": "The new system led to a reduction in printing costs.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/082_reduction.png"
   },
   {
     "word": "stock",
@@ -77,7 +1103,8 @@
     "ipa": "/stɑːk/",
     "pos": "verb",
     "example": "The supply room is stocked with paper and ink cartridges.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/083_stock.png"
   },
   {
     "word": "replace",
@@ -85,7 +1112,8 @@
     "ipa": "/rɪˈpleɪs/",
     "pos": "verb",
     "example": "We need to replace the old printer with a faster model.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/099_replace.png"
   },
   {
     "word": "process",
@@ -93,7 +1121,8 @@
     "ipa": "/ˈprɑːses/",
     "pos": "verb",
     "example": "It takes about three days to process a refund request.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/098_process.png"
   },
   {
     "word": "network",
@@ -101,7 +1130,8 @@
     "ipa": "/ˈnetwərk/",
     "pos": "noun",
     "example": "The company is building a network of suppliers across Asia.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/096_network.png"
   },
   {
     "word": "physically",
@@ -109,7 +1139,8 @@
     "ipa": "/ˈfɪzɪkli/",
     "pos": "adv",
     "example": "Employees must be physically present at the training session.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/079_physically.png"
   },
   {
     "word": "attend",
@@ -117,7 +1148,8 @@
     "ipa": "/əˈtend/",
     "pos": "verb",
     "example": "Over 300 managers will attend the annual conference.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/052_attend.png"
   },
   {
     "word": "code",
@@ -125,7 +1157,8 @@
     "ipa": "/koʊd/",
     "pos": "noun",
     "example": "All staff members must follow the company's dress code.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/087_code.png"
   },
   {
     "word": "glimpse",
@@ -133,7 +1166,8 @@
     "ipa": "/ɡlɪmps/",
     "pos": "noun",
     "example": "We caught a glimpse of the new office before it officially opened.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/089_glimpse.png"
   },
   {
     "word": "figure out",
@@ -141,7 +1175,8 @@
     "ipa": "/ˈfɪɡjər aʊt/",
     "pos": "verb",
     "example": "The technician figured out why the printer kept jamming.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/068_figure-out.png"
   },
   {
     "word": "display",
@@ -149,7 +1184,8 @@
     "ipa": "/dɪˈspleɪ/",
     "pos": "verb",
     "example": "The screen displays the flight schedule in real time.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/065_display.png"
   },
   {
     "word": "warning",
@@ -157,7 +1193,8 @@
     "ipa": "/ˈwɔːrnɪŋ/",
     "pos": "noun",
     "example": "A warning appeared on the screen before the system restarted.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/072_warning.png"
   },
   {
     "word": "allocate",
@@ -165,7 +1202,8 @@
     "ipa": "/ˈæləkeɪt/",
     "pos": "verb",
     "example": "The manager allocated more funds to the IT department this year.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/062_allocate.png"
   },
   {
     "word": "affordable",
@@ -173,7 +1211,8 @@
     "ipa": "/əˈfɔːrdəbəl/",
     "pos": "adj",
     "example": "The new printer is affordable enough for every department.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/073_affordable.png"
   },
   {
     "word": "select",
@@ -181,7 +1220,8 @@
     "ipa": "/səˈlekt/",
     "pos": "verb",
     "example": "The committee will select a speaker for the opening session.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/058_select.png"
   },
   {
     "word": "association",
@@ -189,7 +1229,8 @@
     "ipa": "/əˌsoʊsiˈeɪʃn/",
     "pos": "noun",
     "example": "The company has a long association with the hotel chain.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/051_association.png"
   },
   {
     "word": "initiative",
@@ -197,7 +1238,8 @@
     "ipa": "/ɪˈnɪʃətɪv/",
     "pos": "noun",
     "example": "The new recycling initiative starts next month.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/078_initiative.png"
   },
   {
     "word": "register",
@@ -205,7 +1247,8 @@
     "ipa": "/ˈredʒɪstər/",
     "pos": "verb",
     "example": "Please register online before the end of this week.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/057_register.png"
   },
   {
     "word": "hold",
@@ -213,7 +1256,8 @@
     "ipa": "/hoʊld/",
     "pos": "verb",
     "example": "The new convention center can hold more than 1,000 participants.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/054_hold.png"
   },
   {
     "word": "as needed",
@@ -221,7 +1265,8 @@
     "ipa": "/əz ˈniːdɪd/",
     "pos": "adv",
     "example": "Please order replacement toner as needed.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/074_as-needed.png"
   },
   {
     "word": "location",
@@ -229,7 +1274,8 @@
     "ipa": "/loʊˈkeɪʃn/",
     "pos": "noun",
     "example": "The location of the conference has not been announced yet.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/055_location.png"
   },
   {
     "word": "facilitate",
@@ -237,7 +1283,8 @@
     "ipa": "/fəˈsɪlɪteɪt/",
     "pos": "verb",
     "example": "The new software facilitates communication between branch offices.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/095_facilitate.png"
   },
   {
     "word": "practice",
@@ -245,7 +1292,8 @@
     "ipa": "/ˈpræktɪs/",
     "pos": "verb",
     "example": "New employees practice answering customer calls every morning.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/091_practice.png"
   },
   {
     "word": "ignore",
@@ -253,7 +1301,8 @@
     "ipa": "/ɪɡˈnɔːr/",
     "pos": "verb",
     "example": "Do not ignore the error message on the screen.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/069_ignore.png"
   },
   {
     "word": "take part in",
@@ -261,7 +1310,8 @@
     "ipa": "/teɪk pɑːrt ɪn/",
     "pos": "verb",
     "example": "All employees are encouraged to take part in the workshop.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/060_take-part-in.png"
   },
   {
     "word": "shut down",
@@ -269,7 +1319,8 @@
     "ipa": "/ʃʌt daʊn/",
     "pos": "verb",
     "example": "Remember to shut down your computer before you leave the office.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/071_shut-down.png"
   },
   {
     "word": "access",
@@ -277,7 +1328,8 @@
     "ipa": "/ˈækses/",
     "pos": "verb",
     "example": "Employees can access the database from any office computer.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/061_access.png"
   },
   {
     "word": "outdated",
@@ -285,7 +1337,8 @@
     "ipa": "/ˌaʊtˈdeɪtɪd/",
     "pos": "adj",
     "example": "The outdated manual has been replaced with an online guide.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/090_outdated.png"
   },
   {
     "word": "revolution",
@@ -293,7 +1346,8 @@
     "ipa": "/ˌrevəˈluːʃn/",
     "pos": "noun",
     "example": "The internet caused a revolution in the way people do business.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/100_revolution.png"
   },
   {
     "word": "expose",
@@ -301,7 +1355,8 @@
     "ipa": "/ɪkˈspoʊz/",
     "pos": "verb",
     "example": "The training program will expose new hires to real customer cases.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/088_expose.png"
   },
   {
     "word": "verbal",
@@ -309,7 +1364,8 @@
     "ipa": "/ˈvɜːrbəl/",
     "pos": "adj",
     "example": "Please confirm your verbal agreement with a signed contract.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/093_verbal.png"
   },
   {
     "word": "compatible",
@@ -317,7 +1373,8 @@
     "ipa": "/kəmˈpætəbəl/",
     "pos": "adj",
     "example": "Please check that the software is compatible with your operating system.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/063_compatible.png"
   },
   {
     "word": "recur",
@@ -325,7 +1382,8 @@
     "ipa": "/rɪˈkɜːr/",
     "pos": "verb",
     "example": "If the error recurs, please contact technical support.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/081_recur.png"
   },
   {
     "word": "disk",
@@ -333,7 +1391,8 @@
     "ipa": "/dɪsk/",
     "pos": "noun",
     "example": "Please save the file on the disk before you leave the office.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/094_disk.png"
   },
   {
     "word": "duplicate",
@@ -341,7 +1400,8 @@
     "ipa": "/ˈduːplɪkeɪt/",
     "pos": "verb",
     "example": "Please do not duplicate this document without permission.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/066_duplicate.png"
   },
   {
     "word": "be in charge of",
@@ -349,7 +1409,8 @@
     "ipa": "/bi ɪn ˈtʃɑːrdʒ əv/",
     "pos": "verb",
     "example": "Ms. Lee is in charge of the office equipment budget.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/075_be-in-charge-of.png"
   },
   {
     "word": "reinforce",
@@ -357,7 +1418,8 @@
     "ipa": "/ˌriːɪnˈfɔːrs/",
     "pos": "verb",
     "example": "The workshop will reinforce the skills learned in the training course.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/092_reinforce.png"
   },
   {
     "word": "overcrowded",
@@ -365,7 +1427,8 @@
     "ipa": "/ˌoʊvərˈkraʊdɪd/",
     "pos": "adj",
     "example": "The meeting room was overcrowded, so some people had to stand.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/056_overcrowded.png"
   },
   {
     "word": "failure",
@@ -373,7 +1436,8 @@
     "ipa": "/ˈfeɪljər/",
     "pos": "noun",
     "example": "A power failure caused the system to stop working.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/067_failure.png"
   },
   {
     "word": "popularity",
@@ -381,7 +1445,8 @@
     "ipa": "/ˌpɑːpjəˈlærəti/",
     "pos": "noun",
     "example": "The popularity of online shopping has grown rapidly in recent years.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/097_popularity.png"
   },
   {
     "word": "provider",
@@ -389,7 +1454,8 @@
     "ipa": "/prəˈvaɪdər/",
     "pos": "noun",
     "example": "Our internet provider offers faster service at no extra cost.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/080_provider.png"
   },
   {
     "word": "bring in",
@@ -397,7 +1463,8 @@
     "ipa": "/brɪŋ ɪn/",
     "pos": "verb",
     "example": "The company plans to bring in new staff for the holiday season.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/085_bring-in.png"
   },
   {
     "word": "recruit",
@@ -405,7 +1472,26 @@
     "ipa": "/rɪˈkrut/",
     "pos": "verb",
     "example": "The firm plans to recruit twenty new sales representatives this year.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/127_recruit.png"
+  },
+  {
+    "word": "mentor",
+    "meaning": "người cố vấn",
+    "ipa": "/ˈmentər/",
+    "pos": "noun",
+    "example": "Each new employee is paired with a mentor for the first six months.",
+    "status": "To Learn",
+    "image": "/vocab/143_mentor.png"
+  },
+  {
+    "word": "success",
+    "meaning": "sự thành công",
+    "ipa": "/səkˈses/",
+    "pos": "noun",
+    "example": "The success of the new store exceeded everyone's expectations.",
+    "status": "To Learn",
+    "image": "/vocab/145_success.png"
   },
   {
     "word": "accomplish",
@@ -413,7 +1499,26 @@
     "ipa": "/əˈkɑmplɪʃ/",
     "pos": "verb",
     "example": "She accomplished all of her goals within her first year at the company.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/119_accomplish.png"
+  },
+  {
+    "word": "apply",
+    "meaning": "xin việc",
+    "ipa": "/əˈplaɪ/",
+    "pos": "verb",
+    "example": "He applied for the marketing position last week.",
+    "status": "To Learn",
+    "image": "/vocab/131_apply.png"
+  },
+  {
+    "word": "constantly",
+    "meaning": "liên tục",
+    "ipa": "/ˈkɑːnstəntli/",
+    "pos": "adv",
+    "example": "The company is constantly looking for talented employees.",
+    "status": "To Learn",
+    "image": "/vocab/135_constantly.png"
   },
   {
     "word": "layout",
@@ -421,7 +1526,17 @@
     "ipa": "/ˈleɪaʊt/",
     "pos": "noun",
     "example": "The new layout of the office makes it easier to work together.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/112_layout.png"
+  },
+  {
+    "word": "expert",
+    "meaning": "chuyên gia",
+    "ipa": "/ˈekspɜːrt/",
+    "pos": "noun",
+    "example": "The company hired an expert to train the new staff.",
+    "status": "To Learn",
+    "image": "/vocab/136_expert.png"
   },
   {
     "word": "candidate",
@@ -429,7 +1544,8 @@
     "ipa": "/ˈkændɪdeɪt/",
     "pos": "noun",
     "example": "The hiring manager will interview the top three candidates next week.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/121_candidate.png"
   },
   {
     "word": "store",
@@ -437,7 +1553,17 @@
     "ipa": "/stɔːr/",
     "pos": "verb",
     "example": "You can store up to 10,000 files on this hard drive.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/104_store.png"
+  },
+  {
+    "word": "call in",
+    "meaning": "gọi vào",
+    "ipa": "/ˈkɔːl ɪn/",
+    "pos": "verb",
+    "example": "The manager called in the applicant for a second interview.",
+    "status": "To Learn",
+    "image": "/vocab/133_call-in.png"
   },
   {
     "word": "assemble",
@@ -445,7 +1571,8 @@
     "ipa": "/əˈsembəl/",
     "pos": "verb",
     "example": "Please assemble all the documents before the meeting starts.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/106_assemble.png"
   },
   {
     "word": "bring together",
@@ -453,7 +1580,17 @@
     "ipa": "/brɪŋ təˈɡeðər/",
     "pos": "verb",
     "example": "The workshop brings together managers from all departments to share ideas.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/120_bring-together.png"
+  },
+  {
+    "word": "basis",
+    "meaning": "nền tảng",
+    "ipa": "/ˈbeɪsɪs/",
+    "pos": "noun",
+    "example": "Employees are paid on a monthly basis.",
+    "status": "To Learn",
+    "image": "/vocab/148_basis.png"
   },
   {
     "word": "commensurate",
@@ -461,7 +1598,8 @@
     "ipa": "/kəˈmenʃərət/",
     "pos": "adj",
     "example": "The salary will be commensurate with experience and qualifications.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/123_commensurate.png"
   },
   {
     "word": "abundant",
@@ -469,7 +1607,8 @@
     "ipa": "/əˈbʌndənt/",
     "pos": "adj",
     "example": "There was an abundant supply of qualified candidates for the job.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/118_abundant.png"
   },
   {
     "word": "come up with",
@@ -477,7 +1616,17 @@
     "ipa": "/kʌm ʌp wɪð/",
     "pos": "verb",
     "example": "The team needs to come up with a new plan to attract more applicants.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/122_come-up-with.png"
+  },
+  {
+    "word": "generate",
+    "meaning": "tạo ra",
+    "ipa": "/ˈdʒenəreɪt/",
+    "pos": "verb",
+    "example": "The new marketing campaign generated a lot of interest from customers.",
+    "status": "To Learn",
+    "image": "/vocab/141_generate.png"
   },
   {
     "word": "register",
@@ -485,7 +1634,17 @@
     "ipa": "/ˈredʒɪstər/",
     "pos": "verb",
     "example": "Please register for the conference before Friday.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/116_register.png"
+  },
+  {
+    "word": "reject",
+    "meaning": "từ chối",
+    "ipa": "/rɪˈdʒekt/",
+    "pos": "verb",
+    "example": "The committee decided to reject the proposal because of its high cost.",
+    "status": "To Learn",
+    "image": "/vocab/144_reject.png"
   },
   {
     "word": "fold",
@@ -493,7 +1652,17 @@
     "ipa": "/foʊld/",
     "pos": "verb",
     "example": "Fold the letter in half before you put it in the envelope.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/111_fold.png"
+  },
+  {
+    "word": "ability",
+    "meaning": "khả năng",
+    "ipa": "/əˈbɪləti/",
+    "pos": "noun",
+    "example": "Her ability to speak three languages helped her get the job.",
+    "status": "To Learn",
+    "image": "/vocab/130_ability.png"
   },
   {
     "word": "time-consuming",
@@ -501,7 +1670,17 @@
     "ipa": "/ˈtaɪmkənsumɪŋ/",
     "pos": "adj",
     "example": "Reviewing hundreds of applications is a time-consuming process.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/129_time-consuming.png"
+  },
+  {
+    "word": "confidence",
+    "meaning": "sự tự tin",
+    "ipa": "/ˈkɑːnfɪdəns/",
+    "pos": "noun",
+    "example": "She answered every question with confidence.",
+    "status": "To Learn",
+    "image": "/vocab/134_confidence.png"
   },
   {
     "word": "revise",
@@ -509,7 +1688,17 @@
     "ipa": "/rɪˈvaɪz/",
     "pos": "verb",
     "example": "The secretary revised the letter and sent it again.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/117_revise.png"
+  },
+  {
+    "word": "training",
+    "meaning": "tập huấn",
+    "ipa": "/ˈtreɪnɪŋ/",
+    "pos": "noun",
+    "example": "All new hires must complete two weeks of training before starting work.",
+    "status": "To Learn",
+    "image": "/vocab/146_training.png"
   },
   {
     "word": "qualification",
@@ -517,7 +1706,8 @@
     "ipa": "/ˌkwɑlɪfɪˈkeɪʃən/",
     "pos": "noun",
     "example": "A degree in engineering is a required qualification for this role.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/126_qualification.png"
   },
   {
     "word": "express",
@@ -525,7 +1715,8 @@
     "ipa": "/ɪkˈspres/",
     "pos": "adj",
     "example": "We sent the contract by express mail so it would arrive tomorrow.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/110_express.png"
   },
   {
     "word": "proof",
@@ -533,7 +1724,8 @@
     "ipa": "/pruːf/",
     "pos": "noun",
     "example": "Please check the proof of the brochure carefully for any errors.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/115_proof.png"
   },
   {
     "word": "profile",
@@ -541,7 +1733,17 @@
     "ipa": "/ˈproʊfaɪl/",
     "pos": "noun",
     "example": "Please review the candidate's profile before the interview.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/125_profile.png"
+  },
+  {
+    "word": "update",
+    "meaning": "cập nhật",
+    "ipa": "/ʌpˈdeɪt/",
+    "pos": "verb",
+    "example": "Please update your contact information with the human resources department.",
+    "status": "To Learn",
+    "image": "/vocab/147_update.png"
   },
   {
     "word": "match",
@@ -549,7 +1751,8 @@
     "ipa": "/mætʃ/",
     "pos": "noun",
     "example": "Her skills are a perfect match for the requirements of the position.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/124_match.png"
   },
   {
     "word": "skill",
@@ -557,7 +1760,8 @@
     "ipa": "/skɪl/",
     "pos": "noun",
     "example": "Good communication skills are essential for this position.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/102_skill.png"
   },
   {
     "word": "mention",
@@ -565,7 +1769,17 @@
     "ipa": "/ˈmenʃn/",
     "pos": "verb",
     "example": "Please mention the order number in your email.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/113_mention.png"
+  },
+  {
+    "word": "compensate",
+    "meaning": "bù đắp",
+    "ipa": "/ˈkɑmpənseɪt/",
+    "pos": "verb",
+    "example": "The company will compensate employees for their travel expenses.",
+    "status": "To Learn",
+    "image": "/vocab/150_compensate.png"
   },
   {
     "word": "petition",
@@ -573,7 +1787,8 @@
     "ipa": "/pəˈtɪʃn/",
     "pos": "noun",
     "example": "The employees signed a petition asking for longer lunch breaks.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/114_petition.png"
   },
   {
     "word": "sharp",
@@ -581,7 +1796,26 @@
     "ipa": "/ʃɑːrp/",
     "pos": "adj",
     "example": "She has a sharp mind and solves problems quickly.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/101_sharp.png"
+  },
+  {
+    "word": "benefit",
+    "meaning": "lợi ích",
+    "ipa": "/ˈbenəfɪt/",
+    "pos": "noun",
+    "example": "The company offers excellent health benefits to all full-time staff.",
+    "status": "To Learn",
+    "image": "/vocab/149_benefit.png"
+  },
+  {
+    "word": "hire",
+    "meaning": "thuê",
+    "ipa": "/ˈhaɪər/",
+    "pos": "verb",
+    "example": "The firm plans to hire ten new employees this year.",
+    "status": "To Learn",
+    "image": "/vocab/142_hire.png"
   },
   {
     "word": "complication",
@@ -589,7 +1823,8 @@
     "ipa": "/ˌkɑːmpləˈkeɪʃn/",
     "pos": "noun",
     "example": "A complication with the delivery delayed the shipment by two days.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/108_complication.png"
   },
   {
     "word": "submit",
@@ -597,7 +1832,8 @@
     "ipa": "/səbˈmɪt/",
     "pos": "verb",
     "example": "Applicants must submit their résumés by Friday.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/128_submit.png"
   },
   {
     "word": "software",
@@ -605,7 +1841,8 @@
     "ipa": "/ˈsɔːftwer/",
     "pos": "noun",
     "example": "The IT team installed new accounting software last week.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/103_software.png"
   },
   {
     "word": "beforehand",
@@ -613,7 +1850,17 @@
     "ipa": "/bɪˈfɔːrhænd/",
     "pos": "adv",
     "example": "The manager asked us to read the report beforehand.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/107_beforehand.png"
+  },
+  {
+    "word": "hesitant",
+    "meaning": "lưỡng lự",
+    "ipa": "/ˈhezɪtənt/",
+    "pos": "adj",
+    "example": "He was hesitant about accepting the job offer.",
+    "status": "To Learn",
+    "image": "/vocab/137_hesitant.png"
   },
   {
     "word": "technical",
@@ -621,7 +1868,17 @@
     "ipa": "/ˈteknɪkl/",
     "pos": "adj",
     "example": "Please contact the technical support team if the system fails.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/105_technical.png"
+  },
+  {
+    "word": "present",
+    "meaning": "trình bày",
+    "ipa": "/prɪˈzent/",
+    "pos": "verb",
+    "example": "She presented her ideas clearly at the interview.",
+    "status": "To Learn",
+    "image": "/vocab/138_present.png"
   },
   {
     "word": "courier",
@@ -629,7 +1886,35 @@
     "ipa": "/ˈkʊriər/",
     "pos": "noun",
     "example": "The courier delivered the package to our office this morning.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/109_courier.png"
+  },
+  {
+    "word": "background",
+    "meaning": "kiến thức, kinh nghiệm",
+    "ipa": "/ˈbækɡraʊnd/",
+    "pos": "noun",
+    "example": "She has a strong background in finance.",
+    "status": "To Learn",
+    "image": "/vocab/132_background.png"
+  },
+  {
+    "word": "weakness",
+    "meaning": "điểm yếu",
+    "ipa": "/ˈwiːknəs/",
+    "pos": "noun",
+    "example": "One of his weaknesses is that he worries too much.",
+    "status": "To Learn",
+    "image": "/vocab/139_weakness.png"
+  },
+  {
+    "word": "conduct",
+    "meaning": "tiến hành",
+    "ipa": "/kənˈdʌkt/",
+    "pos": "verb",
+    "example": "The company will conduct interviews for the new position next week.",
+    "status": "To Learn",
+    "image": "/vocab/140_conduct.png"
   },
   {
     "word": "risk",
@@ -637,7 +1922,8 @@
     "ipa": "/rɪsk/",
     "pos": "noun",
     "example": "There is a risk that the shipment will arrive late.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/045_risk.png"
   },
   {
     "word": "evaluate",
@@ -645,7 +1931,8 @@
     "ipa": "/ɪˈvæljueɪt/",
     "pos": "verb",
     "example": "We need to evaluate the results before making a final decision.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/041_evaluate.png"
   },
   {
     "word": "satisfaction",
@@ -653,7 +1940,8 @@
     "ipa": "/ˌsætɪsˈfækʃn/",
     "pos": "noun",
     "example": "Customer satisfaction is our top priority in every department.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/024_satisfaction.png"
   },
   {
     "word": "characteristic",
@@ -661,7 +1949,8 @@
     "ipa": "/ˌkærəktəˈrɪstɪk/",
     "pos": "noun",
     "example": "One characteristic of this laptop is its long battery life.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/025_characteristic.png"
   },
   {
     "word": "productive",
@@ -669,7 +1958,8 @@
     "ipa": "/prəˈdʌktɪv/",
     "pos": "adj",
     "example": "The meeting was very productive, and we agreed on a clear action plan.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/023_productive.png"
   },
   {
     "word": "obligate",
@@ -677,7 +1967,8 @@
     "ipa": "/ˈɑːblɪɡeɪt/",
     "pos": "verb",
     "example": "The contract obligates the supplier to deliver the goods by Friday.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/008_obligate.png"
   },
   {
     "word": "vary",
@@ -685,7 +1976,8 @@
     "ipa": "/ˈveri/",
     "pos": "verb",
     "example": "Prices vary depending on the model you choose.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/036_vary.png"
   },
   {
     "word": "frequently",
@@ -693,7 +1985,8 @@
     "ipa": "/ˈfriːkwəntli/",
     "pos": "adv",
     "example": "Customers frequently ask about the return policy.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/030_frequently.png"
   },
   {
     "word": "primarily",
@@ -701,7 +1994,8 @@
     "ipa": "/praɪˈmerəli/",
     "pos": "adv",
     "example": "Our clients are primarily small businesses in the region.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/044_primarily.png"
   },
   {
     "word": "competition",
@@ -709,7 +2003,8 @@
     "ipa": "/ˌkɑːmpəˈtɪʃn/",
     "pos": "noun",
     "example": "Competition in the smartphone market is becoming more intense every year.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/015_competition.png"
   },
   {
     "word": "compare",
@@ -717,7 +2012,8 @@
     "ipa": "/kəmˈper/",
     "pos": "verb",
     "example": "Please compare the prices before you decide which supplier to use.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/014_compare.png"
   },
   {
     "word": "attract",
@@ -725,7 +2021,8 @@
     "ipa": "/əˈtrækt/",
     "pos": "verb",
     "example": "The new advertisement is designed to attract young customers.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/013_attract.png"
   },
   {
     "word": "demonstrate",
@@ -733,7 +2030,8 @@
     "ipa": "/ˈdemənstreɪt/",
     "pos": "verb",
     "example": "The sales manager will demonstrate how the new software works.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/039_demonstrate.png"
   },
   {
     "word": "protect",
@@ -741,7 +2039,8 @@
     "ipa": "/prəˈtekt/",
     "pos": "verb",
     "example": "A phone case protects your device from damage.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/033_protect.png"
   },
   {
     "word": "accommodate",
@@ -749,7 +2048,8 @@
     "ipa": "/əˈkɑːmədeɪt/",
     "pos": "verb",
     "example": "The conference hall can accommodate up to 500 guests.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/049_accommodate.png"
   },
   {
     "word": "gather",
@@ -757,7 +2057,8 @@
     "ipa": "/ˈɡæðər/",
     "pos": "verb",
     "example": "Please gather all the reports before the meeting starts.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/042_gather.png"
   },
   {
     "word": "specific",
@@ -765,7 +2066,8 @@
     "ipa": "/spəˈsɪfɪk/",
     "pos": "adj",
     "example": "Please give me the specific date of the meeting.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/012_specific.png"
   },
   {
     "word": "consume",
@@ -773,7 +2075,8 @@
     "ipa": "/kənˈsuːm/",
     "pos": "verb",
     "example": "Consumers tend to consume more organic products than they did five years ago.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/016_consume.png"
   },
   {
     "word": "consider",
@@ -781,7 +2084,8 @@
     "ipa": "/kənˈsɪdər/",
     "pos": "verb",
     "example": "Please consider our extended warranty before you buy the TV.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/027_consider.png"
   },
   {
     "word": "arrangement",
@@ -789,7 +2093,8 @@
     "ipa": "/əˈreɪndʒmənt/",
     "pos": "noun",
     "example": "The travel agency made all the arrangements for the conference.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/050_arrangement.png"
   },
   {
     "word": "party",
@@ -797,6 +2102,268 @@
     "ipa": "/ˈpɑːrti/",
     "pos": "noun",
     "example": "Each party must sign the contract before Friday.",
-    "status": "To Learn"
+    "status": "To Learn",
+    "image": "/vocab/009_party.png"
+  },
+  {
+    "word": "consequence",
+    "meaning": "hậu quả",
+    "ipa": "/ˈkɑːnsəkwens/",
+    "pos": "noun",
+    "example": "If you ignore the warranty terms, you may face serious consequences.",
+    "status": "To Learn",
+    "image": "/vocab/026_consequence.png"
+  },
+  {
+    "word": "develop",
+    "meaning": "phát triển",
+    "ipa": "/dɪˈveləp/",
+    "pos": "verb",
+    "example": "The company plans to develop a new product line next year.",
+    "status": "To Learn",
+    "image": "/vocab/040_develop.png"
+  },
+  {
+    "word": "engage",
+    "meaning": "tham gia",
+    "ipa": "/ɪnˈɡeɪdʒ/",
+    "pos": "verb",
+    "example": "All employees are encouraged to engage in the training program.",
+    "status": "To Learn",
+    "image": "/vocab/006_engage.png"
+  },
+  {
+    "word": "resolve",
+    "meaning": "giải quyết",
+    "ipa": "/rɪˈzɑːlv/",
+    "pos": "verb",
+    "example": "The manager quickly resolved the customer's complaint.",
+    "status": "To Learn",
+    "image": "/vocab/011_resolve.png"
+  },
+  {
+    "word": "expiration",
+    "meaning": "sự hết hạn",
+    "ipa": "/ˌekspəˈreɪʃən/",
+    "pos": "noun",
+    "example": "Check the expiration date of your warranty card.",
+    "status": "To Learn",
+    "image": "/vocab/029_expiration.png"
+  },
+  {
+    "word": "reputation",
+    "meaning": "tiếng tăm",
+    "ipa": "/ˌrepjəˈteɪʃən/",
+    "pos": "noun",
+    "example": "The company has a good reputation for customer service.",
+    "status": "To Learn",
+    "image": "/vocab/034_reputation.png"
+  },
+  {
+    "word": "avoid",
+    "meaning": "tránh",
+    "ipa": "/əˈvɔɪd/",
+    "pos": "verb",
+    "example": "The team changed the schedule to avoid a delay in the project.",
+    "status": "To Learn",
+    "image": "/vocab/038_avoid.png"
+  },
+  {
+    "word": "cancellation",
+    "meaning": "hủy bỏ",
+    "ipa": "/ˌkænsəˈleɪʃn/",
+    "pos": "noun",
+    "example": "Please notify us 24 hours in advance if you need a cancellation.",
+    "status": "To Learn",
+    "image": "/vocab/004_cancellation.png"
+  },
+  {
+    "word": "offer",
+    "meaning": "đề nghị",
+    "ipa": "/ˈɔːfər/",
+    "pos": "verb",
+    "example": "The supplier offered us a 10% discount on bulk orders.",
+    "status": "To Learn",
+    "image": "/vocab/043_offer.png"
+  },
+  {
+    "word": "abide by",
+    "meaning": "tuân theo",
+    "ipa": "/əˈbaɪd baɪ/",
+    "pos": "verb",
+    "example": "Both parties must abide by the terms of the contract.",
+    "status": "To Learn",
+    "image": "/vocab/001_abide-by.png"
+  },
+  {
+    "word": "inspiration",
+    "meaning": "cảm hứng",
+    "ipa": "/ˌɪnspəˈreɪʃn/",
+    "pos": "noun",
+    "example": "The designer found inspiration for the new logo in nature.",
+    "status": "To Learn",
+    "image": "/vocab/020_inspiration.png"
+  },
+  {
+    "word": "require",
+    "meaning": "yêu cầu",
+    "ipa": "/rɪˈkwaɪr/",
+    "pos": "verb",
+    "example": "The warranty requires you to keep the original receipt.",
+    "status": "To Learn",
+    "image": "/vocab/035_require.png"
+  },
+  {
+    "word": "address",
+    "meaning": "bài diễn văn",
+    "ipa": "/əˈdres/",
+    "pos": "noun",
+    "example": "The CEO will give an address at the annual shareholders' meeting.",
+    "status": "To Learn",
+    "image": "/vocab/037_address.png"
+  },
+  {
+    "word": "strategy",
+    "meaning": "chiến lược",
+    "ipa": "/ˈstrætədʒi/",
+    "pos": "noun",
+    "example": "The new marketing strategy helped increase sales by 20%.",
+    "status": "To Learn",
+    "image": "/vocab/046_strategy.png"
+  },
+  {
+    "word": "market",
+    "meaning": "chào bán",
+    "ipa": "/ˈmɑːrkɪt/",
+    "pos": "verb",
+    "example": "The company plans to market its new product across Asia next year.",
+    "status": "To Learn",
+    "image": "/vocab/021_market.png"
+  },
+  {
+    "word": "imply",
+    "meaning": "ngụ ý",
+    "ipa": "/ɪmˈplaɪ/",
+    "pos": "verb",
+    "example": "The advertisement implies that the phone is waterproof.",
+    "status": "To Learn",
+    "image": "/vocab/031_imply.png"
+  },
+  {
+    "word": "fad",
+    "meaning": "mốt nhất thời",
+    "ipa": "/fæd/",
+    "pos": "noun",
+    "example": "The low-carb diet turned out to be just a passing fad.",
+    "status": "To Learn",
+    "image": "/vocab/019_fad.png"
+  },
+  {
+    "word": "strong",
+    "meaning": "mạnh mẽ",
+    "ipa": "/strɔːŋ/",
+    "pos": "adj",
+    "example": "The company has a strong reputation in the international market.",
+    "status": "To Learn",
+    "image": "/vocab/047_strong.png"
+  },
+  {
+    "word": "promise",
+    "meaning": "hứa hẹn",
+    "ipa": "/ˈprɑːmɪs/",
+    "pos": "verb",
+    "example": "The store promises a full refund within 30 days.",
+    "status": "To Learn",
+    "image": "/vocab/032_promise.png"
+  },
+  {
+    "word": "agreement",
+    "meaning": "hợp đồng",
+    "ipa": "/əˈɡriːmənt/",
+    "pos": "noun",
+    "example": "The two companies signed an agreement last Monday.",
+    "status": "To Learn",
+    "image": "/vocab/002_agreement.png"
+  },
+  {
+    "word": "provision",
+    "meaning": "sự cung cấp",
+    "ipa": "/prəˈvɪʒn/",
+    "pos": "noun",
+    "example": "The provision of free Wi-Fi is included in the rental agreement.",
+    "status": "To Learn",
+    "image": "/vocab/010_provision.png"
+  },
+  {
+    "word": "cover",
+    "meaning": "bảo hiểm",
+    "ipa": "/ˈkʌvər/",
+    "pos": "verb",
+    "example": "This warranty covers repairs for two years.",
+    "status": "To Learn",
+    "image": "/vocab/028_cover.png"
+  },
+  {
+    "word": "persuasion",
+    "meaning": "thuyết phục",
+    "ipa": "/pərˈsweɪʒn/",
+    "pos": "noun",
+    "example": "Good salespeople rely on the art of persuasion to close deals.",
+    "status": "To Learn",
+    "image": "/vocab/022_persuasion.png"
+  },
+  {
+    "word": "assurance",
+    "meaning": "bảo đảm",
+    "ipa": "/əˈʃʊrəns/",
+    "pos": "noun",
+    "example": "The manager gave us an assurance that the delivery would arrive on time.",
+    "status": "To Learn",
+    "image": "/vocab/003_assurance.png"
+  },
+  {
+    "word": "determine",
+    "meaning": "xác định",
+    "ipa": "/dɪˈtɜːrmɪn/",
+    "pos": "verb",
+    "example": "The committee will determine the best candidate for the position.",
+    "status": "To Learn",
+    "image": "/vocab/005_determine.png"
+  },
+  {
+    "word": "convince",
+    "meaning": "thuyết phục",
+    "ipa": "/kənˈvɪns/",
+    "pos": "verb",
+    "example": "The sales team convinced the client to sign a long-term contract.",
+    "status": "To Learn",
+    "image": "/vocab/017_convince.png"
+  },
+  {
+    "word": "currently",
+    "meaning": "hiện tại",
+    "ipa": "/ˈkɜːrəntli/",
+    "pos": "adv",
+    "example": "The company is currently looking for a new marketing director.",
+    "status": "To Learn",
+    "image": "/vocab/018_currently.png"
+  },
+  {
+    "word": "establish",
+    "meaning": "thành lập",
+    "ipa": "/ɪˈstæblɪʃ/",
+    "pos": "verb",
+    "example": "They established a new branch office in Hanoi last year.",
+    "status": "To Learn",
+    "image": "/vocab/007_establish.png"
+  },
+  {
+    "word": "substitution",
+    "meaning": "thay thế",
+    "ipa": "/ˌsʌbstɪˈtuːʃən/",
+    "pos": "noun",
+    "example": "The manager approved the substitution of one supplier for another.",
+    "status": "To Learn",
+    "image": "/vocab/048_substitution.png"
   }
 ]

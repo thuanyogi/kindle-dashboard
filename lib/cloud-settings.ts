@@ -3,6 +3,7 @@ export interface CloudSettings {
   title?: string;
   filterMode?: string;
   location?: string;
+  showVocab?: boolean;
   updatedAt?: string;
 }
 

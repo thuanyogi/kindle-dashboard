@@ -7,7 +7,7 @@ export interface VocabCard {
   pos?: string;
   example?: string;
   status?: string;
-  imageUrl?: string;
+  image?: string;
 }
 
 export function getWordOfTheDay(date?: Date): VocabCard {
@@ -15,7 +15,7 @@ export function getWordOfTheDay(date?: Date): VocabCard {
   const utc = now.getTime() + now.getTimezoneOffset() * 60000;
   const vnTime = new Date(utc + 7 * 3600000);
 
-  // Day of year hash
+  // Day of year in Vietnam time (Asia/Ho_Chi_Minh)
   const startOfYear = new Date(vnTime.getFullYear(), 0, 1);
   const diff = vnTime.getTime() - startOfYear.getTime();
   const dayOfYear = Math.floor(diff / (1000 * 60 * 60 * 24));
@@ -24,13 +24,15 @@ export function getWordOfTheDay(date?: Date): VocabCard {
   if (list.length === 0) {
     return {
       word: "negotiate",
-      meaning: "thương lượng, đàm phán",
-      ipa: "/nəˈɡoʊ.ʃi.eɪt/",
+      meaning: "thương lượng",
+      ipa: "/nəˈɡoʊʃieɪt/",
       pos: "verb",
-      example: "Both sides are ready to negotiate a new contract.",
+      example: "The union will negotiate higher wages with management next week.",
+      status: "To Learn",
+      image: "/vocab/154_negotiate.png"
     };
   }
 
-  const idx = dayOfYear % list.length;
+  const idx = Math.abs(dayOfYear) % list.length;
   return list[idx];
 }
