@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { Sliders, CheckCircle2, Copy, ExternalLink, Sparkles, Sun, Moon, Calendar, HelpCircle, Check } from "lucide-react";
+import { useState, useEffect } from "react";
+import { Sliders, CheckCircle2, Copy, ExternalLink, Sparkles, Sun, Moon, Calendar, HelpCircle, Check, Save } from "lucide-react";
 
 export default function Home() {
   const [title, setTitle] = useState("⚡ TẬP TRUNG HÔM NAY");
@@ -13,8 +13,56 @@ export default function Home() {
   const [showQuote, setShowQuote] = useState(true);
   const [quote, setQuote] = useState("Tập trung cao độ vào những việc có giá trị lâu dài. Giảm bớt sự phân tâm.");
   const [location, setLocation] = useState("hcm");
-  const [resolution, setResolution] = useState("pw11");
+  // Default to Paperwhite 3/4 (6") based on user's device
+  const [resolution, setResolution] = useState("pw34");
   const [copied, setCopied] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [isLoaded, setIsLoaded] = useState(false);
+
+  // Load saved preferences from localStorage
+  useEffect(() => {
+    try {
+      const stored = localStorage.getItem("kindle_dashboard_settings");
+      if (stored) {
+        const parsed = JSON.parse(stored);
+        if (parsed.title !== undefined) setTitle(parsed.title);
+        if (parsed.filterMode !== undefined) setFilterMode(parsed.filterMode);
+        if (parsed.limit !== undefined) setLimit(parsed.limit);
+        if (parsed.showWeather !== undefined) setShowWeather(parsed.showWeather);
+        if (parsed.showLunar !== undefined) setShowLunar(parsed.showLunar);
+        if (parsed.showProgress !== undefined) setShowProgress(parsed.showProgress);
+        if (parsed.showQuote !== undefined) setShowQuote(parsed.showQuote);
+        if (parsed.quote !== undefined) setQuote(parsed.quote);
+        if (parsed.location !== undefined) setLocation(parsed.location);
+        if (parsed.resolution !== undefined) setResolution(parsed.resolution);
+      }
+    } catch (e) {
+      console.error("Failed to load settings from localStorage", e);
+    }
+    setIsLoaded(true);
+  }, []);
+
+  // Auto-save to localStorage whenever settings change after initial load
+  useEffect(() => {
+    if (!isLoaded) return;
+    const settings = {
+      title,
+      filterMode,
+      limit,
+      showWeather,
+      showLunar,
+      showProgress,
+      showQuote,
+      quote,
+      location,
+      resolution,
+    };
+    try {
+      localStorage.setItem("kindle_dashboard_settings", JSON.stringify(settings));
+    } catch (e) {
+      console.error("Failed to save settings", e);
+    }
+  }, [isLoaded, title, filterMode, limit, showWeather, showLunar, showProgress, showQuote, quote, location, resolution]);
 
   // Sample tasks for interactive preview
   const sampleTasks = [
@@ -70,6 +118,24 @@ export default function Home() {
     setTimeout(() => setCopied(false), 2000);
   };
 
+  const manualSave = () => {
+    const settings = {
+      title,
+      filterMode,
+      limit,
+      showWeather,
+      showLunar,
+      showProgress,
+      showQuote,
+      quote,
+      location,
+      resolution,
+    };
+    localStorage.setItem("kindle_dashboard_settings", JSON.stringify(settings));
+    setSaved(true);
+    setTimeout(() => setSaved(false), 2000);
+  };
+
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-8 font-sans">
       <div className="max-w-6xl mx-auto">
@@ -95,6 +161,13 @@ export default function Home() {
 
           <div className="flex items-center gap-3">
             <button
+              onClick={manualSave}
+              className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2.5 rounded-xl text-sm transition"
+            >
+              {saved ? <Check size={16} /> : <Save size={16} />}
+              {saved ? "Đã lưu cài đặt!" : "Lưu cài đặt"}
+            </button>
+            <button
               onClick={copyUrl}
               className="flex items-center gap-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold px-4 py-2.5 rounded-xl text-sm transition"
             >
@@ -118,10 +191,15 @@ export default function Home() {
           {/* Controls Column */}
           <div className="lg:col-span-5 flex flex-col gap-5">
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
-              <h2 className="text-base font-bold text-sky-400 flex items-center gap-2 mb-4">
-                <Sliders size={18} />
-                Tùy biến hiển thị
-              </h2>
+              <div className="flex items-center justify-between mb-4">
+                <h2 className="text-base font-bold text-sky-400 flex items-center gap-2">
+                  <Sliders size={18} />
+                  Tùy biến hiển thị
+                </h2>
+                <span className="text-xs text-slate-400 bg-slate-800/80 px-2 py-0.5 rounded-md">
+                  Tự động lưu vào trình duyệt
+                </span>
+              </div>
 
               <div className="space-y-4">
                 {/* Title */}
@@ -179,8 +257,8 @@ export default function Home() {
                       onChange={(e) => setResolution(e.target.value)}
                       className="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-sky-500"
                     >
+                      <option value="pw34">Paperwhite 3/4 (6") - Mặc định</option>
                       <option value="pw11">Paperwhite 11 (6.8")</option>
-                      <option value="pw34">Paperwhite 3/4 (6")</option>
                       <option value="basic">Kindle Basic (6")</option>
                     </select>
                   </div>
@@ -272,122 +350,148 @@ export default function Home() {
                       rows={2}
                       value={quote}
                       onChange={(e) => setQuote(e.target.value)}
-                      className="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-sky-500"
+                      className="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-sky-500"
                     />
                   </div>
                 )}
               </div>
             </div>
 
-            {/* Guide Card */}
-            <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 text-sm text-slate-300 space-y-2">
-              <h3 className="font-bold text-white flex items-center gap-2">
+            {/* Quick Guide Card */}
+            <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+              <h3 className="text-sm font-bold text-slate-200 flex items-center gap-2 mb-2">
                 <HelpCircle size={16} className="text-sky-400" />
-                Cài đặt chu kỳ 4 tiếng trên Kindle
+                Cập nhật trên Kindle Paperwhite 3
               </h3>
-              <p className="text-xs text-slate-400 leading-relaxed">
-                Trong file <code className="text-sky-300 bg-slate-950 px-1 py-0.5 rounded">dashboard/config.sh</code> trên ổ Kindle:
+              <p className="text-xs text-slate-400 leading-relaxed mb-3">
+                Khi đổi cấu hình hoặc cập nhật việc trên Notion, bạn chỉ cần mở máy Kindle:
               </p>
-              <pre className="bg-slate-950 p-3 rounded-lg text-xs font-mono text-emerald-400 overflow-x-auto">
-{`INTERVAL_MIN=240
-IMAGE_URL="${typeof window !== "undefined" ? window.location.origin : "https://your-domain.vercel.app"}${apiUrl}"`}
-              </pre>
+              <div className="bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs text-slate-300 space-y-1">
+                <div>1. Mở sách <span className="text-sky-400 font-semibold">KUAL</span> trong Thư viện</div>
+                <div>2. Chọn <span className="text-emerald-400 font-semibold">Dashboard Notion</span></div>
+                <div>3. Bấm <span className="text-white font-bold">Cap nhat Dashboard ngay</span></div>
+              </div>
             </div>
           </div>
 
-          {/* Device Mockup Column */}
+          {/* Right Column: Interactive E-Ink Mockup */}
           <div className="lg:col-span-7 flex flex-col items-center">
-            <div className="w-full flex items-center justify-between mb-3 text-xs text-slate-400 font-medium">
-              <span>Bản xem trước trực quan (WYSIWYG E-Ink)</span>
-              <span>Độ phân giải: {resolution === "pw11" ? "1236 x 1648" : "1072 x 1448"}</span>
-            </div>
+            <div className="w-full max-w-md">
+              <div className="flex items-center justify-between mb-3 px-1">
+                <div className="text-xs font-semibold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  Bản xem trước trực quan (WYSIWYG E-Ink)
+                </div>
+                <div className="text-xs text-slate-400 bg-slate-900 border border-slate-800 px-2 py-0.5 rounded-md">
+                  Độ phân giải: {resolution === "pw34" ? "1072 x 1448" : resolution === "basic" ? "758 x 1024" : "1236 x 1648"}
+                </div>
+              </div>
 
-            {/* Kindle Hardware Case */}
-            <div className="bg-zinc-950 border border-zinc-800 rounded-[32px] p-6 pb-9 shadow-2xl max-w-[480px] w-full">
-              {/* E-Ink Screen */}
-              <div className="bg-[#f5f4ef] text-[#111111] rounded-md p-6 min-h-[640px] flex flex-col shadow-inner select-none font-sans">
-                {/* Header */}
-                <div className="border-b-2 border-[#111111] pb-4 mb-4">
-                  <div className="flex justify-between items-start">
-                    <div>
-                      <div className="text-3xl font-extrabold leading-tight">Thứ Bảy, 14 Th11</div>
-                      <div className="text-xs font-semibold text-zinc-700 mt-1 flex items-center gap-2">
-                        <span>16:45</span>
-                        {showLunar && (
-                          <>
-                            <span>•</span>
-                            <span className="bg-[#111111] text-[#f5f4ef] px-1.5 py-0.5 rounded text-[10px] font-bold">
+              {/* Physical Kindle Frame Mockup */}
+              <div className="bg-zinc-200 p-6 md:p-8 rounded-[36px] shadow-2xl border-4 border-zinc-300">
+                {/* E-Ink Screen Area */}
+                <div className="bg-[#ffffff] text-[#111111] p-6 rounded-lg shadow-inner min-h-[580px] flex flex-col border border-zinc-300 font-sans">
+                  {/* Top Header */}
+                  <div className="border-b-2 border-[#111111] pb-3 mb-4">
+                    <div className="flex justify-between items-start">
+                      <div>
+                        <div className="text-2xl font-black tracking-tight leading-none text-[#111111]">
+                          Thứ Bảy, 14 Th11
+                        </div>
+                        <div className="flex items-center gap-2 text-xs font-bold text-zinc-700 mt-1.5">
+                          <span>16:45</span>
+                          {showLunar && (
+                            <span className="bg-[#111111] text-[#ffffff] px-1.5 py-0.5 rounded text-[10px] font-extrabold">
                               Âm lịch: 15/10 (Ất Tỵ)
                             </span>
-                          </>
-                        )}
+                          )}
+                        </div>
                       </div>
+
+                      {showWeather && (
+                        <div className="text-right">
+                          <div className="text-2xl font-black leading-none text-[#111111]">
+                            29°C
+                          </div>
+                          <div className="text-[11px] font-semibold text-zinc-700 mt-1">
+                            Nhiều mây • 24°-31°
+                          </div>
+                          <div className="text-[10px] font-bold border border-[#111111] px-1 rounded inline-block mt-0.5">
+                            AQI 75 (Tốt)
+                          </div>
+                        </div>
+                      )}
                     </div>
 
-                    {showWeather && (
-                      <div className="text-right">
-                        <div className="text-2xl font-extrabold leading-none">29°C</div>
-                        <div className="text-[11px] font-semibold text-zinc-700 mt-1">Nhiều mây • 24°-31°</div>
-                        <div className="inline-block border border-[#111111] px-1.5 py-0.5 rounded-full text-[9px] font-bold mt-1">
-                          AQI 75 (Tốt)
+                    {showProgress && (
+                      <div className="flex items-center gap-2 mt-3 pt-2 border-t border-dashed border-zinc-400 text-[11px] font-bold text-zinc-700">
+                        <span>Năm 2026: 87.2%</span>
+                        <div className="flex-1 h-2 border border-[#111111] p-[1px]">
+                          <div className="h-full bg-[#111111] w-[87.2%]"></div>
+                        </div>
+                        <span>Còn 47 ngày</span>
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Tasks Section */}
+                  <div className="flex-1 flex flex-col">
+                    <div className="flex justify-between items-center border-b border-[#111111] pb-1 mb-3">
+                      <span className="text-xs font-extrabold tracking-wider uppercase text-[#111111]">
+                        {title}
+                      </span>
+                      <span className="text-[10px] font-bold border border-zinc-600 px-1 rounded text-zinc-800">
+                        Notion Tasks
+                      </span>
+                    </div>
+
+                    {/* Task List */}
+                    <div className="space-y-2">
+                      {displayedTasks.map((task, idx) => (
+                        <div key={idx} className="flex items-start gap-2.5 text-xs leading-snug">
+                          <div className="w-3.5 h-3.5 border-[1.5px] border-[#111111] rounded-sm mt-0.5 flex-shrink-0"></div>
+                          <div className="flex-1 font-semibold text-[#111111]">
+                            {task.title}
+                          </div>
+                          <div
+                            className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${
+                              task.status === "Doing"
+                                ? "bg-[#111111] text-[#ffffff]"
+                                : "bg-zinc-200 text-zinc-800"
+                            }`}
+                          >
+                            {task.tag}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+
+                    {/* Quote Box */}
+                    {showQuote && (
+                      <div className="mt-auto pt-3">
+                        <div className="border border-[#111111] rounded p-2.5 bg-white">
+                          <div className="text-[10px] font-extrabold uppercase tracking-wider text-zinc-700 mb-1">
+                            💡 TÂM THẾ HÔM NAY
+                          </div>
+                          <div className="text-xs italic text-zinc-900 font-serif leading-relaxed">
+                            “{quote}”
+                          </div>
                         </div>
                       </div>
                     )}
                   </div>
 
-                  {showProgress && (
-                    <div className="flex items-center gap-3 mt-3 pt-2.5 border-t border-dashed border-zinc-300 text-[11px] font-bold text-zinc-700">
-                      <span>Năm 2026: 87.2%</span>
-                      <div className="flex-1 h-2 border border-[#111111] p-[1px]">
-                        <div className="h-full bg-[#111111] w-[87.2%]"></div>
-                      </div>
-                      <span>Còn 47 ngày</span>
-                    </div>
-                  )}
-                </div>
-
-                {/* Tasks Section */}
-                <div className="flex-1 flex flex-col">
-                  <div className="flex justify-between items-center border-b border-[#111111] pb-1 mb-3">
-                    <span className="text-xs font-extrabold tracking-wider uppercase">{title}</span>
-                    <span className="text-[10px] font-bold border border-zinc-600 px-1 rounded">Notion Tasks</span>
+                  {/* Footer Meta */}
+                  <div className="mt-4 pt-2.5 border-t border-zinc-300 flex justify-between items-center text-[10px] font-semibold text-zinc-600">
+                    <div>Chu kỳ: 4 tiếng/lần • Vercel Edge</div>
+                    <div>Wi-Fi OFF • Pin e-Ink tối ưu</div>
                   </div>
-
-                  <div className="space-y-2">
-                    {displayedTasks.map((t, idx) => (
-                      <div key={idx} className="flex items-start gap-2.5 text-xs leading-snug">
-                        <div className="w-3.5 h-3.5 border-[1.5px] border-[#111111] rounded-sm mt-0.5 flex-shrink-0"></div>
-                        <div className="flex-1 font-semibold text-[#111111]">{t.title}</div>
-                        <div className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${t.status === "Doing" ? "bg-[#111111] text-[#f5f4ef]" : "bg-zinc-200 text-zinc-800"}`}>
-                          {t.tag}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  {showQuote && quote && (
-                    <div className="mt-auto pt-3">
-                      <div className="border border-[#111111] rounded p-2.5 bg-white/70">
-                        <div className="text-[10px] font-extrabold uppercase tracking-wider text-zinc-600 mb-1">
-                          💡 TÂM THẾ HÔM NAY
-                        </div>
-                        <div className="text-xs italic text-zinc-800 font-serif leading-relaxed">
-                          “{quote}”
-                        </div>
-                      </div>
-                    </div>
-                  )}
                 </div>
 
-                {/* Footer */}
-                <div className="mt-4 pt-2.5 border-t border-zinc-300 flex justify-between items-center text-[10px] font-semibold text-zinc-500">
-                  <div>Chu kỳ: 4 tiếng/lần • Vercel Edge</div>
-                  <div>Wi-Fi OFF • Pin e-Ink tối ưu</div>
+                {/* Kindle Logo at Bottom */}
+                <div className="text-center text-[10px] tracking-[3px] font-bold text-zinc-600 uppercase mt-3">
+                  kindle
                 </div>
-              </div>
-
-              <div className="text-center text-[10px] tracking-[3px] font-bold text-zinc-600 uppercase mt-3">
-                kindle
               </div>
             </div>
           </div>
