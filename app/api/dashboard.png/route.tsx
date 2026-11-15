@@ -18,8 +18,8 @@ export async function GET(req: NextRequest) {
     const showLunar = searchParams.get("lunar") !== "0";
     const showProgress = searchParams.get("progress") !== "0";
     const showQuote = searchParams.get("quoteBox") !== "0";
-    const width = parseInt(searchParams.get("w") || "1236", 10);
-    const height = parseInt(searchParams.get("h") || "1648", 10);
+    const width = parseInt(searchParams.get("w") || "1072", 10);
+    const height = parseInt(searchParams.get("h") || "1448", 10);
     const lat = parseFloat(searchParams.get("lat") || "10.7769");
     const lon = parseFloat(searchParams.get("lon") || "106.7009");
 
@@ -63,8 +63,8 @@ export async function GET(req: NextRequest) {
             height: "100%",
             display: "flex",
             flexDirection: "column",
-            backgroundColor: "#ffffff",
-            color: "#111111",
+            backgroundColor: "#f5f4ef",
+            color: "#000000",
             padding: "54px 48px",
             fontFamily: "sans-serif",
             boxSizing: "border-box",
@@ -75,7 +75,7 @@ export async function GET(req: NextRequest) {
             style={{
               display: "flex",
               flexDirection: "column",
-              borderBottom: "4px solid #111111",
+              borderBottom: "4px solid #000000",
               paddingBottom: "24px",
               marginBottom: "32px",
             }}
@@ -89,7 +89,7 @@ export async function GET(req: NextRequest) {
               }}
             >
               <div style={{ display: "flex", flexDirection: "column" }}>
-                <div style={{ display: "flex", fontSize: "56px", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.1 }}>
+                <div style={{ display: "flex", fontSize: "56px", fontWeight: 900, letterSpacing: "-1px", lineHeight: 1.1 }}>
                   {dateStr}
                 </div>
                 <div
@@ -97,9 +97,9 @@ export async function GET(req: NextRequest) {
                     display: "flex",
                     alignItems: "center",
                     gap: "14px",
-                    fontSize: "24px",
-                    fontWeight: 600,
-                    color: "#444444",
+                    fontSize: "26px",
+                    fontWeight: 800,
+                    color: "#000000",
                     marginTop: "8px",
                   }}
                 >
@@ -108,12 +108,12 @@ export async function GET(req: NextRequest) {
                     <span
                       style={{
                         display: "flex",
-                        backgroundColor: "#111111",
-                        color: "#ffffff",
-                        padding: "2px 10px",
+                        backgroundColor: "#000000",
+                        color: "#f5f4ef",
+                        padding: "2px 12px",
                         borderRadius: "6px",
                         fontSize: "20px",
-                        fontWeight: 700,
+                        fontWeight: 800,
                         marginLeft: "8px",
                       }}
                     >
@@ -125,21 +125,21 @@ export async function GET(req: NextRequest) {
 
               {showWeather && weather && (
                 <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
-                  <div style={{ display: "flex", fontSize: "52px", fontWeight: 800, lineHeight: 1 }}>
+                  <div style={{ display: "flex", fontSize: "54px", fontWeight: 900, lineHeight: 1 }}>
                     {`${weather.temp}°C`}
                   </div>
-                  <div style={{ display: "flex", fontSize: "20px", fontWeight: 600, color: "#444444", marginTop: "6px" }}>
+                  <div style={{ display: "flex", fontSize: "22px", fontWeight: 800, color: "#000000", marginTop: "6px" }}>
                     {`${weather.desc} • ${weather.tmin}°-${weather.tmax}°`}
                   </div>
                   {weather.aqi && (
                     <div
                       style={{
                         display: "flex",
-                        border: "2px solid #111111",
+                        border: "3px solid #000000",
                         borderRadius: "14px",
-                        padding: "2px 12px",
-                        fontSize: "18px",
-                        fontWeight: 700,
+                        padding: "2px 14px",
+                        fontSize: "19px",
+                        fontWeight: 800,
                         marginTop: "6px",
                       }}
                     >
@@ -158,24 +158,24 @@ export async function GET(req: NextRequest) {
                   gap: "18px",
                   marginTop: "20px",
                   paddingTop: "16px",
-                  borderTop: "2px dashed #cccccc",
+                  borderTop: "3px dashed #777777",
                 }}
               >
-                <div style={{ display: "flex", fontSize: "20px", fontWeight: 700, color: "#444444" }}>
+                <div style={{ display: "flex", fontSize: "21px", fontWeight: 800, color: "#000000" }}>
                   {`Năm ${vnTime.getFullYear()}: ${yearPct}%`}
                 </div>
                 <div
                   style={{
                     flex: 1,
-                    height: "16px",
-                    border: "2px solid #111111",
+                    height: "18px",
+                    border: "3px solid #000000",
                     display: "flex",
                     padding: "2px",
                   }}
                 >
-                  <div style={{ width: `${yearPct}%`, height: "100%", backgroundColor: "#111111", display: "flex" }} />
+                  <div style={{ width: `${yearPct}%`, height: "100%", backgroundColor: "#000000", display: "flex" }} />
                 </div>
-                <div style={{ display: "flex", fontSize: "20px", fontWeight: 700, color: "#444444" }}>
+                <div style={{ display: "flex", fontSize: "21px", fontWeight: 800, color: "#000000" }}>
                   {`Còn ${daysLeft} ngày`}
                 </div>
               </div>
@@ -189,119 +189,127 @@ export async function GET(req: NextRequest) {
                 display: "flex",
                 justifyContent: "space-between",
                 alignItems: "center",
-                borderBottom: "2px solid #111111",
+                borderBottom: "3px solid #000000",
                 paddingBottom: "8px",
                 marginBottom: "20px",
               }}
             >
-              <div style={{ display: "flex", fontSize: "24px", fontWeight: 800, letterSpacing: "1.5px", textTransform: "uppercase" }}>
+              <div style={{ display: "flex", fontSize: "26px", fontWeight: 900, letterSpacing: "1.5px", textTransform: "uppercase" }}>
                 {title}
               </div>
               <div
                 style={{
                   display: "flex",
-                  fontSize: "18px",
-                  fontWeight: 700,
-                  border: "2px solid #555555",
+                  fontSize: "17px",
+                  fontWeight: 800,
+                  border: "2px solid #000000",
                   padding: "2px 10px",
                   borderRadius: "6px",
                 }}
               >
-                {`Notion Tasks (${tasks.length})`}
+                Notion Tasks
               </div>
             </div>
 
             <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-              {tasks.map((task, idx) => (
-                <div
-                  key={idx}
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    padding: "12px 16px",
-                    border: "2px solid #dddddd",
-                    borderRadius: "8px",
-                    backgroundColor: "#ffffff",
-                  }}
-                >
-                  <div style={{ display: "flex", alignItems: "center", gap: "16px", flex: 1 }}>
-                    <div
-                      style={{
-                        width: "26px",
-                        height: "26px",
-                        border: "3px solid #111111",
-                        borderRadius: "6px",
-                        display: "flex",
-                      }}
-                    />
-                    <div style={{ display: "flex", fontSize: "26px", fontWeight: 600, color: "#111111", lineHeight: 1.3 }}>
-                      {task.title}
+              {tasks.length > 0 ? (
+                tasks.map((task, idx) => (
+                  <div
+                    key={idx}
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      fontSize: "24px",
+                      lineHeight: "1.3",
+                    }}
+                  >
+                    <div style={{ display: "flex", alignItems: "center", gap: "18px", flex: 1 }}>
+                      <div
+                        style={{
+                          width: "24px",
+                          height: "24px",
+                          border: "3px solid #000000",
+                          borderRadius: "4px",
+                          display: "flex",
+                          flexShrink: 0,
+                        }}
+                      />
+                      <div style={{ display: "flex", fontWeight: 800, color: "#000000" }}>
+                        {task.title}
+                      </div>
                     </div>
+                    {task.tag && (
+                      <div
+                        style={{
+                          display: "flex",
+                          fontSize: "18px",
+                          fontWeight: 800,
+                          backgroundColor: task.status === "Doing" ? "#000000" : "#d5d5ce",
+                          color: task.status === "Doing" ? "#f5f4ef" : "#000000",
+                          padding: "4px 14px",
+                          borderRadius: "6px",
+                          marginLeft: "16px",
+                          flexShrink: 0,
+                          border: task.status === "Doing" ? "none" : "2px solid #000000",
+                        }}
+                      >
+                        {task.tag}
+                      </div>
+                    )}
                   </div>
-
-                  {task.tag && (
-                    <div
-                      style={{
-                        display: "flex",
-                        fontSize: "18px",
-                        fontWeight: 700,
-                        backgroundColor: task.status === "Doing" ? "#111111" : "#e5e5dc",
-                        color: task.status === "Doing" ? "#ffffff" : "#111111",
-                        padding: "4px 12px",
-                        borderRadius: "6px",
-                        marginLeft: "16px",
-                      }}
-                    >
-                      {task.tag}
-                    </div>
-                  )}
+                ))
+              ) : (
+                <div style={{ display: "flex", fontSize: "22px", fontStyle: "italic", color: "#333333", marginTop: "12px", fontWeight: 700 }}>
+                  Không có công việc nào cần xử lý. Thảnh thơi đọc sách! ☕
                 </div>
-              ))}
+              )}
             </div>
-
-            {/* Quote */}
-            {showQuote && quote && (
-              <div
-                style={{
-                  marginTop: "auto",
-                  border: "3px solid #111111",
-                  padding: "20px 24px",
-                  borderRadius: "8px",
-                  display: "flex",
-                  flexDirection: "column",
-                  backgroundColor: "#ffffff",
-                }}
-              >
-                <div
-                  style={{
-                    display: "flex",
-                    fontSize: "18px",
-                    fontWeight: 800,
-                    textTransform: "uppercase",
-                    letterSpacing: "1px",
-                    marginBottom: "8px",
-                    color: "#555555",
-                  }}
-                >
-                  {"💡 TÂM THẾ HÔM NAY"}
-                </div>
-                <div
-                  style={{
-                    display: "flex",
-                    fontSize: "24px",
-                    fontStyle: "italic",
-                    lineHeight: 1.4,
-                    color: "#222222",
-                  }}
-                >
-                  {`“${quote}”`}
-                </div>
-              </div>
-            )}
           </div>
 
-          {/* Footer */}
+          {/* Quote / Reflection Box */}
+          {showQuote && (
+            <div
+              style={{
+                marginTop: "auto",
+                border: "3px solid #000000",
+                borderRadius: "10px",
+                padding: "20px 24px",
+                display: "flex",
+                flexDirection: "column",
+                backgroundColor: "#ffffff",
+              }}
+            >
+              <div
+                style={{
+                  display: "flex",
+                  fontSize: "17px",
+                  fontWeight: 900,
+                  letterSpacing: "1.5px",
+                  textTransform: "uppercase",
+                  color: "#000000",
+                  marginBottom: "8px",
+                }}
+              >
+                💡 TÂM THẾ HÔM NAY
+              </div>
+              <div
+                style={{
+                  display: "flex",
+                  fontSize: "21px",
+                  fontStyle: "italic",
+                  lineHeight: "1.4",
+                  color: "#000000",
+                  fontWeight: 700,
+                  fontFamily: "serif",
+                }}
+              >
+                {`“${quote}”`}
+              </div>
+            </div>
+          )}
+
+          {/* Footer Info */}
           <div
             style={{
               display: "flex",
@@ -309,14 +317,14 @@ export async function GET(req: NextRequest) {
               alignItems: "center",
               marginTop: "24px",
               paddingTop: "16px",
-              borderTop: "2px solid #cccccc",
-              fontSize: "18px",
-              fontWeight: 600,
-              color: "#666666",
+              borderTop: "2px solid #999999",
+              fontSize: "16px",
+              fontWeight: 800,
+              color: "#333333",
             }}
           >
-            <div style={{ display: "flex" }}>{`Cập nhật: ${timeStr} • Tần suất: 4 tiếng/lần • Vercel Edge`}</div>
-            <div style={{ display: "flex" }}>{"Wi-Fi OFF • Pin e-Ink tối ưu"}</div>
+            <div style={{ display: "flex" }}>Chu kỳ: 4 tiếng/lần • Vercel Serverless</div>
+            <div style={{ display: "flex" }}>Wi-Fi OFF • Pin E-Ink tối ưu</div>
           </div>
         </div>
       ),
@@ -325,11 +333,27 @@ export async function GET(req: NextRequest) {
         height,
       }
     );
-  } catch (err: unknown) {
-    const errorMsg = err instanceof Error ? err.message : String(err);
-    return new Response(JSON.stringify({ error: errorMsg }), {
-      status: 500,
-      headers: { "Content-Type": "application/json" }
-    });
+  } catch (error) {
+    console.error("Dashboard render error:", error);
+    return new ImageResponse(
+      (
+        <div
+          style={{
+            width: "100%",
+            height: "100%",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            backgroundColor: "#f5f4ef",
+            color: "#000000",
+            fontSize: "36px",
+            fontWeight: 800,
+          }}
+        >
+          Lỗi tải dữ liệu Dashboard. Vui lòng kiểm tra lại Notion.
+        </div>
+      ),
+      { width: 1072, height: 1448 }
+    );
   }
 }
