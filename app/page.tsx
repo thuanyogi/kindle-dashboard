@@ -396,7 +396,7 @@ export default function Home() {
                     <div className="flex justify-between items-start">
                       <div>
                         <div className="text-2xl font-black tracking-tight leading-none text-[#111111]">
-                          Thứ Bảy, 14 Th11
+                          {new Date().toLocaleDateString("vi-VN", { weekday: "long", day: "numeric", month: "numeric" })}
                         </div>
                         <div className="flex items-center gap-2 text-xs font-bold text-zinc-700 mt-1.5">
                           <span>16:45</span>
