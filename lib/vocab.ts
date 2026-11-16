@@ -14,13 +14,16 @@ export interface VocabCard {
 
 export function getWordOfTheDay(date?: Date): VocabCard {
   const now = date || new Date();
-  const utc = now.getTime() + now.getTimezoneOffset() * 60000;
-  const vnTime = new Date(utc + 7 * 3600000);
-
-  // Day of year in Vietnam time (Asia/Ho_Chi_Minh)
-  const startOfYear = new Date(vnTime.getFullYear(), 0, 1);
-  const diff = vnTime.getTime() - startOfYear.getTime();
-  const dayOfYear = Math.floor(diff / (1000 * 60 * 60 * 24));
+  // Accept an absolute instant; determine its Vietnam calendar date once.
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Asia/Ho_Chi_Minh", year: "numeric", month: "numeric", day: "numeric",
+  }).formatToParts(now);
+  const part = (type: Intl.DateTimeFormatPartTypes) =>
+    Number(parts.find((value) => value.type === type)!.value);
+  const year = part("year");
+  const dayOfYear = Math.floor(
+    (Date.UTC(year, part("month") - 1, part("day")) - Date.UTC(year, 0, 1)) / 86400000,
+  );
 
   const list: VocabCard[] = (vocabData as VocabCard[]) || [];
   if (list.length === 0) {

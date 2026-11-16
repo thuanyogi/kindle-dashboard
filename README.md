@@ -52,5 +52,6 @@ Hệ thống biến máy đọc sách **Kindle** thành màn hình để bàn th
   - Chọn khu vực thời tiết (TP.HCM, Hà Nội, Đà Nẵng).
 - **Bố cục**: Tối đa 5 task ở trên; lịch 7 ngày được căn giữa vùng trống trước cụm Từ vựng–Tâm thế bám đáy. Lịch giữ số tuần/tháng, chỉ ngày hôm nay có nền đen. Công tắc lịch vẫn cho phép người dùng chủ động ẩn/hiện.
 - **Nhận nội dung mới trên Kindle**:
+  - Từ vựng giữ cùng một từ suốt ngày Việt Nam (`Asia/Ho_Chi_Minh`), đổi ở lần tải ảnh đầu tiên sau 0h. Tải lại công việc hoặc ảnh nhiều lần trong ngày không đổi từ. Bộ chọn nhận thời điểm gốc; không truyền ngày đã cộng 7 giờ để tránh đổi từ sớm lúc 17h. Hiện danh sách và ảnh từ vựng là bản xuất Notion đóng gói cùng ứng dụng; thay đổi danh sách/thứ tự hoặc triển khai bản dữ liệu mới có thể đổi từ được gán. Kiểm tra bằng `node tests/daily-vocabulary.test.mjs`.
   - Sau khi lưu trên web, dùng trình cập nhật Dashboard đã cài trên Kindle để tải lại ảnh. Lưu trên web chỉ xuất bản nội dung, không xác nhận thiết bị đã nhận ảnh. Lịch cập nhật tự động và thao tác nút nguồn cần được kiểm chứng riêng trên thiết bị đang dùng.
 - **Thoát về máy đọc sách bình thường**: Bấm nút nguồn 1 lần (nếu đang ở màn hình Dashboard).

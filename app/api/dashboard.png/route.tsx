@@ -106,7 +106,7 @@ export async function GET(req: NextRequest) {
     const pastDays = (vnTime.getTime() - firstDayOfYear.getTime()) / 86400000;
     const weekNumber = Math.ceil((pastDays + firstDayOfYear.getDay() + 1) / 7);
 
-    const vocabCard = getWordOfTheDay(vnTime);
+    const vocabCard = getWordOfTheDay(now);
 
     let vocabImageDataUri: string | null = null;
     if (showVocab && vocabCard?.image) {
