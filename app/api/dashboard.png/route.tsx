@@ -223,7 +223,7 @@ export async function GET(req: NextRequest) {
           </div>
 
           {/* Tasks */}
-          <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
+          <div style={{ display: "flex", flexDirection: "column" }}>
             <div
               style={{
                 display: "flex",
@@ -311,7 +311,8 @@ export async function GET(req: NextRequest) {
           {showVocab && vocabCard && (
             <div
               style={{
-                marginTop: "24px",
+                marginTop: "auto",
+                marginBottom: showQuote ? "26px" : "0px",
                 border: "3.5px solid #000000",
                 borderRadius: "14px",
                 padding: "18px 22px",
@@ -451,7 +452,7 @@ export async function GET(req: NextRequest) {
           {showQuote && (
             <div
               style={{
-                marginTop: "auto",
+                marginTop: showVocab ? "0px" : "auto",
                 border: "3px solid #000000",
                 borderRadius: "10px",
                 padding: "20px 24px",
