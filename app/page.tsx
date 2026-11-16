@@ -623,7 +623,7 @@ export default function Home() {
 
                       {/* Horizontal Week Calendar */}
                       {showCalendar && (
-                        <div className="my-2.5 border-2 border-[#000000] rounded-xl p-2.5 bg-white shadow-[2px_2px_0px_#000000]">
+                        <div className="mt-6 mb-2 border-2 border-[#000000] rounded-xl p-2.5 bg-white shadow-[2px_2px_0px_#000000]">
                           <div className="flex justify-between items-center border-b border-zinc-200 pb-1 mb-1.5 text-[9px] font-black uppercase tracking-wider text-zinc-600">
                             <span>📅 LỊCH TUẦN HIỆN TẠI</span>
                             <span>THÁNG 11 / 2026</span>
@@ -651,7 +651,7 @@ export default function Home() {
 
                       {/* Vocabulary Section (Word of the Day) */}
                       {showVocab && todayVocab && (
-                        <div className="my-3 border-2 border-[#000000] rounded-xl p-3 bg-white shadow-[2px_2px_0px_#000000]">
+                        <div className="mt-auto mb-3 border-2 border-[#000000] rounded-xl p-3 bg-white shadow-[2px_2px_0px_#000000]">
                           <div className="flex justify-between items-center border-b border-zinc-200 pb-1.5 mb-2">
                             <span className="text-[10px] font-black uppercase tracking-wider text-[#000000] flex items-center gap-1">
                               📖 TỪ VỰNG HÔM NAY (BLUEUP NOTION)
@@ -710,7 +710,7 @@ export default function Home() {
 
                       {/* Quote Box */}
                       {showQuote && (
-                        <div className="mt-auto pt-3">
+                        <div className="pt-0">
                           <div className="border-2 border-[#000000] rounded-lg p-3 bg-white">
                             <div className="text-[10px] font-black uppercase tracking-wider text-[#000000] mb-1">
                               💡 TÂM THẾ HÔM NAY

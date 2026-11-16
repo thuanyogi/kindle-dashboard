@@ -371,8 +371,8 @@ export async function GET(req: NextRequest) {
                 borderRadius: "12px",
                 backgroundColor: "#ffffff",
                 padding: isDesk ? "12px 18px" : "10px 14px",
-                marginTop: isDesk ? "18px" : "14px",
-                marginBottom: isDesk ? "18px" : "14px",
+                marginTop: isDesk ? "38px" : "28px",
+                marginBottom: "0px",
                 boxShadow: "3px 3px 0px #000000",
               }}
             >
@@ -450,7 +450,7 @@ export async function GET(req: NextRequest) {
           {showVocab && vocabCard && (
             <div
               style={{
-                marginTop: showCalendar ? "0px" : "auto",
+                marginTop: "auto",
                 marginBottom: showQuote ? (isDesk ? "20px" : "18px") : "0px",
                 border: "3.5px solid #000000",
                 borderRadius: "14px",
@@ -625,7 +625,7 @@ export async function GET(req: NextRequest) {
           {showQuote && (
             <div
               style={{
-                marginTop: (showVocab || showCalendar) ? "0px" : "auto",
+                marginTop: showVocab ? "0px" : "auto",
                 border: "3px solid #000000",
                 borderRadius: "10px",
                 padding: isDesk ? "16px 20px" : "18px 22px",
