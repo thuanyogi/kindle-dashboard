@@ -156,7 +156,7 @@ export async function GET(req: NextRequest) {
             style={{
               display: "flex",
               flexDirection: "column",
-              borderBottom: "4px solid #000000",
+              borderBottom: "2px solid #000000",
               paddingBottom: isDesk ? "18px" : "22px",
               marginBottom: isDesk ? "24px" : "28px",
             }}
@@ -216,7 +216,7 @@ export async function GET(req: NextRequest) {
                     <div
                       style={{
                         display: "flex",
-                        border: "3px solid #000000",
+                        border: "1.5px solid #000000",
                         borderRadius: "14px",
                         padding: "2px 14px",
                         fontSize: isDesk ? "19px" : "17px",
@@ -253,7 +253,7 @@ export async function GET(req: NextRequest) {
                       display: "flex",
                       flex: 1,
                       height: "14px",
-                      border: "2.5px solid #000000",
+                      border: "1.5px solid #000000",
                       borderRadius: "7px",
                       backgroundColor: "#ffffff",
                       overflow: "hidden",
@@ -283,7 +283,7 @@ export async function GET(req: NextRequest) {
                 display: "flex",
                 justifyContent: "space-between",
                 alignItems: "center",
-                borderBottom: "3px solid #000000",
+                borderBottom: "2px solid #000000",
                 paddingBottom: "8px",
                 marginBottom: isDesk ? "18px" : "16px",
               }}
@@ -296,7 +296,7 @@ export async function GET(req: NextRequest) {
                   display: "flex",
                   fontSize: isDesk ? "17px" : "15px",
                   fontWeight: 800,
-                  border: "2px solid #000000",
+                  border: "1.5px solid #000000",
                   padding: "2px 10px",
                   borderRadius: "6px",
                 }}
@@ -323,7 +323,7 @@ export async function GET(req: NextRequest) {
                         style={{
                           width: isDesk ? "27px" : "23px",
                           height: isDesk ? "27px" : "23px",
-                          border: "3px solid #000000",
+                          border: "2px solid #000000",
                           borderRadius: "5px",
                           display: "flex",
                           flexShrink: 0,
@@ -345,7 +345,7 @@ export async function GET(req: NextRequest) {
                           borderRadius: "6px",
                           marginLeft: "16px",
                           flexShrink: 0,
-                          border: task.status === "Doing" ? "none" : "2px solid #000000",
+                          border: task.status === "Doing" ? "none" : "1.5px solid #000000",
                         }}
                       >
                         {task.tag}
@@ -367,13 +367,12 @@ export async function GET(req: NextRequest) {
               style={{
                 display: "flex",
                 flexDirection: "column",
-                border: "3px solid #000000",
+                border: "1.5px solid #000000",
                 borderRadius: "12px",
                 backgroundColor: "#ffffff",
                 padding: isDesk ? "12px 18px" : "10px 14px",
-                marginTop: isDesk ? "38px" : "28px",
+                marginTop: isDesk ? "36px" : "26px",
                 marginBottom: "0px",
-                boxShadow: "3px 3px 0px #000000",
               }}
             >
               <div
@@ -417,7 +416,7 @@ export async function GET(req: NextRequest) {
                       borderRadius: "8px",
                       backgroundColor: d.isToday ? "#000000" : "#ffffff",
                       color: d.isToday ? "#f5f4ef" : "#000000",
-                      border: d.isToday ? "2px solid #000000" : "1.5px solid #d4d4d8",
+                      border: d.isToday ? "1.5px solid #000000" : "1px solid #d4d4d8",
                     }}
                   >
                     <div
@@ -452,13 +451,12 @@ export async function GET(req: NextRequest) {
               style={{
                 marginTop: "auto",
                 marginBottom: showQuote ? (isDesk ? "20px" : "18px") : "0px",
-                border: "3.5px solid #000000",
+                border: "1.5px solid #000000",
                 borderRadius: "14px",
                 padding: isDesk ? "16px 20px" : "14px 18px",
                 display: "flex",
                 flexDirection: "column",
                 backgroundColor: "#ffffff",
-                boxShadow: "4px 4px 0px #000000",
               }}
             >
               <div
@@ -577,7 +575,7 @@ export async function GET(req: NextRequest) {
                   style={{
                     width: isDesk ? "245px" : "180px",
                     height: isDesk ? "170px" : "130px",
-                    border: "2.5px solid #000000",
+                    border: "1.5px solid #d4d4d8",
                     borderRadius: "10px",
                     display: "flex",
                     alignItems: "center",
@@ -626,8 +624,8 @@ export async function GET(req: NextRequest) {
             <div
               style={{
                 marginTop: showVocab ? "0px" : "auto",
-                border: "3px solid #000000",
-                borderRadius: "10px",
+                border: "1.5px solid #000000",
+                borderRadius: "12px",
                 padding: isDesk ? "16px 20px" : "18px 22px",
                 display: "flex",
                 flexDirection: "column",

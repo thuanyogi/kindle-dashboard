@@ -623,7 +623,7 @@ export default function Home() {
 
                       {/* Horizontal Week Calendar */}
                       {showCalendar && (
-                        <div className="mt-6 mb-2 border-2 border-[#000000] rounded-xl p-2.5 bg-white shadow-[2px_2px_0px_#000000]">
+                        <div className="mt-6 mb-2 border border-[#000000] rounded-xl p-2.5 bg-white">
                           <div className="flex justify-between items-center border-b border-zinc-200 pb-1 mb-1.5 text-[9px] font-black uppercase tracking-wider text-zinc-600">
                             <span>📅 LỊCH TUẦN HIỆN TẠI</span>
                             <span>THÁNG 11 / 2026</span>
@@ -651,7 +651,7 @@ export default function Home() {
 
                       {/* Vocabulary Section (Word of the Day) */}
                       {showVocab && todayVocab && (
-                        <div className="mt-auto mb-3 border-2 border-[#000000] rounded-xl p-3 bg-white shadow-[2px_2px_0px_#000000]">
+                        <div className="mt-auto mb-3 border border-[#000000] rounded-xl p-3 bg-white">
                           <div className="flex justify-between items-center border-b border-zinc-200 pb-1.5 mb-2">
                             <span className="text-[10px] font-black uppercase tracking-wider text-[#000000] flex items-center gap-1">
                               📖 TỪ VỰNG HÔM NAY (BLUEUP NOTION)
@@ -695,7 +695,7 @@ export default function Home() {
                               )}
                             </div>
                             {todayVocab.image && (
-                              <div className="w-32 h-24 border-2 border-[#000000] rounded-xl bg-zinc-50 flex items-center justify-center p-1.5 flex-shrink-0 overflow-hidden">
+                              <div className="w-32 h-24 border border-zinc-300 rounded-xl bg-zinc-50 flex items-center justify-center p-1.5 flex-shrink-0 overflow-hidden">
                                 {/* eslint-disable-next-line @next/next/no-img-element */}
                                 <img
                                   src={todayVocab.image}
@@ -711,7 +711,7 @@ export default function Home() {
                       {/* Quote Box */}
                       {showQuote && (
                         <div className="pt-0">
-                          <div className="border-2 border-[#000000] rounded-lg p-3 bg-white">
+                          <div className="border border-[#000000] rounded-lg p-3 bg-white">
                             <div className="text-[10px] font-black uppercase tracking-wider text-[#000000] mb-1">
                               💡 TÂM THẾ HÔM NAY
                             </div>
