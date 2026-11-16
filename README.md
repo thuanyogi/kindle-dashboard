@@ -44,9 +44,13 @@ Hệ thống biến máy đọc sách **Kindle** thành màn hình để bàn th
 ## 🎮 3. Làm chủ & Tùy biến nội dung
 
 - **Tùy biến**: Truy cập vào trang web `https://your-app.vercel.app` để:
+  - Sửa riêng tiêu đề Công việc, Từ vựng, Tâm thế và Lịch tuần; giữ nguyên chữ hoa/thường và biểu tượng bạn nhập. Ô trống dùng tiêu đề mặc định.
+  - Nhấn **Lưu cài đặt** để xuất bản các thay đổi lên máy chủ. Tiêu đề và tùy chọn được khôi phục khi tải lại trang; Kindle lấy nội dung đã lưu ở lần tải ảnh tiếp theo qua địa chỉ `/api/dashboard.png`.
+  - Xem thử bản chỉnh sửa bằng chính bộ xuất PNG dùng cho Kindle, bao gồm tiêu đề, số task, kích thước và trạng thái bật/tắt lịch. Bản xem trước chưa lưu không thay đổi nội dung trên thiết bị.
   - Bật/tắt các module (Thời tiết, Lịch âm, Thanh tiến độ năm, Ghi chú tâm thế).
   - Chọn lọc task theo chế độ: Việc hôm nay + Next, Chỉ việc Doing, hoặc Việc ưu tiên cao.
   - Chọn khu vực thời tiết (TP.HCM, Hà Nội, Đà Nẵng).
-- **Chủ động cập nhật ngay lập tức (Nút Push)**:
-  - Khi bạn vừa chỉnh sửa trên Web hoặc vừa thêm task trên Notion, chỉ cần **bấm nút nguồn Kindle 1 lần (hoặc mở lại Dashboard trong Thư viện)**: Kindle sẽ thức dậy, bật Wi-Fi tải ảnh mới nhất về màn hình trong 5-10 giây rồi ngủ tiếp!
+- **Bố cục**: Tối đa 5 task ở trên; lịch 7 ngày được căn giữa vùng trống trước cụm Từ vựng–Tâm thế bám đáy. Lịch giữ số tuần/tháng, chỉ ngày hôm nay có nền đen. Công tắc lịch vẫn cho phép người dùng chủ động ẩn/hiện.
+- **Nhận nội dung mới trên Kindle**:
+  - Sau khi lưu trên web, dùng trình cập nhật Dashboard đã cài trên Kindle để tải lại ảnh. Lưu trên web chỉ xuất bản nội dung, không xác nhận thiết bị đã nhận ảnh. Lịch cập nhật tự động và thao tác nút nguồn cần được kiểm chứng riêng trên thiết bị đang dùng.
 - **Thoát về máy đọc sách bình thường**: Bấm nút nguồn 1 lần (nếu đang ở màn hình Dashboard).

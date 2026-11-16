@@ -6,6 +6,8 @@ import { fetchNotionTasks, NotionTask } from "@/lib/notion";
 import { getCloudSettings } from "@/lib/cloud-settings";
 import { getWordOfTheDay } from "@/lib/vocab";
 
+import { SECTION_TITLES, sectionTitle } from "@/lib/dashboard-display-settings";
+
 export const runtime = "edge";
 
 const RESOLUTIONS: Record<string, { w: number; h: number }> = {
@@ -22,14 +24,17 @@ export async function GET(req: NextRequest) {
     // Always check Cloud Settings first so web edits apply to Kindle automatically
     const cloud = await getCloudSettings();
 
-    const title = searchParams.get("title") || cloud.title || "⚡ TẬP TRUNG HÔM NAY";
-    const quote = searchParams.get("quote") || cloud.quote || "Tập trung cao độ vào những việc có giá trị lâu dài. Giảm bớt sự phân tâm một cách vô ích";
+    const title = sectionTitle(searchParams.get("title") ?? cloud.title, SECTION_TITLES.title);
+    const vocabTitle = sectionTitle(searchParams.get("vocabTitle") ?? cloud.vocabTitle, SECTION_TITLES.vocabTitle);
+    const quoteTitle = sectionTitle(searchParams.get("quoteTitle") ?? cloud.quoteTitle, SECTION_TITLES.quoteTitle);
+    const calendarTitle = sectionTitle(searchParams.get("calendarTitle") ?? cloud.calendarTitle, SECTION_TITLES.calendarTitle);
+    const quote = searchParams.get("quote") ?? cloud.quote ?? "Tập trung cao độ vào những việc có giá trị lâu dài. Giảm bớt sự phân tâm một cách vô ích";
     const filterMode = searchParams.get("filter") || cloud.filterMode || "all_active";
-    const limit = parseInt(searchParams.get("limit") || "5", 10);
-    const showWeather = searchParams.get("weather") !== "0";
-    const showLunar = searchParams.get("lunar") !== "0";
-    const showProgress = searchParams.get("progress") !== "0";
-    const showQuote = searchParams.get("quoteBox") !== "0";
+    const limit = Math.max(1, Math.min(5, parseInt(searchParams.get("limit") ?? String(cloud.limit ?? 5), 10) || 5));
+    const showWeather = searchParams.has("weather") ? searchParams.get("weather") !== "0" : cloud.showWeather ?? true;
+    const showLunar = searchParams.has("lunar") ? searchParams.get("lunar") !== "0" : cloud.showLunar ?? true;
+    const showProgress = searchParams.has("progress") ? searchParams.get("progress") !== "0" : cloud.showProgress ?? true;
+    const showQuote = searchParams.has("quoteBox") ? searchParams.get("quoteBox") !== "0" : cloud.showQuote ?? true;
     const showVocab = searchParams.get("vocab") !== null
       ? searchParams.get("vocab") !== "0"
       : cloud.showVocab !== undefined
@@ -39,7 +44,7 @@ export async function GET(req: NextRequest) {
       ? searchParams.get("calendar") !== "0"
       : cloud.showCalendar !== undefined
       ? cloud.showCalendar
-      : false;
+      : true;
 
     const sizeMode = searchParams.get("size") || cloud.sizeMode || "desk";
     const isDesk = sizeMode === "desk";
@@ -277,7 +282,7 @@ export async function GET(req: NextRequest) {
           </div>
 
           {/* Tasks */}
-          <div style={{ display: "flex", flexDirection: "column" }}>
+          <div style={{ display: "flex", flexDirection: "column", flexShrink: 0 }}>
             <div
               style={{
                 display: "flex",
@@ -288,7 +293,7 @@ export async function GET(req: NextRequest) {
                 marginBottom: isDesk ? "22px" : "18px",
               }}
             >
-              <div style={{ display: "flex", fontSize: isDesk ? "27px" : "24px", fontWeight: 900, letterSpacing: "1.5px", textTransform: "uppercase" }}>
+              <div style={{ display: "flex", fontSize: isDesk ? "27px" : "24px", fontWeight: 900, letterSpacing: "1.5px", textTransform: "none" }}>
                 {title}
               </div>
               <div
@@ -362,16 +367,17 @@ export async function GET(req: NextRequest) {
           </div>
 
           {/* Dải Lịch Tuần Ngang (Horizontal Week Calendar) */}
+          <div style={{ display: "flex", flexDirection: "column", flex: 1, justifyContent: "center", paddingTop: "40px", paddingBottom: "40px", flexShrink: 0 }}>
           {showCalendar && (
             <div
               style={{
                 display: "flex",
                 flexDirection: "column",
-                border: "1.5px solid #000000",
-                borderRadius: "12px",
-                backgroundColor: "#ffffff",
-                padding: isDesk ? "12px 18px" : "10px 14px",
-                marginTop: isDesk ? "36px" : "26px",
+                border: "none",
+                borderRadius: "0px",
+                backgroundColor: "transparent",
+                padding: "0px",
+                marginTop: "0px",
                 marginBottom: "0px",
               }}
             >
@@ -380,17 +386,17 @@ export async function GET(req: NextRequest) {
                   display: "flex",
                   justifyContent: "space-between",
                   alignItems: "center",
-                  borderBottom: "2px solid #e5e5e5",
+                  borderBottom: "none",
                   paddingBottom: "6px",
                   marginBottom: "8px",
                   fontSize: isDesk ? "16px" : "14px",
                   fontWeight: 900,
                   letterSpacing: "1px",
                   color: "#444444",
-                  textTransform: "uppercase",
+                  textTransform: "none",
                 }}
               >
-                <span style={{ display: "flex" }}>📅 LỊCH TUẦN {weekNumber}</span>
+                <span style={{ display: "flex" }}>{calendarTitle} {weekNumber}</span>
                 <span style={{ display: "flex" }}>
                   THÁNG {vnTime.getMonth() + 1} / {vnTime.getFullYear()}
                 </span>
@@ -414,9 +420,9 @@ export async function GET(req: NextRequest) {
                       justifyContent: "center",
                       padding: isDesk ? "7px 0" : "5px 0",
                       borderRadius: "8px",
-                      backgroundColor: d.isToday ? "#000000" : "#ffffff",
+                      backgroundColor: d.isToday ? "#000000" : "transparent",
                       color: d.isToday ? "#f5f4ef" : "#000000",
-                      border: d.isToday ? "1.5px solid #000000" : "1px solid #d4d4d8",
+                      border: "none",
                     }}
                   >
                     <div
@@ -445,11 +451,14 @@ export async function GET(req: NextRequest) {
             </div>
           )}
 
+          </div>
+
           {/* Vocabulary Card */}
           {showVocab && vocabCard && (
             <div
               style={{
-                marginTop: "auto",
+                marginTop: "0px",
+                flexShrink: 0,
                 marginBottom: showQuote ? (isDesk ? "28px" : "24px") : "0px",
                 border: "1.5px solid #000000",
                 borderRadius: "14px",
@@ -475,11 +484,11 @@ export async function GET(req: NextRequest) {
                     fontSize: isDesk ? "18px" : "16px",
                     fontWeight: 900,
                     letterSpacing: "1.5px",
-                    textTransform: "uppercase",
+                    textTransform: "none",
                     color: "#000000",
                   }}
                 >
-                  📖 TỪ VỰNG HÔM NAY
+                  {vocabTitle}
                 </div>
                 <div
                   style={{
@@ -540,7 +549,7 @@ export async function GET(req: NextRequest) {
                           padding: "1px 7px",
                           borderRadius: "4px",
                           letterSpacing: "0.5px",
-                          textTransform: "uppercase",
+                          textTransform: "none",
                         }}
                       >
                         Trái nghĩa
@@ -623,7 +632,8 @@ export async function GET(req: NextRequest) {
           {showQuote && (
             <div
               style={{
-                marginTop: showVocab ? "0px" : "auto",
+                marginTop: "0px",
+                flexShrink: 0,
                 border: "1.5px solid #000000",
                 borderRadius: "12px",
                 padding: isDesk ? "16px 20px" : "18px 22px",
@@ -638,12 +648,12 @@ export async function GET(req: NextRequest) {
                   fontSize: isDesk ? "16px" : "15px",
                   fontWeight: 900,
                   letterSpacing: "1.5px",
-                  textTransform: "uppercase",
+                  textTransform: "none",
                   color: "#000000",
                   marginBottom: "6px",
                 }}
               >
-                💡 TÂM THẾ HÔM NAY
+                {quoteTitle}
               </div>
               <div
                 style={{
@@ -667,7 +677,8 @@ export async function GET(req: NextRequest) {
               display: "flex",
               justifyContent: "space-between",
               alignItems: "center",
-              marginTop: "auto",
+              marginTop: "24px",
+              flexShrink: 0,
               paddingTop: "12px",
               borderTop: "2px solid #999999",
               fontSize: isDesk ? "17px" : "15px",
@@ -687,6 +698,7 @@ export async function GET(req: NextRequest) {
       {
         width,
         height,
+        headers: { "Cache-Control": "no-store, max-age=0" },
       }
     );
   } catch (err: unknown) {

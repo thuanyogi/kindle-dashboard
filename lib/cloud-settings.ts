@@ -1,12 +1,20 @@
 export interface CloudSettings {
   quote?: string;
   title?: string;
+  vocabTitle?: string;
+  quoteTitle?: string;
+  calendarTitle?: string;
   filterMode?: string;
   location?: string;
   showVocab?: boolean;
   showCalendar?: boolean;
   sizeMode?: "desk" | "standard";
   resolution?: string;
+  limit?: number;
+  showWeather?: boolean;
+  showLunar?: boolean;
+  showProgress?: boolean;
+  showQuote?: boolean;
   updatedAt?: string;
 }
 
