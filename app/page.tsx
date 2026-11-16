@@ -12,7 +12,7 @@ export default function Home() {
   const [showLunar, setShowLunar] = useState(true);
   const [showProgress, setShowProgress] = useState(true);
   const [showVocab, setShowVocab] = useState(true);
-  const [showCalendar, setShowCalendar] = useState(true);
+  const [showCalendar, setShowCalendar] = useState(false);
   const [sizeMode, setSizeMode] = useState<"desk" | "standard">("desk");
   const [showQuote, setShowQuote] = useState(true);
   const [quote, setQuote] = useState("Tập trung cao độ vào những việc có giá trị lâu dài. Giảm bớt sự phân tâm một cách vô ích");

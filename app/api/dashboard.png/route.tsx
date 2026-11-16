@@ -39,7 +39,7 @@ export async function GET(req: NextRequest) {
       ? searchParams.get("calendar") !== "0"
       : cloud.showCalendar !== undefined
       ? cloud.showCalendar
-      : true;
+      : false;
 
     const sizeMode = searchParams.get("size") || cloud.sizeMode || "desk";
     const isDesk = sizeMode === "desk";
@@ -285,7 +285,7 @@ export async function GET(req: NextRequest) {
                 alignItems: "center",
                 borderBottom: "2px solid #000000",
                 paddingBottom: "8px",
-                marginBottom: isDesk ? "18px" : "16px",
+                marginBottom: isDesk ? "22px" : "18px",
               }}
             >
               <div style={{ display: "flex", fontSize: isDesk ? "27px" : "24px", fontWeight: 900, letterSpacing: "1.5px", textTransform: "uppercase" }}>
@@ -305,7 +305,7 @@ export async function GET(req: NextRequest) {
               </div>
             </div>
 
-            <div style={{ display: "flex", flexDirection: "column", gap: isDesk ? "16px" : "14px" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: isDesk ? "22px" : "18px" }}>
               {tasks.length > 0 ? (
                 tasks.map((task, idx) => (
                   <div
@@ -450,7 +450,7 @@ export async function GET(req: NextRequest) {
             <div
               style={{
                 marginTop: "auto",
-                marginBottom: showQuote ? (isDesk ? "20px" : "18px") : "0px",
+                marginBottom: showQuote ? (isDesk ? "28px" : "24px") : "0px",
                 border: "1.5px solid #000000",
                 borderRadius: "14px",
                 padding: isDesk ? "16px 20px" : "14px 18px",
