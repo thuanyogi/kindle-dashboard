@@ -6,7 +6,9 @@
     "pos": "adj",
     "example": "Conservative investors prefer low-risk bonds to volatile stocks.",
     "status": "To Learn",
-    "image": "/vocab/255_conservative.png"
+    "image": "/vocab/255_conservative.png",
+    "antonym": "aggressive",
+    "synonym": "cautious, careful, traditional"
   },
   {
     "word": "return",
@@ -15,7 +17,9 @@
     "pos": "noun",
     "example": "The fund offers an annual return of about 6%.",
     "status": "To Learn",
-    "image": "/vocab/262_return.png"
+    "image": "/vocab/262_return.png",
+    "antonym": "loss",
+    "synonym": "profit, gain, yield"
   },
   {
     "word": "resource",
@@ -24,7 +28,8 @@
     "pos": "noun",
     "example": "The country has rich natural resources, including oil and gas.",
     "status": "To Learn",
-    "image": "/vocab/261_resource.png"
+    "image": "/vocab/261_resource.png",
+    "synonym": "asset, supply, reserve"
   },
   {
     "word": "aggressively",
@@ -33,7 +38,9 @@
     "pos": "adv",
     "example": "The company aggressively expanded into overseas markets last year.",
     "status": "To Learn",
-    "image": "/vocab/252_aggressively.png"
+    "image": "/vocab/252_aggressively.png",
+    "antonym": "cautiously",
+    "synonym": "forcefully, boldly, vigorously"
   },
   {
     "word": "wisely",
@@ -42,7 +49,9 @@
     "pos": "adv",
     "example": "Invest your money wisely and check your portfolio regularly.",
     "status": "To Learn",
-    "image": "/vocab/263_wisely.png"
+    "image": "/vocab/263_wisely.png",
+    "antonym": "foolishly, unwisely",
+    "synonym": "sensibly, prudently, carefully"
   },
   {
     "word": "commit",
@@ -51,7 +60,9 @@
     "pos": "verb",
     "example": "The firm committed $2 million to the new investment fund.",
     "status": "To Learn",
-    "image": "/vocab/254_commit.png"
+    "image": "/vocab/254_commit.png",
+    "antonym": "withdraw, renege",
+    "synonym": "pledge, dedicate, promise"
   },
   {
     "word": "long-term",
@@ -60,7 +71,9 @@
     "pos": "adj",
     "example": "This is a long-term investment that will pay off in ten years.",
     "status": "To Learn",
-    "image": "/vocab/258_long-term.png"
+    "image": "/vocab/258_long-term.png",
+    "antonym": "short-term",
+    "synonym": "lasting, enduring, extended"
   },
   {
     "word": "attitude",
@@ -69,7 +82,8 @@
     "pos": "noun",
     "example": "A positive attitude toward risk is important for successful investors.",
     "status": "To Learn",
-    "image": "/vocab/253_attitude.png"
+    "image": "/vocab/253_attitude.png",
+    "synonym": "outlook, mindset, point of view"
   },
   {
     "word": "pull out",
@@ -78,7 +92,9 @@
     "pos": "verb",
     "example": "The investor decided to pull out of the project after the market fell.",
     "status": "To Learn",
-    "image": "/vocab/260_pull-out.png"
+    "image": "/vocab/260_pull-out.png",
+    "antonym": "join in, enter",
+    "synonym": "withdraw, exit, quit"
   },
   {
     "word": "fund",
@@ -87,7 +103,8 @@
     "pos": "noun",
     "example": "She put her savings into a retirement fund.",
     "status": "To Learn",
-    "image": "/vocab/256_fund.png"
+    "image": "/vocab/256_fund.png",
+    "synonym": "reserve, pool, endowment"
   },
   {
     "word": "invest",
@@ -96,7 +113,9 @@
     "pos": "verb",
     "example": "Many employees invest part of their salary in company shares.",
     "status": "To Learn",
-    "image": "/vocab/257_invest.png"
+    "image": "/vocab/257_invest.png",
+    "antonym": "divest, withdraw",
+    "synonym": "put money into, finance, back"
   },
   {
     "word": "turnover",
@@ -105,7 +124,8 @@
     "pos": "noun",
     "example": "The firm's annual turnover doubled after the expansion.",
     "status": "To Learn",
-    "image": "/vocab/251_turnover.png"
+    "image": "/vocab/251_turnover.png",
+    "synonym": "revenue, sales, income"
   },
   {
     "word": "portfolio",
@@ -114,7 +134,8 @@
     "pos": "noun",
     "example": "A balanced portfolio includes both stocks and bonds.",
     "status": "To Learn",
-    "image": "/vocab/259_portfolio.png"
+    "image": "/vocab/259_portfolio.png",
+    "synonym": "investment collection, holdings, assets"
   },
   {
     "word": "deduct",
@@ -123,7 +144,9 @@
     "pos": "verb",
     "example": "The bank will deduct the monthly fee from your account.",
     "status": "To Learn",
-    "image": "/vocab/232_deduct.png"
+    "image": "/vocab/232_deduct.png",
+    "antonym": "add",
+    "synonym": "subtract, take off, withhold"
   },
   {
     "word": "mistake",
@@ -132,7 +155,9 @@
     "pos": "noun",
     "example": "There was a mistake in the invoice total.",
     "status": "To Learn",
-    "image": "/vocab/211_mistake.png"
+    "image": "/vocab/211_mistake.png",
+    "antonym": "accuracy",
+    "synonym": "error, miscalculation, oversight"
   },
   {
     "word": "automatically",
@@ -141,7 +166,9 @@
     "pos": "adv",
     "example": "The warehouse system automatically updates the stock levels after each delivery.",
     "status": "To Learn",
-    "image": "/vocab/217_automatically.png"
+    "image": "/vocab/217_automatically.png",
+    "antonym": "manually",
+    "synonym": "by itself, mechanically, without thinking"
   },
   {
     "word": "balance",
@@ -150,7 +177,8 @@
     "pos": "noun",
     "example": "Please check your account balance before making a payment.",
     "status": "To Learn",
-    "image": "/vocab/229_balance.png"
+    "image": "/vocab/229_balance.png",
+    "synonym": "remaining funds, amount, total"
   },
   {
     "word": "impose",
@@ -159,7 +187,9 @@
     "pos": "verb",
     "example": "The bank imposed a late fee on the overdue invoice.",
     "status": "To Learn",
-    "image": "/vocab/210_impose.png"
+    "image": "/vocab/210_impose.png",
+    "antonym": "lift",
+    "synonym": "enforce, apply, levy"
   },
   {
     "word": "supply",
@@ -168,7 +198,9 @@
     "pos": "noun",
     "example": "Our main supply of paper comes from a factory in the north.",
     "status": "To Learn",
-    "image": "/vocab/203_supply.png"
+    "image": "/vocab/203_supply.png",
+    "antonym": "demand",
+    "synonym": "source, stock, provision"
   },
   {
     "word": "outstanding",
@@ -177,7 +209,9 @@
     "pos": "adj",
     "example": "Please pay the outstanding balance on your account by Friday.",
     "status": "To Learn",
-    "image": "/vocab/248_outstanding.png"
+    "image": "/vocab/248_outstanding.png",
+    "antonym": "paid, settled",
+    "synonym": "unpaid, unresolved, pending"
   },
   {
     "word": "mortgage",
@@ -186,7 +220,8 @@
     "pos": "noun",
     "example": "They took out a 20-year mortgage to buy their first house.",
     "status": "To Learn",
-    "image": "/vocab/235_mortgage.png"
+    "image": "/vocab/235_mortgage.png",
+    "synonym": "home loan, housing loan, pledge"
   },
   {
     "word": "subtract",
@@ -195,7 +230,9 @@
     "pos": "verb",
     "example": "Subtract the damaged items from the total before you submit the report.",
     "status": "To Learn",
-    "image": "/vocab/225_subtract.png"
+    "image": "/vocab/225_subtract.png",
+    "antonym": "add",
+    "synonym": "take away, deduct, remove"
   },
   {
     "word": "reconcile",
@@ -204,7 +241,8 @@
     "pos": "verb",
     "example": "Please reconcile the bank statement with the company records.",
     "status": "To Learn",
-    "image": "/vocab/250_reconcile.png"
+    "image": "/vocab/250_reconcile.png",
+    "synonym": "balance, match, settle"
   },
   {
     "word": "reflection",
@@ -213,7 +251,8 @@
     "pos": "noun",
     "example": "She saw her reflection in the glass door of the storage room.",
     "status": "To Learn",
-    "image": "/vocab/222_reflection.png"
+    "image": "/vocab/222_reflection.png",
+    "synonym": "mirror image, likeness, echo"
   },
   {
     "word": "promptly",
@@ -222,7 +261,9 @@
     "pos": "adv",
     "example": "Please pay the invoice promptly to avoid a late fee.",
     "status": "To Learn",
-    "image": "/vocab/213_promptly.png"
+    "image": "/vocab/213_promptly.png",
+    "antonym": "late",
+    "synonym": "quickly, immediately, on time"
   },
   {
     "word": "discrepancy",
@@ -231,7 +272,9 @@
     "pos": "noun",
     "example": "The manager found a discrepancy between the stock records and the actual count.",
     "status": "To Learn",
-    "image": "/vocab/219_discrepancy.png"
+    "image": "/vocab/219_discrepancy.png",
+    "antonym": "agreement",
+    "synonym": "difference, mismatch, inconsistency"
   },
   {
     "word": "customer",
@@ -240,7 +283,8 @@
     "pos": "noun",
     "example": "The customer asked for a copy of the invoice.",
     "status": "To Learn",
-    "image": "/vocab/206_customer.png"
+    "image": "/vocab/206_customer.png",
+    "synonym": "client, buyer, shopper"
   },
   {
     "word": "disturb",
@@ -249,7 +293,9 @@
     "pos": "verb",
     "example": "Please do not disturb the staff while they are counting the inventory.",
     "status": "To Learn",
-    "image": "/vocab/220_disturb.png"
+    "image": "/vocab/220_disturb.png",
+    "antonym": "leave alone",
+    "synonym": "bother, interrupt, trouble"
   },
   {
     "word": "asset",
@@ -258,7 +304,9 @@
     "pos": "noun",
     "example": "The new office building is the company's most valuable asset.",
     "status": "To Learn",
-    "image": "/vocab/242_asset.png"
+    "image": "/vocab/242_asset.png",
+    "antonym": "liability",
+    "synonym": "property, holding, resource"
   },
   {
     "word": "ship",
@@ -267,7 +315,9 @@
     "pos": "verb",
     "example": "We ship all orders within two business days.",
     "status": "To Learn",
-    "image": "/vocab/201_ship.png"
+    "image": "/vocab/201_ship.png",
+    "antonym": "receive",
+    "synonym": "send, deliver, dispatch"
   },
   {
     "word": "dividend",
@@ -276,7 +326,8 @@
     "pos": "noun",
     "example": "Shareholders received a dividend of two dollars per share.",
     "status": "To Learn",
-    "image": "/vocab/233_dividend.png"
+    "image": "/vocab/233_dividend.png",
+    "synonym": "profit share, payout, return"
   },
   {
     "word": "terms",
@@ -285,7 +336,8 @@
     "pos": "noun",
     "example": "The payment terms are stated on the invoice.",
     "status": "To Learn",
-    "image": "/vocab/215_terms.png"
+    "image": "/vocab/215_terms.png",
+    "synonym": "conditions, provisions, stipulations"
   },
   {
     "word": "run",
@@ -294,7 +346,8 @@
     "pos": "verb",
     "example": "Mr. Lee runs the warehouse and manages all the inventory records.",
     "status": "To Learn",
-    "image": "/vocab/223_run.png"
+    "image": "/vocab/223_run.png",
+    "synonym": "operate, manage, control"
   },
   {
     "word": "signature",
@@ -303,7 +356,8 @@
     "pos": "noun",
     "example": "Please sign your signature at the bottom of the form.",
     "status": "To Learn",
-    "image": "/vocab/237_signature.png"
+    "image": "/vocab/237_signature.png",
+    "synonym": "autograph, sign, name"
   },
   {
     "word": "adjustment",
@@ -312,7 +366,8 @@
     "pos": "noun",
     "example": "A small adjustment to the inventory count fixed the error in the report.",
     "status": "To Learn",
-    "image": "/vocab/216_adjustment.png"
+    "image": "/vocab/216_adjustment.png",
+    "synonym": "change, modification, correction"
   },
   {
     "word": "charge",
@@ -321,7 +376,9 @@
     "pos": "verb",
     "example": "The hotel charges extra for room service.",
     "status": "To Learn",
-    "image": "/vocab/204_charge.png"
+    "image": "/vocab/204_charge.png",
+    "antonym": "waive",
+    "synonym": "bill, ask for payment, levy"
   },
   {
     "word": "build up",
@@ -330,7 +387,9 @@
     "pos": "verb",
     "example": "The company built up a strong client base over the decade.",
     "status": "To Learn",
-    "image": "/vocab/245_build-up.png"
+    "image": "/vocab/245_build-up.png",
+    "antonym": "reduce, cut back",
+    "synonym": "increase, develop, accumulate"
   },
   {
     "word": "efficient",
@@ -339,7 +398,9 @@
     "pos": "adj",
     "example": "The new billing system is much more efficient.",
     "status": "To Learn",
-    "image": "/vocab/208_efficient.png"
+    "image": "/vocab/208_efficient.png",
+    "antonym": "inefficient",
+    "synonym": "effective, productive, streamlined"
   },
   {
     "word": "discount",
@@ -348,7 +409,9 @@
     "pos": "noun",
     "example": "The store offers a 10% discount on all electronics.",
     "status": "To Learn",
-    "image": "/vocab/207_discount.png"
+    "image": "/vocab/207_discount.png",
+    "antonym": "markup",
+    "synonym": "reduction, markdown, price cut"
   },
   {
     "word": "accumulate",
@@ -357,7 +420,9 @@
     "pos": "verb",
     "example": "The company accumulated a large cash reserve over the past five years.",
     "status": "To Learn",
-    "image": "/vocab/241_accumulate.png"
+    "image": "/vocab/241_accumulate.png",
+    "antonym": "deplete, disperse",
+    "synonym": "gather, collect, build up"
   },
   {
     "word": "profitably",
@@ -366,7 +431,9 @@
     "pos": "adv",
     "example": "The new branch has been operating profitably since its first year.",
     "status": "To Learn",
-    "image": "/vocab/249_profitably.png"
+    "image": "/vocab/249_profitably.png",
+    "antonym": "unprofitably",
+    "synonym": "with profit, lucratively, successfully"
   },
   {
     "word": "budget",
@@ -375,7 +442,8 @@
     "pos": "noun",
     "example": "The marketing team must stay within its annual budget.",
     "status": "To Learn",
-    "image": "/vocab/244_budget.png"
+    "image": "/vocab/244_budget.png",
+    "synonym": "financial plan, spending plan, allowance"
   },
   {
     "word": "compile",
@@ -384,7 +452,9 @@
     "pos": "verb",
     "example": "The accountant compiled the monthly sales report.",
     "status": "To Learn",
-    "image": "/vocab/205_compile.png"
+    "image": "/vocab/205_compile.png",
+    "antonym": "disperse",
+    "synonym": "gather, collect, assemble"
   },
   {
     "word": "sufficiently",
@@ -393,7 +463,9 @@
     "pos": "adv",
     "example": "The warehouse is sufficiently stocked for the holiday season.",
     "status": "To Learn",
-    "image": "/vocab/202_sufficiently.png"
+    "image": "/vocab/202_sufficiently.png",
+    "antonym": "insufficiently, inadequately",
+    "synonym": "adequately, enough, amply"
   },
   {
     "word": "down payment",
@@ -402,7 +474,9 @@
     "pos": "noun",
     "example": "He made a down payment of $5,000 on his new apartment.",
     "status": "To Learn",
-    "image": "/vocab/234_down-payment.png"
+    "image": "/vocab/234_down-payment.png",
+    "antonym": "final payment",
+    "synonym": "deposit, upfront payment, advance"
   },
   {
     "word": "estimate",
@@ -411,7 +485,8 @@
     "pos": "verb",
     "example": "The supplier estimated the total cost at $500.",
     "status": "To Learn",
-    "image": "/vocab/209_estimate.png"
+    "image": "/vocab/209_estimate.png",
+    "synonym": "approximate, calculate roughly, gauge"
   },
   {
     "word": "order",
@@ -420,7 +495,8 @@
     "pos": "noun",
     "example": "Please confirm your order before Friday.",
     "status": "To Learn",
-    "image": "/vocab/212_order.png"
+    "image": "/vocab/212_order.png",
+    "synonym": "purchase order, request, booking"
   },
   {
     "word": "crucial",
@@ -429,7 +505,9 @@
     "pos": "adj",
     "example": "It is crucial to check the inventory before the end of the month.",
     "status": "To Learn",
-    "image": "/vocab/218_crucial.png"
+    "image": "/vocab/218_crucial.png",
+    "antonym": "unimportant",
+    "synonym": "critical, essential, vital"
   },
   {
     "word": "cautiously",
@@ -438,7 +516,9 @@
     "pos": "adv",
     "example": "Invest your money cautiously and check the terms carefully.",
     "status": "To Learn",
-    "image": "/vocab/231_cautiously.png"
+    "image": "/vocab/231_cautiously.png",
+    "antonym": "recklessly",
+    "synonym": "carefully, warily, prudently"
   },
   {
     "word": "take out",
@@ -447,7 +527,9 @@
     "pos": "verb",
     "example": "He took out $200 from the ATM yesterday.",
     "status": "To Learn",
-    "image": "/vocab/238_take-out.png"
+    "image": "/vocab/238_take-out.png",
+    "antonym": "deposit",
+    "synonym": "withdraw, remove, draw out"
   },
   {
     "word": "restricted",
@@ -456,7 +538,9 @@
     "pos": "adj",
     "example": "Access to the bank vault is restricted to senior staff only.",
     "status": "To Learn",
-    "image": "/vocab/236_restricted.png"
+    "image": "/vocab/236_restricted.png",
+    "antonym": "unrestricted",
+    "synonym": "limited, controlled, off-limits"
   },
   {
     "word": "tedious",
@@ -465,7 +549,9 @@
     "pos": "adj",
     "example": "Counting thousands of items by hand is a tedious job.",
     "status": "To Learn",
-    "image": "/vocab/226_tedious.png"
+    "image": "/vocab/226_tedious.png",
+    "antonym": "interesting",
+    "synonym": "boring, dull, monotonous"
   },
   {
     "word": "borrow",
@@ -474,7 +560,9 @@
     "pos": "verb",
     "example": "She borrowed money from the bank to buy a new car.",
     "status": "To Learn",
-    "image": "/vocab/230_borrow.png"
+    "image": "/vocab/230_borrow.png",
+    "antonym": "lend",
+    "synonym": "take a loan, obtain, get"
   },
   {
     "word": "client",
@@ -483,7 +571,8 @@
     "pos": "noun",
     "example": "Our firm provides tax advice to more than 200 clients.",
     "status": "To Learn",
-    "image": "/vocab/246_client.png"
+    "image": "/vocab/246_client.png",
+    "synonym": "customer, patron, account holder"
   },
   {
     "word": "debt",
@@ -492,7 +581,9 @@
     "pos": "noun",
     "example": "The company repaid its debt ahead of schedule.",
     "status": "To Learn",
-    "image": "/vocab/247_debt.png"
+    "image": "/vocab/247_debt.png",
+    "antonym": "credit",
+    "synonym": "liability, amount owed, obligation"
   },
   {
     "word": "liability",
@@ -501,7 +592,8 @@
     "pos": "noun",
     "example": "The company accepted liability for the damaged goods in the warehouse.",
     "status": "To Learn",
-    "image": "/vocab/221_liability.png"
+    "image": "/vocab/221_liability.png",
+    "synonym": "responsibility, obligation, duty"
   },
   {
     "word": "verify",
@@ -510,7 +602,9 @@
     "pos": "verb",
     "example": "Please verify the shipment details before signing the delivery form.",
     "status": "To Learn",
-    "image": "/vocab/227_verify.png"
+    "image": "/vocab/227_verify.png",
+    "antonym": "disprove",
+    "synonym": "confirm, check, validate"
   },
   {
     "word": "accounting",
@@ -519,7 +613,8 @@
     "pos": "noun",
     "example": "The accounting department prepares the monthly financial statements.",
     "status": "To Learn",
-    "image": "/vocab/240_accounting.png"
+    "image": "/vocab/240_accounting.png",
+    "synonym": "bookkeeping, financial reporting, accountancy"
   },
   {
     "word": "accept",
@@ -528,7 +623,9 @@
     "pos": "verb",
     "example": "The bank accepts applications for new accounts online.",
     "status": "To Learn",
-    "image": "/vocab/228_accept.png"
+    "image": "/vocab/228_accept.png",
+    "antonym": "reject",
+    "synonym": "approve, agree to, take"
   },
   {
     "word": "transaction",
@@ -537,7 +634,8 @@
     "pos": "noun",
     "example": "All transactions are recorded in your monthly statement.",
     "status": "To Learn",
-    "image": "/vocab/239_transaction.png"
+    "image": "/vocab/239_transaction.png",
+    "synonym": "deal, exchange, trade"
   },
   {
     "word": "scan",
@@ -546,7 +644,9 @@
     "pos": "verb",
     "example": "The clerk scanned the barcode on each box as it arrived.",
     "status": "To Learn",
-    "image": "/vocab/224_scan.png"
+    "image": "/vocab/224_scan.png",
+    "antonym": "scrutinize",
+    "synonym": "glance over, skim, inspect quickly"
   },
   {
     "word": "rectify",
@@ -555,7 +655,8 @@
     "pos": "verb",
     "example": "The company rectified the billing error right away.",
     "status": "To Learn",
-    "image": "/vocab/214_rectify.png"
+    "image": "/vocab/214_rectify.png",
+    "synonym": "correct, fix, resolve"
   },
   {
     "word": "audit",
@@ -564,7 +665,8 @@
     "pos": "noun",
     "example": "An independent firm will audit the company's accounts in March.",
     "status": "To Learn",
-    "image": "/vocab/243_audit.png"
+    "image": "/vocab/243_audit.png",
+    "synonym": "inspection, review, examination"
   },
   {
     "word": "source",
@@ -573,7 +675,8 @@
     "pos": "noun",
     "example": "Our main source of paper is a local wholesaler.",
     "status": "To Learn",
-    "image": "/vocab/190_source.png"
+    "image": "/vocab/190_source.png",
+    "synonym": "origin, supplier, provider"
   },
   {
     "word": "dedication",
@@ -582,7 +685,9 @@
     "pos": "noun",
     "example": "His dedication to customer service earned him the Employee of the Year award.",
     "status": "To Learn",
-    "image": "/vocab/161_dedication.png"
+    "image": "/vocab/161_dedication.png",
+    "antonym": "neglect",
+    "synonym": "commitment, devotion, loyalty"
   },
   {
     "word": "productive",
@@ -591,7 +696,9 @@
     "pos": "adj",
     "example": "The new software has made the whole department more productive.",
     "status": "To Learn",
-    "image": "/vocab/165_productive.png"
+    "image": "/vocab/165_productive.png",
+    "antonym": "unproductive",
+    "synonym": "efficient, fruitful, effective"
   },
   {
     "word": "mandatory",
@@ -600,7 +707,9 @@
     "pos": "adj",
     "example": "It is mandatory for all employees to wear a name badge at work.",
     "status": "To Learn",
-    "image": "/vocab/177_mandatory.png"
+    "image": "/vocab/177_mandatory.png",
+    "antonym": "optional, voluntary",
+    "synonym": "required, compulsory, obligatory"
   },
   {
     "word": "trend",
@@ -609,7 +718,8 @@
     "pos": "noun",
     "example": "Online shopping is a growing trend among young consumers.",
     "status": "To Learn",
-    "image": "/vocab/180_trend.png"
+    "image": "/vocab/180_trend.png",
+    "synonym": "tendency, fashion, movement"
   },
   {
     "word": "contribute",
@@ -618,7 +728,9 @@
     "pos": "verb",
     "example": "All employees are encouraged to contribute ideas at the monthly meeting.",
     "status": "To Learn",
-    "image": "/vocab/160_contribute.png"
+    "image": "/vocab/160_contribute.png",
+    "antonym": "withhold",
+    "synonym": "give, donate, add"
   },
   {
     "word": "expand",
@@ -627,7 +739,9 @@
     "pos": "verb",
     "example": "The company plans to expand its chain of stores into three new cities.",
     "status": "To Learn",
-    "image": "/vocab/174_expand.png"
+    "image": "/vocab/174_expand.png",
+    "antonym": "shrink, contract",
+    "synonym": "extend, enlarge, grow"
   },
   {
     "word": "maintain",
@@ -636,7 +750,9 @@
     "pos": "verb",
     "example": "We maintain a list of approved suppliers for office goods.",
     "status": "To Learn",
-    "image": "/vocab/185_maintain.png"
+    "image": "/vocab/185_maintain.png",
+    "antonym": "neglect, abandon",
+    "synonym": "keep, preserve, sustain"
   },
   {
     "word": "merit",
@@ -645,7 +761,9 @@
     "pos": "noun",
     "example": "Promotions are based on merit, not on how long you have worked here.",
     "status": "To Learn",
-    "image": "/vocab/163_merit.png"
+    "image": "/vocab/163_merit.png",
+    "antonym": "demerit",
+    "synonym": "excellence, worth, value"
   },
   {
     "word": "behavior",
@@ -654,7 +772,8 @@
     "pos": "noun",
     "example": "The survey studies consumer behavior during the holiday season.",
     "status": "To Learn",
-    "image": "/vocab/171_behavior.png"
+    "image": "/vocab/171_behavior.png",
+    "synonym": "conduct, manner, attitude"
   },
   {
     "word": "integral",
@@ -663,7 +782,9 @@
     "pos": "adj",
     "example": "Fast shipping is an integral part of our customer service.",
     "status": "To Learn",
-    "image": "/vocab/196_integral.png"
+    "image": "/vocab/196_integral.png",
+    "antonym": "peripheral, dispensable",
+    "synonym": "essential, vital, crucial"
   },
   {
     "word": "quality",
@@ -672,7 +793,8 @@
     "pos": "noun",
     "example": "We check the quality of every shipment before payment.",
     "status": "To Learn",
-    "image": "/vocab/188_quality.png"
+    "image": "/vocab/188_quality.png",
+    "synonym": "standard, grade, excellence"
   },
   {
     "word": "strict",
@@ -681,7 +803,9 @@
     "pos": "adj",
     "example": "The store has a strict return policy for electronic items.",
     "status": "To Learn",
-    "image": "/vocab/179_strict.png"
+    "image": "/vocab/179_strict.png",
+    "antonym": "lenient, lax",
+    "synonym": "severe, rigid, stringent"
   },
   {
     "word": "smooth",
@@ -690,7 +814,9 @@
     "pos": "adj",
     "example": "The new ordering system ensures a smooth delivery process.",
     "status": "To Learn",
-    "image": "/vocab/189_smooth.png"
+    "image": "/vocab/189_smooth.png",
+    "antonym": "rough, bumpy",
+    "synonym": "effortless, seamless, trouble-free"
   },
   {
     "word": "checkout",
@@ -699,7 +825,8 @@
     "pos": "noun",
     "example": "Please proceed to the checkout counter to pay for your items.",
     "status": "To Learn",
-    "image": "/vocab/172_checkout.png"
+    "image": "/vocab/172_checkout.png",
+    "synonym": "cash register, payment counter, till"
   },
   {
     "word": "comfort",
@@ -708,7 +835,9 @@
     "pos": "verb",
     "example": "The manager comforted the upset customer and offered a full refund.",
     "status": "To Learn",
-    "image": "/vocab/173_comfort.png"
+    "image": "/vocab/173_comfort.png",
+    "antonym": "distress, upset",
+    "synonym": "console, soothe, reassure"
   },
   {
     "word": "achievement",
@@ -717,7 +846,9 @@
     "pos": "noun",
     "example": "Her greatest achievement was leading the team to record sales last year.",
     "status": "To Learn",
-    "image": "/vocab/159_achievement.png"
+    "image": "/vocab/159_achievement.png",
+    "antonym": "failure",
+    "synonym": "accomplishment, success, attainment"
   },
   {
     "word": "minimize",
@@ -726,7 +857,9 @@
     "pos": "verb",
     "example": "The new system helps minimize shipping costs and delivery time.",
     "status": "To Learn",
-    "image": "/vocab/198_minimize.png"
+    "image": "/vocab/198_minimize.png",
+    "antonym": "maximize",
+    "synonym": "reduce, cut down, lessen"
   },
   {
     "word": "catalog",
@@ -735,7 +868,8 @@
     "pos": "noun",
     "example": "Our new product catalog lists over five hundred items available for order.",
     "status": "To Learn",
-    "image": "/vocab/194_catalog.png"
+    "image": "/vocab/194_catalog.png",
+    "synonym": "list, directory, brochure"
   },
   {
     "word": "delicately",
@@ -744,7 +878,9 @@
     "pos": "adv",
     "example": "The HR director delicately explained the new pay policy to the staff.",
     "status": "To Learn",
-    "image": "/vocab/151_delicately.png"
+    "image": "/vocab/151_delicately.png",
+    "antonym": "clumsily",
+    "synonym": "carefully, gently, tactfully"
   },
   {
     "word": "value",
@@ -753,7 +889,8 @@
     "pos": "verb",
     "example": "The property was valued at over two million dollars.",
     "status": "To Learn",
-    "image": "/vocab/168_value.png"
+    "image": "/vocab/168_value.png",
+    "synonym": "appraise, assess, estimate"
   },
   {
     "word": "enterprise",
@@ -762,7 +899,8 @@
     "pos": "noun",
     "example": "The small enterprise supplies office equipment to local schools.",
     "status": "To Learn",
-    "image": "/vocab/182_enterprise.png"
+    "image": "/vocab/182_enterprise.png",
+    "synonym": "company, business, firm"
   },
   {
     "word": "loyal",
@@ -771,7 +909,9 @@
     "pos": "adj",
     "example": "The company rewards its loyal customers with special discounts.",
     "status": "To Learn",
-    "image": "/vocab/162_loyal.png"
+    "image": "/vocab/162_loyal.png",
+    "antonym": "disloyal",
+    "synonym": "faithful, devoted, trustworthy"
   },
   {
     "word": "essential",
@@ -780,7 +920,9 @@
     "pos": "adj",
     "example": "It is essential to keep enough stationery in stock.",
     "status": "To Learn",
-    "image": "/vocab/183_essential.png"
+    "image": "/vocab/183_essential.png",
+    "antonym": "unnecessary, nonessential",
+    "synonym": "necessary, vital, crucial"
   },
   {
     "word": "promote",
@@ -789,7 +931,9 @@
     "pos": "verb",
     "example": "She was promoted to regional manager after five years with the company.",
     "status": "To Learn",
-    "image": "/vocab/166_promote.png"
+    "image": "/vocab/166_promote.png",
+    "antonym": "demote",
+    "synonym": "advance, elevate, raise"
   },
   {
     "word": "prerequisite",
@@ -798,7 +942,8 @@
     "pos": "noun",
     "example": "A purchase order is a prerequisite for ordering supplies.",
     "status": "To Learn",
-    "image": "/vocab/187_prerequisite.png"
+    "image": "/vocab/187_prerequisite.png",
+    "synonym": "requirement, precondition, necessity"
   },
   {
     "word": "diversify",
@@ -807,7 +952,9 @@
     "pos": "verb",
     "example": "The company plans to diversify its product line next year.",
     "status": "To Learn",
-    "image": "/vocab/181_diversify.png"
+    "image": "/vocab/181_diversify.png",
+    "antonym": "specialize",
+    "synonym": "expand, vary, broaden"
   },
   {
     "word": "obvious",
@@ -816,7 +963,9 @@
     "pos": "adj",
     "example": "It was obvious from the report that sales had improved this quarter.",
     "status": "To Learn",
-    "image": "/vocab/164_obvious.png"
+    "image": "/vocab/164_obvious.png",
+    "antonym": "obscure",
+    "synonym": "clear, evident, apparent"
   },
   {
     "word": "carrier",
@@ -825,7 +974,8 @@
     "pos": "noun",
     "example": "The carrier delivered the package to our office yesterday afternoon.",
     "status": "To Learn",
-    "image": "/vocab/193_carrier.png"
+    "image": "/vocab/193_carrier.png",
+    "synonym": "shipper, delivery company, transporter"
   },
   {
     "word": "bear",
@@ -834,7 +984,9 @@
     "pos": "verb",
     "example": "The company had to bear the extra cost of the delayed shipment.",
     "status": "To Learn",
-    "image": "/vocab/170_bear.png"
+    "image": "/vocab/170_bear.png",
+    "antonym": "avoid, shirk",
+    "synonym": "endure, tolerate, withstand"
   },
   {
     "word": "vest",
@@ -843,7 +995,9 @@
     "pos": "verb",
     "example": "Your pension benefits vest after five years with the company.",
     "status": "To Learn",
-    "image": "/vocab/157_vest.png"
+    "image": "/vocab/157_vest.png",
+    "antonym": "divest",
+    "synonym": "grant, confer, entitle"
   },
   {
     "word": "accurately",
@@ -852,7 +1006,9 @@
     "pos": "adv",
     "example": "Please fill in the shipping address accurately to avoid delivery delays.",
     "status": "To Learn",
-    "image": "/vocab/192_accurately.png"
+    "image": "/vocab/192_accurately.png",
+    "antonym": "inaccurately, incorrectly",
+    "synonym": "precisely, correctly, exactly"
   },
   {
     "word": "on hand",
@@ -861,7 +1017,9 @@
     "pos": "adj",
     "example": "We have fifty units on hand and can ship them today.",
     "status": "To Learn",
-    "image": "/vocab/199_on-hand.png"
+    "image": "/vocab/199_on-hand.png",
+    "antonym": "out of stock, unavailable",
+    "synonym": "in stock, available, ready"
   },
   {
     "word": "retire",
@@ -870,7 +1028,8 @@
     "pos": "verb",
     "example": "Mr. Tanaka plans to retire at the end of this year.",
     "status": "To Learn",
-    "image": "/vocab/156_retire.png"
+    "image": "/vocab/156_retire.png",
+    "synonym": "step down, leave work, quit working"
   },
   {
     "word": "inventory",
@@ -879,7 +1038,8 @@
     "pos": "noun",
     "example": "We check our inventory at the end of every month.",
     "status": "To Learn",
-    "image": "/vocab/197_inventory.png"
+    "image": "/vocab/197_inventory.png",
+    "synonym": "stock, supply, goods on hand"
   },
   {
     "word": "raise",
@@ -888,7 +1048,9 @@
     "pos": "noun",
     "example": "She received a 10% raise after her performance review.",
     "status": "To Learn",
-    "image": "/vocab/155_raise.png"
+    "image": "/vocab/155_raise.png",
+    "antonym": "pay cut",
+    "synonym": "pay increase, salary increase, increment"
   },
   {
     "word": "eligible",
@@ -897,7 +1059,9 @@
     "pos": "adj",
     "example": "Employees with five years of service are eligible for a pension.",
     "status": "To Learn",
-    "image": "/vocab/152_eligible.png"
+    "image": "/vocab/152_eligible.png",
+    "antonym": "ineligible",
+    "synonym": "qualified, entitled, suitable"
   },
   {
     "word": "obtain",
@@ -906,7 +1070,9 @@
     "pos": "verb",
     "example": "You can obtain a discount by ordering in bulk.",
     "status": "To Learn",
-    "image": "/vocab/186_obtain.png"
+    "image": "/vocab/186_obtain.png",
+    "antonym": "lose, forfeit",
+    "synonym": "acquire, get, gain"
   },
   {
     "word": "merchandise",
@@ -915,7 +1081,8 @@
     "pos": "noun",
     "example": "The store displays its newest merchandise in the front window.",
     "status": "To Learn",
-    "image": "/vocab/178_merchandise.png"
+    "image": "/vocab/178_merchandise.png",
+    "synonym": "goods, products, stock"
   },
   {
     "word": "recognition",
@@ -924,7 +1091,9 @@
     "pos": "noun",
     "example": "The award was given in recognition of her outstanding work.",
     "status": "To Learn",
-    "image": "/vocab/167_recognition.png"
+    "image": "/vocab/167_recognition.png",
+    "antonym": "disregard",
+    "synonym": "acknowledgment, appreciation, honor"
   },
   {
     "word": "flexible",
@@ -933,7 +1102,9 @@
     "pos": "adj",
     "example": "The firm offers flexible working hours and remote options.",
     "status": "To Learn",
-    "image": "/vocab/153_flexible.png"
+    "image": "/vocab/153_flexible.png",
+    "antonym": "inflexible",
+    "synonym": "adaptable, adjustable, versatile"
   },
   {
     "word": "negotiate",
@@ -942,7 +1113,8 @@
     "pos": "verb",
     "example": "The union will negotiate higher wages with management next week.",
     "status": "To Learn",
-    "image": "/vocab/154_negotiate.png"
+    "image": "/vocab/154_negotiate.png",
+    "synonym": "bargain, discuss, settle"
   },
   {
     "word": "bargain",
@@ -951,7 +1123,9 @@
     "pos": "verb",
     "example": "The customer tried to bargain for a lower price at the market.",
     "status": "To Learn",
-    "image": "/vocab/169_bargain.png"
+    "image": "/vocab/169_bargain.png",
+    "antonym": "pay full price",
+    "synonym": "negotiate, haggle, deal"
   },
   {
     "word": "item",
@@ -960,7 +1134,8 @@
     "pos": "noun",
     "example": "Please return the item to the store within 30 days for a full refund.",
     "status": "To Learn",
-    "image": "/vocab/176_item.png"
+    "image": "/vocab/176_item.png",
+    "synonym": "product, article, thing"
   },
   {
     "word": "stationery",
@@ -969,7 +1144,8 @@
     "pos": "noun",
     "example": "Please order more stationery before the end of the month.",
     "status": "To Learn",
-    "image": "/vocab/191_stationery.png"
+    "image": "/vocab/191_stationery.png",
+    "synonym": "office supplies, writing materials, paper goods"
   },
   {
     "word": "remember",
@@ -978,7 +1154,9 @@
     "pos": "verb",
     "example": "Please remember to include the order number in your email.",
     "status": "To Learn",
-    "image": "/vocab/200_remember.png"
+    "image": "/vocab/200_remember.png",
+    "antonym": "forget",
+    "synonym": "recall, keep in mind, retain"
   },
   {
     "word": "wage",
@@ -987,7 +1165,8 @@
     "pos": "noun",
     "example": "The minimum wage will increase in January.",
     "status": "To Learn",
-    "image": "/vocab/158_wage.png"
+    "image": "/vocab/158_wage.png",
+    "synonym": "pay, salary, earnings"
   },
   {
     "word": "fulfill",
@@ -996,7 +1175,9 @@
     "pos": "verb",
     "example": "The warehouse team fulfilled all of yesterday's orders before noon.",
     "status": "To Learn",
-    "image": "/vocab/195_fulfill.png"
+    "image": "/vocab/195_fulfill.png",
+    "antonym": "neglect, ignore",
+    "synonym": "complete, carry out, meet"
   },
   {
     "word": "explore",
@@ -1005,7 +1186,9 @@
     "pos": "verb",
     "example": "We are exploring new ways to improve the shopping experience.",
     "status": "To Learn",
-    "image": "/vocab/175_explore.png"
+    "image": "/vocab/175_explore.png",
+    "antonym": "ignore, overlook",
+    "synonym": "investigate, examine, search"
   },
   {
     "word": "function",
@@ -1014,7 +1197,9 @@
     "pos": "verb",
     "example": "The new printer functions well even after heavy use.",
     "status": "To Learn",
-    "image": "/vocab/184_function.png"
+    "image": "/vocab/184_function.png",
+    "antonym": "malfunction, break down",
+    "synonym": "operate, work, perform"
   },
   {
     "word": "appreciation",
@@ -1023,7 +1208,9 @@
     "pos": "noun",
     "example": "The manager expressed her appreciation for the team's hard work.",
     "status": "To Learn",
-    "image": "/vocab/084_appreciation.png"
+    "image": "/vocab/084_appreciation.png",
+    "antonym": "ingratitude",
+    "synonym": "gratitude, thanks, recognition"
   },
   {
     "word": "durable",
@@ -1032,7 +1219,9 @@
     "pos": "adj",
     "example": "The company bought durable laptops for its sales team.",
     "status": "To Learn",
-    "image": "/vocab/077_durable.png"
+    "image": "/vocab/077_durable.png",
+    "antonym": "fragile, flimsy",
+    "synonym": "long-lasting, sturdy, tough"
   },
   {
     "word": "get in touch",
@@ -1041,7 +1230,9 @@
     "pos": "verb",
     "example": "Please get in touch with the organizer if you have any questions.",
     "status": "To Learn",
-    "image": "/vocab/053_get-in-touch.png"
+    "image": "/vocab/053_get-in-touch.png",
+    "antonym": "lose touch",
+    "synonym": "contact, reach, communicate with"
   },
   {
     "word": "casually",
@@ -1050,7 +1241,9 @@
     "pos": "adv",
     "example": "Employees may dress casually on Fridays.",
     "status": "To Learn",
-    "image": "/vocab/086_casually.png"
+    "image": "/vocab/086_casually.png",
+    "antonym": "formally",
+    "synonym": "informally, in a relaxed way"
   },
   {
     "word": "search",
@@ -1059,7 +1252,8 @@
     "pos": "verb",
     "example": "Use the search bar to search for the file by name.",
     "status": "To Learn",
-    "image": "/vocab/070_search.png"
+    "image": "/vocab/070_search.png",
+    "synonym": "look for, seek, find"
   },
   {
     "word": "session",
@@ -1068,7 +1262,8 @@
     "pos": "noun",
     "example": "The afternoon session will focus on new marketing strategies.",
     "status": "To Learn",
-    "image": "/vocab/059_session.png"
+    "image": "/vocab/059_session.png",
+    "synonym": "meeting, conference, seminar"
   },
   {
     "word": "delete",
@@ -1077,7 +1272,9 @@
     "pos": "verb",
     "example": "You should delete old files to free up disk space.",
     "status": "To Learn",
-    "image": "/vocab/064_delete.png"
+    "image": "/vocab/064_delete.png",
+    "antonym": "restore, save",
+    "synonym": "remove, erase, eliminate"
   },
   {
     "word": "capacity",
@@ -1086,7 +1283,8 @@
     "pos": "noun",
     "example": "This server has a storage capacity of two terabytes.",
     "status": "To Learn",
-    "image": "/vocab/076_capacity.png"
+    "image": "/vocab/076_capacity.png",
+    "synonym": "volume, size, capability"
   },
   {
     "word": "reduction",
@@ -1095,7 +1293,9 @@
     "pos": "noun",
     "example": "The new system led to a reduction in printing costs.",
     "status": "To Learn",
-    "image": "/vocab/082_reduction.png"
+    "image": "/vocab/082_reduction.png",
+    "antonym": "increase, rise",
+    "synonym": "decrease, cut, drop"
   },
   {
     "word": "stock",
@@ -1104,7 +1304,9 @@
     "pos": "verb",
     "example": "The supply room is stocked with paper and ink cartridges.",
     "status": "To Learn",
-    "image": "/vocab/083_stock.png"
+    "image": "/vocab/083_stock.png",
+    "antonym": "deplete, use up",
+    "synonym": "store, supply, keep in stock"
   },
   {
     "word": "replace",
@@ -1113,7 +1315,9 @@
     "pos": "verb",
     "example": "We need to replace the old printer with a faster model.",
     "status": "To Learn",
-    "image": "/vocab/099_replace.png"
+    "image": "/vocab/099_replace.png",
+    "antonym": "keep, retain",
+    "synonym": "substitute, exchange, swap"
   },
   {
     "word": "process",
@@ -1122,7 +1326,8 @@
     "pos": "verb",
     "example": "It takes about three days to process a refund request.",
     "status": "To Learn",
-    "image": "/vocab/098_process.png"
+    "image": "/vocab/098_process.png",
+    "synonym": "handle, deal with, manage"
   },
   {
     "word": "network",
@@ -1131,7 +1336,8 @@
     "pos": "noun",
     "example": "The company is building a network of suppliers across Asia.",
     "status": "To Learn",
-    "image": "/vocab/096_network.png"
+    "image": "/vocab/096_network.png",
+    "synonym": "system, web, grid"
   },
   {
     "word": "physically",
@@ -1140,7 +1346,9 @@
     "pos": "adv",
     "example": "Employees must be physically present at the training session.",
     "status": "To Learn",
-    "image": "/vocab/079_physically.png"
+    "image": "/vocab/079_physically.png",
+    "antonym": "virtually, remotely",
+    "synonym": "in person, bodily, actually"
   },
   {
     "word": "attend",
@@ -1149,7 +1357,9 @@
     "pos": "verb",
     "example": "Over 300 managers will attend the annual conference.",
     "status": "To Learn",
-    "image": "/vocab/052_attend.png"
+    "image": "/vocab/052_attend.png",
+    "antonym": "miss, skip",
+    "synonym": "go to, be present at, take part in"
   },
   {
     "word": "code",
@@ -1158,7 +1368,8 @@
     "pos": "noun",
     "example": "All staff members must follow the company's dress code.",
     "status": "To Learn",
-    "image": "/vocab/087_code.png"
+    "image": "/vocab/087_code.png",
+    "synonym": "rules, regulations, standards"
   },
   {
     "word": "glimpse",
@@ -1167,7 +1378,8 @@
     "pos": "noun",
     "example": "We caught a glimpse of the new office before it officially opened.",
     "status": "To Learn",
-    "image": "/vocab/089_glimpse.png"
+    "image": "/vocab/089_glimpse.png",
+    "synonym": "quick look, glance, peek"
   },
   {
     "word": "figure out",
@@ -1176,7 +1388,8 @@
     "pos": "verb",
     "example": "The technician figured out why the printer kept jamming.",
     "status": "To Learn",
-    "image": "/vocab/068_figure-out.png"
+    "image": "/vocab/068_figure-out.png",
+    "synonym": "understand, work out, solve"
   },
   {
     "word": "display",
@@ -1185,7 +1398,9 @@
     "pos": "verb",
     "example": "The screen displays the flight schedule in real time.",
     "status": "To Learn",
-    "image": "/vocab/065_display.png"
+    "image": "/vocab/065_display.png",
+    "antonym": "hide, conceal",
+    "synonym": "show, present, exhibit"
   },
   {
     "word": "warning",
@@ -1194,7 +1409,8 @@
     "pos": "noun",
     "example": "A warning appeared on the screen before the system restarted.",
     "status": "To Learn",
-    "image": "/vocab/072_warning.png"
+    "image": "/vocab/072_warning.png",
+    "synonym": "alert, caution, notice"
   },
   {
     "word": "allocate",
@@ -1203,7 +1419,9 @@
     "pos": "verb",
     "example": "The manager allocated more funds to the IT department this year.",
     "status": "To Learn",
-    "image": "/vocab/062_allocate.png"
+    "image": "/vocab/062_allocate.png",
+    "antonym": "withhold",
+    "synonym": "assign, distribute, set aside"
   },
   {
     "word": "affordable",
@@ -1212,7 +1430,9 @@
     "pos": "adj",
     "example": "The new printer is affordable enough for every department.",
     "status": "To Learn",
-    "image": "/vocab/073_affordable.png"
+    "image": "/vocab/073_affordable.png",
+    "antonym": "expensive, costly",
+    "synonym": "inexpensive, reasonably priced, economical"
   },
   {
     "word": "select",
@@ -1221,7 +1441,9 @@
     "pos": "verb",
     "example": "The committee will select a speaker for the opening session.",
     "status": "To Learn",
-    "image": "/vocab/058_select.png"
+    "image": "/vocab/058_select.png",
+    "antonym": "reject",
+    "synonym": "choose, pick, elect"
   },
   {
     "word": "association",
@@ -1230,7 +1452,9 @@
     "pos": "noun",
     "example": "The company has a long association with the hotel chain.",
     "status": "To Learn",
-    "image": "/vocab/051_association.png"
+    "image": "/vocab/051_association.png",
+    "antonym": "disconnection, separation",
+    "synonym": "connection, relationship, link"
   },
   {
     "word": "initiative",
@@ -1239,7 +1463,8 @@
     "pos": "noun",
     "example": "The new recycling initiative starts next month.",
     "status": "To Learn",
-    "image": "/vocab/078_initiative.png"
+    "image": "/vocab/078_initiative.png",
+    "synonym": "plan, program, first step"
   },
   {
     "word": "register",
@@ -1248,7 +1473,9 @@
     "pos": "verb",
     "example": "Please register online before the end of this week.",
     "status": "To Learn",
-    "image": "/vocab/057_register.png"
+    "image": "/vocab/057_register.png",
+    "antonym": "unregister, deregister",
+    "synonym": "sign up, enroll, apply"
   },
   {
     "word": "hold",
@@ -1257,7 +1484,8 @@
     "pos": "verb",
     "example": "The new convention center can hold more than 1,000 participants.",
     "status": "To Learn",
-    "image": "/vocab/054_hold.png"
+    "image": "/vocab/054_hold.png",
+    "synonym": "contain, accommodate, seat"
   },
   {
     "word": "as needed",
@@ -1266,7 +1494,8 @@
     "pos": "adv",
     "example": "Please order replacement toner as needed.",
     "status": "To Learn",
-    "image": "/vocab/074_as-needed.png"
+    "image": "/vocab/074_as-needed.png",
+    "synonym": "when necessary, as required, if necessary"
   },
   {
     "word": "location",
@@ -1275,7 +1504,8 @@
     "pos": "noun",
     "example": "The location of the conference has not been announced yet.",
     "status": "To Learn",
-    "image": "/vocab/055_location.png"
+    "image": "/vocab/055_location.png",
+    "synonym": "place, venue, site"
   },
   {
     "word": "facilitate",
@@ -1284,7 +1514,9 @@
     "pos": "verb",
     "example": "The new software facilitates communication between branch offices.",
     "status": "To Learn",
-    "image": "/vocab/095_facilitate.png"
+    "image": "/vocab/095_facilitate.png",
+    "antonym": "hinder, impede",
+    "synonym": "make easier, assist, help"
   },
   {
     "word": "practice",
@@ -1293,7 +1525,8 @@
     "pos": "verb",
     "example": "New employees practice answering customer calls every morning.",
     "status": "To Learn",
-    "image": "/vocab/091_practice.png"
+    "image": "/vocab/091_practice.png",
+    "synonym": "rehearse, train, drill"
   },
   {
     "word": "ignore",
@@ -1302,7 +1535,9 @@
     "pos": "verb",
     "example": "Do not ignore the error message on the screen.",
     "status": "To Learn",
-    "image": "/vocab/069_ignore.png"
+    "image": "/vocab/069_ignore.png",
+    "antonym": "notice, pay attention to",
+    "synonym": "overlook, disregard, neglect"
   },
   {
     "word": "take part in",
@@ -1311,7 +1546,9 @@
     "pos": "verb",
     "example": "All employees are encouraged to take part in the workshop.",
     "status": "To Learn",
-    "image": "/vocab/060_take-part-in.png"
+    "image": "/vocab/060_take-part-in.png",
+    "antonym": "opt out of, sit out",
+    "synonym": "participate in, join in, engage in"
   },
   {
     "word": "shut down",
@@ -1320,7 +1557,9 @@
     "pos": "verb",
     "example": "Remember to shut down your computer before you leave the office.",
     "status": "To Learn",
-    "image": "/vocab/071_shut-down.png"
+    "image": "/vocab/071_shut-down.png",
+    "antonym": "start up, turn on",
+    "synonym": "turn off, close down, power off"
   },
   {
     "word": "access",
@@ -1329,7 +1568,9 @@
     "pos": "verb",
     "example": "Employees can access the database from any office computer.",
     "status": "To Learn",
-    "image": "/vocab/061_access.png"
+    "image": "/vocab/061_access.png",
+    "antonym": "block",
+    "synonym": "reach, enter, gain entry to"
   },
   {
     "word": "outdated",
@@ -1338,7 +1579,9 @@
     "pos": "adj",
     "example": "The outdated manual has been replaced with an online guide.",
     "status": "To Learn",
-    "image": "/vocab/090_outdated.png"
+    "image": "/vocab/090_outdated.png",
+    "antonym": "current, up-to-date",
+    "synonym": "old-fashioned, obsolete, out of date"
   },
   {
     "word": "revolution",
@@ -1347,7 +1590,8 @@
     "pos": "noun",
     "example": "The internet caused a revolution in the way people do business.",
     "status": "To Learn",
-    "image": "/vocab/100_revolution.png"
+    "image": "/vocab/100_revolution.png",
+    "synonym": "upheaval, transformation, change"
   },
   {
     "word": "expose",
@@ -1356,7 +1600,9 @@
     "pos": "verb",
     "example": "The training program will expose new hires to real customer cases.",
     "status": "To Learn",
-    "image": "/vocab/088_expose.png"
+    "image": "/vocab/088_expose.png",
+    "antonym": "shield from",
+    "synonym": "introduce, familiarize"
   },
   {
     "word": "verbal",
@@ -1365,7 +1611,9 @@
     "pos": "adj",
     "example": "Please confirm your verbal agreement with a signed contract.",
     "status": "To Learn",
-    "image": "/vocab/093_verbal.png"
+    "image": "/vocab/093_verbal.png",
+    "antonym": "written",
+    "synonym": "oral, spoken"
   },
   {
     "word": "compatible",
@@ -1374,7 +1622,9 @@
     "pos": "adj",
     "example": "Please check that the software is compatible with your operating system.",
     "status": "To Learn",
-    "image": "/vocab/063_compatible.png"
+    "image": "/vocab/063_compatible.png",
+    "antonym": "incompatible",
+    "synonym": "matching, suitable, working together"
   },
   {
     "word": "recur",
@@ -1383,7 +1633,8 @@
     "pos": "verb",
     "example": "If the error recurs, please contact technical support.",
     "status": "To Learn",
-    "image": "/vocab/081_recur.png"
+    "image": "/vocab/081_recur.png",
+    "synonym": "happen again, repeat, return"
   },
   {
     "word": "disk",
@@ -1392,7 +1643,8 @@
     "pos": "noun",
     "example": "Please save the file on the disk before you leave the office.",
     "status": "To Learn",
-    "image": "/vocab/094_disk.png"
+    "image": "/vocab/094_disk.png",
+    "synonym": "disc, hard drive"
   },
   {
     "word": "duplicate",
@@ -1401,7 +1653,8 @@
     "pos": "verb",
     "example": "Please do not duplicate this document without permission.",
     "status": "To Learn",
-    "image": "/vocab/066_duplicate.png"
+    "image": "/vocab/066_duplicate.png",
+    "synonym": "copy, replicate, reproduce"
   },
   {
     "word": "be in charge of",
@@ -1410,7 +1663,8 @@
     "pos": "verb",
     "example": "Ms. Lee is in charge of the office equipment budget.",
     "status": "To Learn",
-    "image": "/vocab/075_be-in-charge-of.png"
+    "image": "/vocab/075_be-in-charge-of.png",
+    "synonym": "be responsible for, manage, oversee"
   },
   {
     "word": "reinforce",
@@ -1419,7 +1673,9 @@
     "pos": "verb",
     "example": "The workshop will reinforce the skills learned in the training course.",
     "status": "To Learn",
-    "image": "/vocab/092_reinforce.png"
+    "image": "/vocab/092_reinforce.png",
+    "antonym": "weaken, undermine",
+    "synonym": "strengthen, boost, support"
   },
   {
     "word": "overcrowded",
@@ -1428,7 +1684,9 @@
     "pos": "adj",
     "example": "The meeting room was overcrowded, so some people had to stand.",
     "status": "To Learn",
-    "image": "/vocab/056_overcrowded.png"
+    "image": "/vocab/056_overcrowded.png",
+    "antonym": "empty, deserted",
+    "synonym": "packed, crowded, full"
   },
   {
     "word": "failure",
@@ -1437,7 +1695,9 @@
     "pos": "noun",
     "example": "A power failure caused the system to stop working.",
     "status": "To Learn",
-    "image": "/vocab/067_failure.png"
+    "image": "/vocab/067_failure.png",
+    "antonym": "success",
+    "synonym": "breakdown, malfunction, collapse"
   },
   {
     "word": "popularity",
@@ -1446,7 +1706,9 @@
     "pos": "noun",
     "example": "The popularity of online shopping has grown rapidly in recent years.",
     "status": "To Learn",
-    "image": "/vocab/097_popularity.png"
+    "image": "/vocab/097_popularity.png",
+    "antonym": "unpopularity, obscurity",
+    "synonym": "fame, recognition, acceptance"
   },
   {
     "word": "provider",
@@ -1455,7 +1717,9 @@
     "pos": "noun",
     "example": "Our internet provider offers faster service at no extra cost.",
     "status": "To Learn",
-    "image": "/vocab/080_provider.png"
+    "image": "/vocab/080_provider.png",
+    "antonym": "consumer, customer",
+    "synonym": "supplier, vendor, company"
   },
   {
     "word": "bring in",
@@ -1464,7 +1728,9 @@
     "pos": "verb",
     "example": "The company plans to bring in new staff for the holiday season.",
     "status": "To Learn",
-    "image": "/vocab/085_bring-in.png"
+    "image": "/vocab/085_bring-in.png",
+    "antonym": "let go, dismiss",
+    "synonym": "hire, recruit, employ"
   },
   {
     "word": "recruit",
@@ -1473,7 +1739,9 @@
     "pos": "verb",
     "example": "The firm plans to recruit twenty new sales representatives this year.",
     "status": "To Learn",
-    "image": "/vocab/127_recruit.png"
+    "image": "/vocab/127_recruit.png",
+    "antonym": "dismiss",
+    "synonym": "hire, employ, enlist"
   },
   {
     "word": "mentor",
@@ -1482,7 +1750,8 @@
     "pos": "noun",
     "example": "Each new employee is paired with a mentor for the first six months.",
     "status": "To Learn",
-    "image": "/vocab/143_mentor.png"
+    "image": "/vocab/143_mentor.png",
+    "synonym": "advisor, guide, coach"
   },
   {
     "word": "success",
@@ -1491,7 +1760,9 @@
     "pos": "noun",
     "example": "The success of the new store exceeded everyone's expectations.",
     "status": "To Learn",
-    "image": "/vocab/145_success.png"
+    "image": "/vocab/145_success.png",
+    "antonym": "failure",
+    "synonym": "achievement, accomplishment, triumph"
   },
   {
     "word": "accomplish",
@@ -1500,7 +1771,9 @@
     "pos": "verb",
     "example": "She accomplished all of her goals within her first year at the company.",
     "status": "To Learn",
-    "image": "/vocab/119_accomplish.png"
+    "image": "/vocab/119_accomplish.png",
+    "antonym": "fail",
+    "synonym": "achieve, complete, attain"
   },
   {
     "word": "apply",
@@ -1509,7 +1782,9 @@
     "pos": "verb",
     "example": "He applied for the marketing position last week.",
     "status": "To Learn",
-    "image": "/vocab/131_apply.png"
+    "image": "/vocab/131_apply.png",
+    "antonym": "withdraw",
+    "synonym": "submit an application, seek a job"
   },
   {
     "word": "constantly",
@@ -1518,7 +1793,9 @@
     "pos": "adv",
     "example": "The company is constantly looking for talented employees.",
     "status": "To Learn",
-    "image": "/vocab/135_constantly.png"
+    "image": "/vocab/135_constantly.png",
+    "antonym": "occasionally, rarely",
+    "synonym": "continuously, always, repeatedly"
   },
   {
     "word": "layout",
@@ -1527,7 +1804,9 @@
     "pos": "noun",
     "example": "The new layout of the office makes it easier to work together.",
     "status": "To Learn",
-    "image": "/vocab/112_layout.png"
+    "image": "/vocab/112_layout.png",
+    "antonym": "disarray",
+    "synonym": "arrangement, design, plan"
   },
   {
     "word": "expert",
@@ -1536,7 +1815,9 @@
     "pos": "noun",
     "example": "The company hired an expert to train the new staff.",
     "status": "To Learn",
-    "image": "/vocab/136_expert.png"
+    "image": "/vocab/136_expert.png",
+    "antonym": "novice, amateur",
+    "synonym": "specialist, professional, authority"
   },
   {
     "word": "candidate",
@@ -1545,7 +1826,8 @@
     "pos": "noun",
     "example": "The hiring manager will interview the top three candidates next week.",
     "status": "To Learn",
-    "image": "/vocab/121_candidate.png"
+    "image": "/vocab/121_candidate.png",
+    "synonym": "applicant, nominee, job seeker"
   },
   {
     "word": "store",
@@ -1554,7 +1836,9 @@
     "pos": "verb",
     "example": "You can store up to 10,000 files on this hard drive.",
     "status": "To Learn",
-    "image": "/vocab/104_store.png"
+    "image": "/vocab/104_store.png",
+    "antonym": "delete, discard",
+    "synonym": "save, keep, hold"
   },
   {
     "word": "call in",
@@ -1563,7 +1847,9 @@
     "pos": "verb",
     "example": "The manager called in the applicant for a second interview.",
     "status": "To Learn",
-    "image": "/vocab/133_call-in.png"
+    "image": "/vocab/133_call-in.png",
+    "antonym": "turn away",
+    "synonym": "summon, invite in, ask to come in"
   },
   {
     "word": "assemble",
@@ -1572,7 +1858,9 @@
     "pos": "verb",
     "example": "Please assemble all the documents before the meeting starts.",
     "status": "To Learn",
-    "image": "/vocab/106_assemble.png"
+    "image": "/vocab/106_assemble.png",
+    "antonym": "disassemble, scatter",
+    "synonym": "gather, collect, put together"
   },
   {
     "word": "bring together",
@@ -1581,7 +1869,9 @@
     "pos": "verb",
     "example": "The workshop brings together managers from all departments to share ideas.",
     "status": "To Learn",
-    "image": "/vocab/120_bring-together.png"
+    "image": "/vocab/120_bring-together.png",
+    "antonym": "split up, separate",
+    "synonym": "gather, assemble, unite"
   },
   {
     "word": "basis",
@@ -1590,7 +1880,8 @@
     "pos": "noun",
     "example": "Employees are paid on a monthly basis.",
     "status": "To Learn",
-    "image": "/vocab/148_basis.png"
+    "image": "/vocab/148_basis.png",
+    "synonym": "foundation, base, grounds"
   },
   {
     "word": "commensurate",
@@ -1599,7 +1890,9 @@
     "pos": "adj",
     "example": "The salary will be commensurate with experience and qualifications.",
     "status": "To Learn",
-    "image": "/vocab/123_commensurate.png"
+    "image": "/vocab/123_commensurate.png",
+    "antonym": "disproportionate",
+    "synonym": "corresponding, proportional, equivalent"
   },
   {
     "word": "abundant",
@@ -1608,7 +1901,9 @@
     "pos": "adj",
     "example": "There was an abundant supply of qualified candidates for the job.",
     "status": "To Learn",
-    "image": "/vocab/118_abundant.png"
+    "image": "/vocab/118_abundant.png",
+    "antonym": "scarce",
+    "synonym": "plentiful, ample, numerous"
   },
   {
     "word": "come up with",
@@ -1617,7 +1912,8 @@
     "pos": "verb",
     "example": "The team needs to come up with a new plan to attract more applicants.",
     "status": "To Learn",
-    "image": "/vocab/122_come-up-with.png"
+    "image": "/vocab/122_come-up-with.png",
+    "synonym": "think of, devise, propose"
   },
   {
     "word": "generate",
@@ -1626,7 +1922,9 @@
     "pos": "verb",
     "example": "The new marketing campaign generated a lot of interest from customers.",
     "status": "To Learn",
-    "image": "/vocab/141_generate.png"
+    "image": "/vocab/141_generate.png",
+    "antonym": "destroy",
+    "synonym": "produce, create, bring about"
   },
   {
     "word": "register",
@@ -1635,7 +1933,9 @@
     "pos": "verb",
     "example": "Please register for the conference before Friday.",
     "status": "To Learn",
-    "image": "/vocab/116_register.png"
+    "image": "/vocab/116_register.png",
+    "antonym": "deregister, unregister",
+    "synonym": "sign up, enroll, record"
   },
   {
     "word": "reject",
@@ -1644,7 +1944,9 @@
     "pos": "verb",
     "example": "The committee decided to reject the proposal because of its high cost.",
     "status": "To Learn",
-    "image": "/vocab/144_reject.png"
+    "image": "/vocab/144_reject.png",
+    "antonym": "accept",
+    "synonym": "refuse, turn down, decline"
   },
   {
     "word": "fold",
@@ -1653,7 +1955,9 @@
     "pos": "verb",
     "example": "Fold the letter in half before you put it in the envelope.",
     "status": "To Learn",
-    "image": "/vocab/111_fold.png"
+    "image": "/vocab/111_fold.png",
+    "antonym": "unfold",
+    "synonym": "bend, crease, double over"
   },
   {
     "word": "ability",
@@ -1662,7 +1966,9 @@
     "pos": "noun",
     "example": "Her ability to speak three languages helped her get the job.",
     "status": "To Learn",
-    "image": "/vocab/130_ability.png"
+    "image": "/vocab/130_ability.png",
+    "antonym": "inability",
+    "synonym": "skill, talent, capability"
   },
   {
     "word": "time-consuming",
@@ -1671,7 +1977,9 @@
     "pos": "adj",
     "example": "Reviewing hundreds of applications is a time-consuming process.",
     "status": "To Learn",
-    "image": "/vocab/129_time-consuming.png"
+    "image": "/vocab/129_time-consuming.png",
+    "antonym": "time-saving",
+    "synonym": "lengthy, laborious, slow"
   },
   {
     "word": "confidence",
@@ -1680,7 +1988,9 @@
     "pos": "noun",
     "example": "She answered every question with confidence.",
     "status": "To Learn",
-    "image": "/vocab/134_confidence.png"
+    "image": "/vocab/134_confidence.png",
+    "antonym": "self-doubt, insecurity",
+    "synonym": "self-assurance, certainty"
   },
   {
     "word": "revise",
@@ -1689,7 +1999,8 @@
     "pos": "verb",
     "example": "The secretary revised the letter and sent it again.",
     "status": "To Learn",
-    "image": "/vocab/117_revise.png"
+    "image": "/vocab/117_revise.png",
+    "synonym": "correct, edit, change"
   },
   {
     "word": "training",
@@ -1698,7 +2009,8 @@
     "pos": "noun",
     "example": "All new hires must complete two weeks of training before starting work.",
     "status": "To Learn",
-    "image": "/vocab/146_training.png"
+    "image": "/vocab/146_training.png",
+    "synonym": "instruction, coaching, preparation"
   },
   {
     "word": "qualification",
@@ -1707,7 +2019,9 @@
     "pos": "noun",
     "example": "A degree in engineering is a required qualification for this role.",
     "status": "To Learn",
-    "image": "/vocab/126_qualification.png"
+    "image": "/vocab/126_qualification.png",
+    "antonym": "disqualification",
+    "synonym": "credential, requirement, ability"
   },
   {
     "word": "express",
@@ -1716,7 +2030,9 @@
     "pos": "adj",
     "example": "We sent the contract by express mail so it would arrive tomorrow.",
     "status": "To Learn",
-    "image": "/vocab/110_express.png"
+    "image": "/vocab/110_express.png",
+    "antonym": "slow, regular",
+    "synonym": "fast, rapid, speedy"
   },
   {
     "word": "proof",
@@ -1725,7 +2041,8 @@
     "pos": "noun",
     "example": "Please check the proof of the brochure carefully for any errors.",
     "status": "To Learn",
-    "image": "/vocab/115_proof.png"
+    "image": "/vocab/115_proof.png",
+    "synonym": "draft, test copy, sample"
   },
   {
     "word": "profile",
@@ -1734,7 +2051,8 @@
     "pos": "noun",
     "example": "Please review the candidate's profile before the interview.",
     "status": "To Learn",
-    "image": "/vocab/125_profile.png"
+    "image": "/vocab/125_profile.png",
+    "synonym": "summary, description, overview"
   },
   {
     "word": "update",
@@ -1743,7 +2061,8 @@
     "pos": "verb",
     "example": "Please update your contact information with the human resources department.",
     "status": "To Learn",
-    "image": "/vocab/147_update.png"
+    "image": "/vocab/147_update.png",
+    "synonym": "revise, modernize, refresh"
   },
   {
     "word": "match",
@@ -1752,7 +2071,9 @@
     "pos": "noun",
     "example": "Her skills are a perfect match for the requirements of the position.",
     "status": "To Learn",
-    "image": "/vocab/124_match.png"
+    "image": "/vocab/124_match.png",
+    "antonym": "mismatch",
+    "synonym": "fit, counterpart, equal"
   },
   {
     "word": "skill",
@@ -1761,7 +2082,9 @@
     "pos": "noun",
     "example": "Good communication skills are essential for this position.",
     "status": "To Learn",
-    "image": "/vocab/102_skill.png"
+    "image": "/vocab/102_skill.png",
+    "antonym": "incompetence, inability",
+    "synonym": "ability, talent, expertise"
   },
   {
     "word": "mention",
@@ -1770,7 +2093,9 @@
     "pos": "verb",
     "example": "Please mention the order number in your email.",
     "status": "To Learn",
-    "image": "/vocab/113_mention.png"
+    "image": "/vocab/113_mention.png",
+    "antonym": "omit",
+    "synonym": "refer to, bring up, note"
   },
   {
     "word": "compensate",
@@ -1779,7 +2104,8 @@
     "pos": "verb",
     "example": "The company will compensate employees for their travel expenses.",
     "status": "To Learn",
-    "image": "/vocab/150_compensate.png"
+    "image": "/vocab/150_compensate.png",
+    "synonym": "reimburse, repay, make up for"
   },
   {
     "word": "petition",
@@ -1788,7 +2114,8 @@
     "pos": "noun",
     "example": "The employees signed a petition asking for longer lunch breaks.",
     "status": "To Learn",
-    "image": "/vocab/114_petition.png"
+    "image": "/vocab/114_petition.png",
+    "synonym": "request, appeal, plea"
   },
   {
     "word": "sharp",
@@ -1797,7 +2124,9 @@
     "pos": "adj",
     "example": "She has a sharp mind and solves problems quickly.",
     "status": "To Learn",
-    "image": "/vocab/101_sharp.png"
+    "image": "/vocab/101_sharp.png",
+    "antonym": "dull, slow",
+    "synonym": "smart, clever, intelligent"
   },
   {
     "word": "benefit",
@@ -1806,7 +2135,9 @@
     "pos": "noun",
     "example": "The company offers excellent health benefits to all full-time staff.",
     "status": "To Learn",
-    "image": "/vocab/149_benefit.png"
+    "image": "/vocab/149_benefit.png",
+    "antonym": "disadvantage",
+    "synonym": "advantage, perk, gain"
   },
   {
     "word": "hire",
@@ -1815,7 +2146,9 @@
     "pos": "verb",
     "example": "The firm plans to hire ten new employees this year.",
     "status": "To Learn",
-    "image": "/vocab/142_hire.png"
+    "image": "/vocab/142_hire.png",
+    "antonym": "fire",
+    "synonym": "employ, recruit, take on"
   },
   {
     "word": "complication",
@@ -1824,7 +2157,9 @@
     "pos": "noun",
     "example": "A complication with the delivery delayed the shipment by two days.",
     "status": "To Learn",
-    "image": "/vocab/108_complication.png"
+    "image": "/vocab/108_complication.png",
+    "antonym": "simplicity",
+    "synonym": "problem, difficulty, obstacle"
   },
   {
     "word": "submit",
@@ -1833,7 +2168,9 @@
     "pos": "verb",
     "example": "Applicants must submit their résumés by Friday.",
     "status": "To Learn",
-    "image": "/vocab/128_submit.png"
+    "image": "/vocab/128_submit.png",
+    "antonym": "withdraw",
+    "synonym": "hand in, present, deliver"
   },
   {
     "word": "software",
@@ -1842,7 +2179,8 @@
     "pos": "noun",
     "example": "The IT team installed new accounting software last week.",
     "status": "To Learn",
-    "image": "/vocab/103_software.png"
+    "image": "/vocab/103_software.png",
+    "synonym": "program, application, app"
   },
   {
     "word": "beforehand",
@@ -1851,7 +2189,9 @@
     "pos": "adv",
     "example": "The manager asked us to read the report beforehand.",
     "status": "To Learn",
-    "image": "/vocab/107_beforehand.png"
+    "image": "/vocab/107_beforehand.png",
+    "antonym": "afterward, afterwards",
+    "synonym": "in advance, ahead of time, earlier"
   },
   {
     "word": "hesitant",
@@ -1860,7 +2200,9 @@
     "pos": "adj",
     "example": "He was hesitant about accepting the job offer.",
     "status": "To Learn",
-    "image": "/vocab/137_hesitant.png"
+    "image": "/vocab/137_hesitant.png",
+    "antonym": "decisive, confident",
+    "synonym": "uncertain, unsure, reluctant"
   },
   {
     "word": "technical",
@@ -1869,7 +2211,9 @@
     "pos": "adj",
     "example": "Please contact the technical support team if the system fails.",
     "status": "To Learn",
-    "image": "/vocab/105_technical.png"
+    "image": "/vocab/105_technical.png",
+    "antonym": "non-technical",
+    "synonym": "specialized, scientific, technological"
   },
   {
     "word": "present",
@@ -1878,7 +2222,8 @@
     "pos": "verb",
     "example": "She presented her ideas clearly at the interview.",
     "status": "To Learn",
-    "image": "/vocab/138_present.png"
+    "image": "/vocab/138_present.png",
+    "synonym": "show, demonstrate, explain"
   },
   {
     "word": "courier",
@@ -1887,7 +2232,8 @@
     "pos": "noun",
     "example": "The courier delivered the package to our office this morning.",
     "status": "To Learn",
-    "image": "/vocab/109_courier.png"
+    "image": "/vocab/109_courier.png",
+    "synonym": "messenger, delivery person, carrier"
   },
   {
     "word": "background",
@@ -1896,7 +2242,8 @@
     "pos": "noun",
     "example": "She has a strong background in finance.",
     "status": "To Learn",
-    "image": "/vocab/132_background.png"
+    "image": "/vocab/132_background.png",
+    "synonym": "experience, knowledge, qualifications"
   },
   {
     "word": "weakness",
@@ -1905,7 +2252,9 @@
     "pos": "noun",
     "example": "One of his weaknesses is that he worries too much.",
     "status": "To Learn",
-    "image": "/vocab/139_weakness.png"
+    "image": "/vocab/139_weakness.png",
+    "antonym": "strength",
+    "synonym": "flaw, shortcoming, limitation"
   },
   {
     "word": "conduct",
@@ -1914,7 +2263,8 @@
     "pos": "verb",
     "example": "The company will conduct interviews for the new position next week.",
     "status": "To Learn",
-    "image": "/vocab/140_conduct.png"
+    "image": "/vocab/140_conduct.png",
+    "synonym": "carry out, perform, hold"
   },
   {
     "word": "risk",
@@ -1923,7 +2273,9 @@
     "pos": "noun",
     "example": "There is a risk that the shipment will arrive late.",
     "status": "To Learn",
-    "image": "/vocab/045_risk.png"
+    "image": "/vocab/045_risk.png",
+    "antonym": "safety, security",
+    "synonym": "danger, hazard, chance"
   },
   {
     "word": "evaluate",
@@ -1932,7 +2284,8 @@
     "pos": "verb",
     "example": "We need to evaluate the results before making a final decision.",
     "status": "To Learn",
-    "image": "/vocab/041_evaluate.png"
+    "image": "/vocab/041_evaluate.png",
+    "synonym": "assess, judge, review"
   },
   {
     "word": "satisfaction",
@@ -1941,7 +2294,9 @@
     "pos": "noun",
     "example": "Customer satisfaction is our top priority in every department.",
     "status": "To Learn",
-    "image": "/vocab/024_satisfaction.png"
+    "image": "/vocab/024_satisfaction.png",
+    "antonym": "dissatisfaction, discontent",
+    "synonym": "contentment, pleasure, gratification"
   },
   {
     "word": "characteristic",
@@ -1950,7 +2305,8 @@
     "pos": "noun",
     "example": "One characteristic of this laptop is its long battery life.",
     "status": "To Learn",
-    "image": "/vocab/025_characteristic.png"
+    "image": "/vocab/025_characteristic.png",
+    "synonym": "feature, trait, quality"
   },
   {
     "word": "productive",
@@ -1959,7 +2315,9 @@
     "pos": "adj",
     "example": "The meeting was very productive, and we agreed on a clear action plan.",
     "status": "To Learn",
-    "image": "/vocab/023_productive.png"
+    "image": "/vocab/023_productive.png",
+    "antonym": "unproductive, fruitless",
+    "synonym": "efficient, fruitful, effective"
   },
   {
     "word": "obligate",
@@ -1968,7 +2326,9 @@
     "pos": "verb",
     "example": "The contract obligates the supplier to deliver the goods by Friday.",
     "status": "To Learn",
-    "image": "/vocab/008_obligate.png"
+    "image": "/vocab/008_obligate.png",
+    "antonym": "release, exempt",
+    "synonym": "require, compel, force"
   },
   {
     "word": "vary",
@@ -1977,7 +2337,9 @@
     "pos": "verb",
     "example": "Prices vary depending on the model you choose.",
     "status": "To Learn",
-    "image": "/vocab/036_vary.png"
+    "image": "/vocab/036_vary.png",
+    "antonym": "remain constant, stay the same",
+    "synonym": "differ, change, fluctuate"
   },
   {
     "word": "frequently",
@@ -1986,7 +2348,9 @@
     "pos": "adv",
     "example": "Customers frequently ask about the return policy.",
     "status": "To Learn",
-    "image": "/vocab/030_frequently.png"
+    "image": "/vocab/030_frequently.png",
+    "antonym": "rarely, seldom",
+    "synonym": "often, regularly, repeatedly"
   },
   {
     "word": "primarily",
@@ -1995,7 +2359,9 @@
     "pos": "adv",
     "example": "Our clients are primarily small businesses in the region.",
     "status": "To Learn",
-    "image": "/vocab/044_primarily.png"
+    "image": "/vocab/044_primarily.png",
+    "antonym": "secondarily, marginally",
+    "synonym": "mainly, mostly, chiefly"
   },
   {
     "word": "competition",
@@ -2004,7 +2370,9 @@
     "pos": "noun",
     "example": "Competition in the smartphone market is becoming more intense every year.",
     "status": "To Learn",
-    "image": "/vocab/015_competition.png"
+    "image": "/vocab/015_competition.png",
+    "antonym": "cooperation, collaboration",
+    "synonym": "rivalry, contest, opposition"
   },
   {
     "word": "compare",
@@ -2013,7 +2381,8 @@
     "pos": "verb",
     "example": "Please compare the prices before you decide which supplier to use.",
     "status": "To Learn",
-    "image": "/vocab/014_compare.png"
+    "image": "/vocab/014_compare.png",
+    "synonym": "contrast, evaluate, weigh"
   },
   {
     "word": "attract",
@@ -2022,7 +2391,9 @@
     "pos": "verb",
     "example": "The new advertisement is designed to attract young customers.",
     "status": "To Learn",
-    "image": "/vocab/013_attract.png"
+    "image": "/vocab/013_attract.png",
+    "antonym": "repel, deter",
+    "synonym": "draw, appeal to, lure"
   },
   {
     "word": "demonstrate",
@@ -2031,7 +2402,9 @@
     "pos": "verb",
     "example": "The sales manager will demonstrate how the new software works.",
     "status": "To Learn",
-    "image": "/vocab/039_demonstrate.png"
+    "image": "/vocab/039_demonstrate.png",
+    "antonym": "conceal, hide",
+    "synonym": "show, prove, illustrate"
   },
   {
     "word": "protect",
@@ -2040,7 +2413,9 @@
     "pos": "verb",
     "example": "A phone case protects your device from damage.",
     "status": "To Learn",
-    "image": "/vocab/033_protect.png"
+    "image": "/vocab/033_protect.png",
+    "antonym": "harm, expose",
+    "synonym": "safeguard, shield, defend"
   },
   {
     "word": "accommodate",
@@ -2049,7 +2424,8 @@
     "pos": "verb",
     "example": "The conference hall can accommodate up to 500 guests.",
     "status": "To Learn",
-    "image": "/vocab/049_accommodate.png"
+    "image": "/vocab/049_accommodate.png",
+    "synonym": "hold, seat, provide space for"
   },
   {
     "word": "gather",
@@ -2058,7 +2434,9 @@
     "pos": "verb",
     "example": "Please gather all the reports before the meeting starts.",
     "status": "To Learn",
-    "image": "/vocab/042_gather.png"
+    "image": "/vocab/042_gather.png",
+    "antonym": "disperse, scatter",
+    "synonym": "collect, assemble, bring together"
   },
   {
     "word": "specific",
@@ -2067,7 +2445,9 @@
     "pos": "adj",
     "example": "Please give me the specific date of the meeting.",
     "status": "To Learn",
-    "image": "/vocab/012_specific.png"
+    "image": "/vocab/012_specific.png",
+    "antonym": "general, vague",
+    "synonym": "particular, definite, exact"
   },
   {
     "word": "consume",
@@ -2076,7 +2456,9 @@
     "pos": "verb",
     "example": "Consumers tend to consume more organic products than they did five years ago.",
     "status": "To Learn",
-    "image": "/vocab/016_consume.png"
+    "image": "/vocab/016_consume.png",
+    "antonym": "save, conserve",
+    "synonym": "use, utilize, spend"
   },
   {
     "word": "consider",
@@ -2085,7 +2467,9 @@
     "pos": "verb",
     "example": "Please consider our extended warranty before you buy the TV.",
     "status": "To Learn",
-    "image": "/vocab/027_consider.png"
+    "image": "/vocab/027_consider.png",
+    "antonym": "ignore, disregard",
+    "synonym": "think about, take into account, weigh"
   },
   {
     "word": "arrangement",
@@ -2094,7 +2478,9 @@
     "pos": "noun",
     "example": "The travel agency made all the arrangements for the conference.",
     "status": "To Learn",
-    "image": "/vocab/050_arrangement.png"
+    "image": "/vocab/050_arrangement.png",
+    "antonym": "disorganization",
+    "synonym": "plan, preparation, organization"
   },
   {
     "word": "party",
@@ -2103,7 +2489,8 @@
     "pos": "noun",
     "example": "Each party must sign the contract before Friday.",
     "status": "To Learn",
-    "image": "/vocab/009_party.png"
+    "image": "/vocab/009_party.png",
+    "synonym": "side, participant"
   },
   {
     "word": "consequence",
@@ -2112,7 +2499,9 @@
     "pos": "noun",
     "example": "If you ignore the warranty terms, you may face serious consequences.",
     "status": "To Learn",
-    "image": "/vocab/026_consequence.png"
+    "image": "/vocab/026_consequence.png",
+    "antonym": "cause",
+    "synonym": "result, outcome, effect"
   },
   {
     "word": "develop",
@@ -2121,7 +2510,9 @@
     "pos": "verb",
     "example": "The company plans to develop a new product line next year.",
     "status": "To Learn",
-    "image": "/vocab/040_develop.png"
+    "image": "/vocab/040_develop.png",
+    "antonym": "neglect, stunt",
+    "synonym": "create, expand, improve"
   },
   {
     "word": "engage",
@@ -2130,7 +2521,9 @@
     "pos": "verb",
     "example": "All employees are encouraged to engage in the training program.",
     "status": "To Learn",
-    "image": "/vocab/006_engage.png"
+    "image": "/vocab/006_engage.png",
+    "antonym": "withdraw, avoid",
+    "synonym": "participate, join, take part in"
   },
   {
     "word": "resolve",
@@ -2139,7 +2532,9 @@
     "pos": "verb",
     "example": "The manager quickly resolved the customer's complaint.",
     "status": "To Learn",
-    "image": "/vocab/011_resolve.png"
+    "image": "/vocab/011_resolve.png",
+    "antonym": "complicate, aggravate",
+    "synonym": "solve, settle, fix"
   },
   {
     "word": "expiration",
@@ -2148,7 +2543,9 @@
     "pos": "noun",
     "example": "Check the expiration date of your warranty card.",
     "status": "To Learn",
-    "image": "/vocab/029_expiration.png"
+    "image": "/vocab/029_expiration.png",
+    "antonym": "renewal, commencement",
+    "synonym": "expiry, end, termination"
   },
   {
     "word": "reputation",
@@ -2157,7 +2554,9 @@
     "pos": "noun",
     "example": "The company has a good reputation for customer service.",
     "status": "To Learn",
-    "image": "/vocab/034_reputation.png"
+    "image": "/vocab/034_reputation.png",
+    "antonym": "disrepute, infamy",
+    "synonym": "fame, standing, image"
   },
   {
     "word": "avoid",
@@ -2166,7 +2565,9 @@
     "pos": "verb",
     "example": "The team changed the schedule to avoid a delay in the project.",
     "status": "To Learn",
-    "image": "/vocab/038_avoid.png"
+    "image": "/vocab/038_avoid.png",
+    "antonym": "seek, face",
+    "synonym": "prevent, escape, stay away from"
   },
   {
     "word": "cancellation",
@@ -2175,7 +2576,9 @@
     "pos": "noun",
     "example": "Please notify us 24 hours in advance if you need a cancellation.",
     "status": "To Learn",
-    "image": "/vocab/004_cancellation.png"
+    "image": "/vocab/004_cancellation.png",
+    "antonym": "confirmation",
+    "synonym": "annulment, calling off"
   },
   {
     "word": "offer",
@@ -2184,7 +2587,9 @@
     "pos": "verb",
     "example": "The supplier offered us a 10% discount on bulk orders.",
     "status": "To Learn",
-    "image": "/vocab/043_offer.png"
+    "image": "/vocab/043_offer.png",
+    "antonym": "withhold",
+    "synonym": "propose, provide, suggest"
   },
   {
     "word": "abide by",
@@ -2193,7 +2598,9 @@
     "pos": "verb",
     "example": "Both parties must abide by the terms of the contract.",
     "status": "To Learn",
-    "image": "/vocab/001_abide-by.png"
+    "image": "/vocab/001_abide-by.png",
+    "antonym": "violate, disobey",
+    "synonym": "follow, obey, comply with"
   },
   {
     "word": "inspiration",
@@ -2202,7 +2609,9 @@
     "pos": "noun",
     "example": "The designer found inspiration for the new logo in nature.",
     "status": "To Learn",
-    "image": "/vocab/020_inspiration.png"
+    "image": "/vocab/020_inspiration.png",
+    "antonym": "discouragement",
+    "synonym": "motivation, stimulus, idea"
   },
   {
     "word": "require",
@@ -2211,7 +2620,9 @@
     "pos": "verb",
     "example": "The warranty requires you to keep the original receipt.",
     "status": "To Learn",
-    "image": "/vocab/035_require.png"
+    "image": "/vocab/035_require.png",
+    "antonym": "waive",
+    "synonym": "need, demand, call for"
   },
   {
     "word": "address",
@@ -2220,7 +2631,8 @@
     "pos": "noun",
     "example": "The CEO will give an address at the annual shareholders' meeting.",
     "status": "To Learn",
-    "image": "/vocab/037_address.png"
+    "image": "/vocab/037_address.png",
+    "synonym": "speech, talk, lecture"
   },
   {
     "word": "strategy",
@@ -2229,7 +2641,8 @@
     "pos": "noun",
     "example": "The new marketing strategy helped increase sales by 20%.",
     "status": "To Learn",
-    "image": "/vocab/046_strategy.png"
+    "image": "/vocab/046_strategy.png",
+    "synonym": "plan, approach, method"
   },
   {
     "word": "market",
@@ -2238,7 +2651,9 @@
     "pos": "verb",
     "example": "The company plans to market its new product across Asia next year.",
     "status": "To Learn",
-    "image": "/vocab/021_market.png"
+    "image": "/vocab/021_market.png",
+    "antonym": "discontinue, withdraw",
+    "synonym": "promote, sell, advertise"
   },
   {
     "word": "imply",
@@ -2247,7 +2662,9 @@
     "pos": "verb",
     "example": "The advertisement implies that the phone is waterproof.",
     "status": "To Learn",
-    "image": "/vocab/031_imply.png"
+    "image": "/vocab/031_imply.png",
+    "antonym": "state, declare",
+    "synonym": "suggest, indicate, hint"
   },
   {
     "word": "fad",
@@ -2256,7 +2673,9 @@
     "pos": "noun",
     "example": "The low-carb diet turned out to be just a passing fad.",
     "status": "To Learn",
-    "image": "/vocab/019_fad.png"
+    "image": "/vocab/019_fad.png",
+    "antonym": "classic",
+    "synonym": "craze, trend, fashion"
   },
   {
     "word": "strong",
@@ -2265,7 +2684,9 @@
     "pos": "adj",
     "example": "The company has a strong reputation in the international market.",
     "status": "To Learn",
-    "image": "/vocab/047_strong.png"
+    "image": "/vocab/047_strong.png",
+    "antonym": "weak",
+    "synonym": "powerful, solid, firm"
   },
   {
     "word": "promise",
@@ -2274,7 +2695,9 @@
     "pos": "verb",
     "example": "The store promises a full refund within 30 days.",
     "status": "To Learn",
-    "image": "/vocab/032_promise.png"
+    "image": "/vocab/032_promise.png",
+    "antonym": "renege, break a promise",
+    "synonym": "guarantee, assure, pledge"
   },
   {
     "word": "agreement",
@@ -2283,7 +2706,8 @@
     "pos": "noun",
     "example": "The two companies signed an agreement last Monday.",
     "status": "To Learn",
-    "image": "/vocab/002_agreement.png"
+    "image": "/vocab/002_agreement.png",
+    "synonym": "contract, deal, arrangement"
   },
   {
     "word": "provision",
@@ -2292,7 +2716,9 @@
     "pos": "noun",
     "example": "The provision of free Wi-Fi is included in the rental agreement.",
     "status": "To Learn",
-    "image": "/vocab/010_provision.png"
+    "image": "/vocab/010_provision.png",
+    "antonym": "withholding, deprivation",
+    "synonym": "supply, providing"
   },
   {
     "word": "cover",
@@ -2301,7 +2727,9 @@
     "pos": "verb",
     "example": "This warranty covers repairs for two years.",
     "status": "To Learn",
-    "image": "/vocab/028_cover.png"
+    "image": "/vocab/028_cover.png",
+    "antonym": "exclude",
+    "synonym": "include, insure, protect"
   },
   {
     "word": "persuasion",
@@ -2310,7 +2738,9 @@
     "pos": "noun",
     "example": "Good salespeople rely on the art of persuasion to close deals.",
     "status": "To Learn",
-    "image": "/vocab/022_persuasion.png"
+    "image": "/vocab/022_persuasion.png",
+    "antonym": "dissuasion, discouragement",
+    "synonym": "convincing, influence, inducement"
   },
   {
     "word": "assurance",
@@ -2319,7 +2749,9 @@
     "pos": "noun",
     "example": "The manager gave us an assurance that the delivery would arrive on time.",
     "status": "To Learn",
-    "image": "/vocab/003_assurance.png"
+    "image": "/vocab/003_assurance.png",
+    "antonym": "doubt, uncertainty",
+    "synonym": "guarantee, promise, confidence"
   },
   {
     "word": "determine",
@@ -2328,7 +2760,9 @@
     "pos": "verb",
     "example": "The committee will determine the best candidate for the position.",
     "status": "To Learn",
-    "image": "/vocab/005_determine.png"
+    "image": "/vocab/005_determine.png",
+    "antonym": "hesitate, waver",
+    "synonym": "decide, establish, find out"
   },
   {
     "word": "convince",
@@ -2337,7 +2771,9 @@
     "pos": "verb",
     "example": "The sales team convinced the client to sign a long-term contract.",
     "status": "To Learn",
-    "image": "/vocab/017_convince.png"
+    "image": "/vocab/017_convince.png",
+    "antonym": "dissuade, discourage",
+    "synonym": "persuade, assure, win over"
   },
   {
     "word": "currently",
@@ -2346,7 +2782,9 @@
     "pos": "adv",
     "example": "The company is currently looking for a new marketing director.",
     "status": "To Learn",
-    "image": "/vocab/018_currently.png"
+    "image": "/vocab/018_currently.png",
+    "antonym": "formerly, previously",
+    "synonym": "presently, now, at present"
   },
   {
     "word": "establish",
@@ -2355,7 +2793,9 @@
     "pos": "verb",
     "example": "They established a new branch office in Hanoi last year.",
     "status": "To Learn",
-    "image": "/vocab/007_establish.png"
+    "image": "/vocab/007_establish.png",
+    "antonym": "dissolve, abolish",
+    "synonym": "found, set up, create"
   },
   {
     "word": "substitution",
@@ -2364,6 +2804,7 @@
     "pos": "noun",
     "example": "The manager approved the substitution of one supplier for another.",
     "status": "To Learn",
-    "image": "/vocab/048_substitution.png"
+    "image": "/vocab/048_substitution.png",
+    "synonym": "replacement, exchange, alternative"
   }
 ]

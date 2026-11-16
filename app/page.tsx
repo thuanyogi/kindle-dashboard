@@ -12,6 +12,8 @@ export default function Home() {
   const [showLunar, setShowLunar] = useState(true);
   const [showProgress, setShowProgress] = useState(true);
   const [showVocab, setShowVocab] = useState(true);
+  const [showCalendar, setShowCalendar] = useState(true);
+  const [sizeMode, setSizeMode] = useState<"desk" | "standard">("desk");
   const [showQuote, setShowQuote] = useState(true);
   const [quote, setQuote] = useState("Tập trung cao độ vào những việc có giá trị lâu dài. Giảm bớt sự phân tâm một cách vô ích");
   const [location, setLocation] = useState("hanoi");
@@ -49,6 +51,8 @@ export default function Home() {
             if (cloud.quote !== undefined) setQuote(cloud.quote);
             if (cloud.location !== undefined) setLocation(cloud.location);
             if (cloud.showVocab !== undefined) setShowVocab(cloud.showVocab);
+            if (cloud.showCalendar !== undefined) setShowCalendar(cloud.showCalendar);
+            if (cloud.sizeMode !== undefined) setSizeMode(cloud.sizeMode);
             loadedFromCloud = true;
           }
         }
@@ -68,6 +72,8 @@ export default function Home() {
             if (parsed.showLunar !== undefined) setShowLunar(parsed.showLunar);
             if (parsed.showProgress !== undefined) setShowProgress(parsed.showProgress);
             if (parsed.showVocab !== undefined) setShowVocab(parsed.showVocab);
+            if (parsed.showCalendar !== undefined) setShowCalendar(parsed.showCalendar);
+            if (parsed.sizeMode !== undefined) setSizeMode(parsed.sizeMode);
             if (parsed.showQuote !== undefined) setShowQuote(parsed.showQuote);
             if (parsed.quote !== undefined) setQuote(parsed.quote);
             if (parsed.location !== undefined) setLocation(parsed.location);
@@ -94,6 +100,8 @@ export default function Home() {
       showLunar,
       showProgress,
       showVocab,
+      showCalendar,
+      sizeMode,
       showQuote,
       quote,
       location,
@@ -104,7 +112,7 @@ export default function Home() {
     } catch (e) {
       console.error("Failed to save settings", e);
     }
-  }, [isLoaded, title, filterMode, limit, showWeather, showLunar, showProgress, showVocab, showQuote, quote, location, resolution]);
+  }, [isLoaded, title, filterMode, limit, showWeather, showLunar, showProgress, showVocab, showCalendar, sizeMode, showQuote, quote, location, resolution]);
 
   // Sample tasks for interactive preview
   const sampleTasks = [
@@ -145,6 +153,8 @@ export default function Home() {
       showLunar,
       showProgress,
       showVocab,
+      showCalendar,
+      sizeMode,
       showQuote,
       quote,
       location,
@@ -327,6 +337,39 @@ export default function Home() {
                   />
                 </div>
 
+                {/* Size Mode */}
+                <div>
+                  <label className="block text-xs font-semibold text-sky-300 uppercase tracking-wider mb-1.5">
+                    Tỷ lệ kích thước hiển thị (Size Mode)
+                  </label>
+                  <div className="grid grid-cols-2 gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setSizeMode("desk")}
+                      className={`px-3 py-2 rounded-xl text-xs font-bold border transition text-left flex flex-col gap-0.5 ${
+                        sizeMode === "desk"
+                          ? "bg-sky-500 text-slate-950 border-sky-400 shadow"
+                          : "bg-slate-950 text-slate-400 border-slate-800 hover:text-white"
+                      }`}
+                    >
+                      <span className="font-black">🖥️ Để bàn (50cm)</span>
+                      <span className="text-[10px] opacity-80">Chữ to rõ ràng, hình vẽ lớn</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setSizeMode("standard")}
+                      className={`px-3 py-2 rounded-xl text-xs font-bold border transition text-left flex flex-col gap-0.5 ${
+                        sizeMode === "standard"
+                          ? "bg-sky-500 text-slate-950 border-sky-400 shadow"
+                          : "bg-slate-950 text-slate-400 border-slate-800 hover:text-white"
+                      }`}
+                    >
+                      <span className="font-black">📖 Cầm tay (25cm)</span>
+                      <span className="text-[10px] opacity-80">Cỡ chuẩn, vừa vặn</span>
+                    </button>
+                  </div>
+                </div>
+
                 {/* Resolution */}
                 <div>
                   <label className="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">
@@ -365,6 +408,17 @@ export default function Home() {
                     Bật / Tắt các Module
                   </label>
                   <div className="grid grid-cols-2 gap-2.5 text-xs">
+                    <label className="flex items-center gap-2 cursor-pointer bg-slate-950/60 p-2 rounded-lg border border-slate-800 hover:border-slate-700">
+                      <input
+                        type="checkbox"
+                        checked={showCalendar}
+                        onChange={(e) => setShowCalendar(e.target.checked)}
+                        className="rounded accent-sky-500"
+                      />
+                      <Calendar size={14} className="text-sky-300" />
+                      <span className="font-semibold text-sky-200">Lịch tuần 7 ngày</span>
+                    </label>
+
                     <label className="flex items-center gap-2 cursor-pointer bg-slate-950/60 p-2 rounded-lg border border-slate-800 hover:border-slate-700">
                       <input
                         type="checkbox"
@@ -567,6 +621,34 @@ export default function Home() {
                         ))}
                       </div>
 
+                      {/* Horizontal Week Calendar */}
+                      {showCalendar && (
+                        <div className="my-2.5 border-2 border-[#000000] rounded-xl p-2.5 bg-white shadow-[2px_2px_0px_#000000]">
+                          <div className="flex justify-between items-center border-b border-zinc-200 pb-1 mb-1.5 text-[9px] font-black uppercase tracking-wider text-zinc-600">
+                            <span>📅 LỊCH TUẦN HIỆN TẠI</span>
+                            <span>THÁNG 11 / 2026</span>
+                          </div>
+                          <div className="grid grid-cols-7 gap-1">
+                            {["T2", "T3", "T4", "T5", "T6", "T7", "CN"].map((day, idx) => {
+                              const isToday = idx === 0;
+                              return (
+                                <div
+                                  key={idx}
+                                  className={`flex flex-col items-center py-1 rounded-lg border text-center ${
+                                    isToday
+                                      ? "bg-[#000000] text-[#f5f4ef] border-[#000000]"
+                                      : "bg-white text-[#000000] border-zinc-200"
+                                  }`}
+                                >
+                                  <span className={`text-[9px] font-bold ${isToday ? "text-zinc-300" : "text-zinc-500"}`}>{day}</span>
+                                  <span className="text-xs font-black">{16 + idx}</span>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
+
                       {/* Vocabulary Section (Word of the Day) */}
                       {showVocab && todayVocab && (
                         <div className="my-3 border-2 border-[#000000] rounded-xl p-3 bg-white shadow-[2px_2px_0px_#000000]">
@@ -598,6 +680,14 @@ export default function Home() {
                               <div className="text-xs font-black text-[#000000] mt-0.5">
                                 {todayVocab.meaning}
                               </div>
+                              {todayVocab.antonym && (
+                                <div className="flex items-center gap-1.5 text-[11px] font-bold mt-1 text-zinc-800">
+                                  <span className="bg-[#000000] text-white text-[9px] font-black px-1.5 py-0.5 rounded uppercase">
+                                    Trái nghĩa
+                                  </span>
+                                  <span>{todayVocab.antonym}</span>
+                                </div>
+                              )}
                               {todayVocab.example && (
                                 <div className="text-[11px] italic font-serif text-zinc-700 mt-1 pl-2 border-l-2 border-zinc-400">
                                   &ldquo;{todayVocab.example}&rdquo;
@@ -605,7 +695,7 @@ export default function Home() {
                               )}
                             </div>
                             {todayVocab.image && (
-                              <div className="w-24 h-20 border border-zinc-300 rounded-lg bg-zinc-50 flex items-center justify-center p-1 flex-shrink-0 overflow-hidden">
+                              <div className="w-32 h-24 border-2 border-[#000000] rounded-xl bg-zinc-50 flex items-center justify-center p-1.5 flex-shrink-0 overflow-hidden">
                                 {/* eslint-disable-next-line @next/next/no-img-element */}
                                 <img
                                   src={todayVocab.image}

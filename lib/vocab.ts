@@ -8,6 +8,8 @@ export interface VocabCard {
   example?: string;
   status?: string;
   image?: string;
+  antonym?: string;
+  synonym?: string;
 }
 
 export function getWordOfTheDay(date?: Date): VocabCard {
@@ -29,7 +31,9 @@ export function getWordOfTheDay(date?: Date): VocabCard {
       pos: "verb",
       example: "The union will negotiate higher wages with management next week.",
       status: "To Learn",
-      image: "/vocab/154_negotiate.png"
+      image: "/vocab/154_negotiate.png",
+      antonym: "refuse, disagree",
+      synonym: "bargain, consult, mediate"
     };
   }
 

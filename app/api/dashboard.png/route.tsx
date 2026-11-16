@@ -8,6 +8,13 @@ import { getWordOfTheDay } from "@/lib/vocab";
 
 export const runtime = "edge";
 
+const RESOLUTIONS: Record<string, { w: number; h: number }> = {
+  pw34: { w: 1072, h: 1448 },
+  pw5: { w: 1236, h: 1648 },
+  basic: { w: 1024, h: 758 },
+  oasis: { w: 1264, h: 1680 },
+};
+
 export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
@@ -28,8 +35,19 @@ export async function GET(req: NextRequest) {
       : cloud.showVocab !== undefined
       ? cloud.showVocab
       : true;
-    const width = parseInt(searchParams.get("w") || "1072", 10);
-    const height = parseInt(searchParams.get("h") || "1448", 10);
+    const showCalendar = searchParams.get("calendar") !== null
+      ? searchParams.get("calendar") !== "0"
+      : cloud.showCalendar !== undefined
+      ? cloud.showCalendar
+      : true;
+
+    const sizeMode = searchParams.get("size") || cloud.sizeMode || "desk";
+    const isDesk = sizeMode === "desk";
+
+    const resolution = searchParams.get("res") || cloud.resolution || "pw34";
+    const baseRes = RESOLUTIONS[resolution] || { w: 1072, h: 1448 };
+    const width = parseInt(searchParams.get("w") || String(baseRes.w), 10);
+    const height = parseInt(searchParams.get("h") || String(baseRes.h), 10);
 
     let lat = 21.0285;
     let lon = 105.8542;
@@ -60,6 +78,29 @@ export async function GET(req: NextRequest) {
     const endOfYear = new Date(vnTime.getFullYear() + 1, 0, 1).getTime();
     const yearPct = (((vnTime.getTime() - startOfYear) / (endOfYear - startOfYear)) * 100).toFixed(1);
     const daysLeft = Math.ceil((endOfYear - vnTime.getTime()) / (1000 * 3600 * 24));
+    
+    // Week calculations for horizontal calendar
+    const currentDay = vnTime.getDay();
+    const diffToMonday = (currentDay === 0 ? -6 : 1) - currentDay;
+    const mondayDate = new Date(vnTime);
+    mondayDate.setDate(vnTime.getDate() + diffToMonday);
+
+    const weekLabels = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"];
+    const weekDays = weekLabels.map((label, index) => {
+      const d = new Date(mondayDate);
+      d.setDate(mondayDate.getDate() + index);
+      const isToday = d.getDate() === vnTime.getDate() && d.getMonth() === vnTime.getMonth();
+      return {
+        label,
+        dayNum: d.getDate(),
+        isToday,
+      };
+    });
+
+    const firstDayOfYear = new Date(vnTime.getFullYear(), 0, 1);
+    const pastDays = (vnTime.getTime() - firstDayOfYear.getTime()) / 86400000;
+    const weekNumber = Math.ceil((pastDays + firstDayOfYear.getDay() + 1) / 7);
+
     const vocabCard = getWordOfTheDay(vnTime);
 
     let vocabImageDataUri: string | null = null;
@@ -105,7 +146,7 @@ export async function GET(req: NextRequest) {
             flexDirection: "column",
             backgroundColor: "#f5f4ef",
             color: "#000000",
-            padding: "54px 48px",
+            padding: isDesk ? "48px 46px" : "54px 48px",
             fontFamily: "sans-serif",
             boxSizing: "border-box",
           }}
@@ -116,8 +157,8 @@ export async function GET(req: NextRequest) {
               display: "flex",
               flexDirection: "column",
               borderBottom: "4px solid #000000",
-              paddingBottom: "24px",
-              marginBottom: "32px",
+              paddingBottom: isDesk ? "18px" : "22px",
+              marginBottom: isDesk ? "24px" : "28px",
             }}
           >
             <div
@@ -129,7 +170,7 @@ export async function GET(req: NextRequest) {
               }}
             >
               <div style={{ display: "flex", flexDirection: "column" }}>
-                <div style={{ display: "flex", fontSize: "56px", fontWeight: 900, letterSpacing: "-1px", lineHeight: 1.1 }}>
+                <div style={{ display: "flex", fontSize: isDesk ? "56px" : "52px", fontWeight: 900, letterSpacing: "-1px", lineHeight: 1.1 }}>
                   {dateStr}
                 </div>
                 <div
@@ -137,10 +178,10 @@ export async function GET(req: NextRequest) {
                     display: "flex",
                     alignItems: "center",
                     gap: "14px",
-                    fontSize: "26px",
+                    fontSize: isDesk ? "26px" : "24px",
                     fontWeight: 800,
                     color: "#000000",
-                    marginTop: "8px",
+                    marginTop: "6px",
                   }}
                 >
                   <span style={{ display: "flex" }}>{timeStr}</span>
@@ -152,7 +193,7 @@ export async function GET(req: NextRequest) {
                         color: "#f5f4ef",
                         padding: "2px 12px",
                         borderRadius: "6px",
-                        fontSize: "20px",
+                        fontSize: isDesk ? "21px" : "19px",
                         fontWeight: 800,
                         marginLeft: "8px",
                       }}
@@ -165,10 +206,10 @@ export async function GET(req: NextRequest) {
 
               {showWeather && weather && (
                 <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
-                  <div style={{ display: "flex", fontSize: "54px", fontWeight: 900, lineHeight: 1 }}>
+                  <div style={{ display: "flex", fontSize: isDesk ? "54px" : "50px", fontWeight: 900, lineHeight: 1 }}>
                     {`${weather.temp}°C`}
                   </div>
-                  <div style={{ display: "flex", fontSize: "22px", fontWeight: 800, color: "#000000", marginTop: "6px" }}>
+                  <div style={{ display: "flex", fontSize: isDesk ? "22px" : "20px", fontWeight: 800, color: "#000000", marginTop: "6px" }}>
                     {`${weather.desc} • ${weather.tmin}°-${weather.tmax}°`}
                   </div>
                   {weather.aqi && (
@@ -178,44 +219,57 @@ export async function GET(req: NextRequest) {
                         border: "3px solid #000000",
                         borderRadius: "14px",
                         padding: "2px 14px",
-                        fontSize: "19px",
-                        fontWeight: 800,
-                        marginTop: "6px",
+                        fontSize: isDesk ? "19px" : "17px",
+                        fontWeight: 900,
+                        backgroundColor: "#ffffff",
+                        marginTop: "8px",
                       }}
                     >
-                      {`AQI ${weather.aqi} (${weather.aqiText})`}
+                      {`AQI ${weather.aqi}`}
                     </div>
                   )}
                 </div>
               )}
             </div>
 
+            {/* Year progress */}
             {showProgress && (
               <div
                 style={{
                   display: "flex",
                   alignItems: "center",
-                  gap: "18px",
-                  marginTop: "20px",
-                  paddingTop: "16px",
-                  borderTop: "3px dashed #777777",
+                  justifyContent: "space-between",
+                  marginTop: "14px",
+                  paddingTop: "12px",
+                  borderTop: "2px dashed #777777",
+                  fontSize: isDesk ? "19px" : "17px",
+                  fontWeight: 800,
                 }}
               >
-                <div style={{ display: "flex", fontSize: "21px", fontWeight: 800, color: "#000000" }}>
-                  {`Năm ${vnTime.getFullYear()}: ${yearPct}%`}
+                <div style={{ display: "flex", alignItems: "center", gap: "14px", flex: 1, marginRight: "24px" }}>
+                  <span style={{ display: "flex" }}>{`Năm ${vnTime.getFullYear()}: ${yearPct}%`}</span>
+                  <div
+                    style={{
+                      display: "flex",
+                      flex: 1,
+                      height: "14px",
+                      border: "2.5px solid #000000",
+                      borderRadius: "7px",
+                      backgroundColor: "#ffffff",
+                      overflow: "hidden",
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: "flex",
+                        width: `${yearPct}%`,
+                        height: "100%",
+                        backgroundColor: "#000000",
+                      }}
+                    />
+                  </div>
                 </div>
-                <div
-                  style={{
-                    flex: 1,
-                    height: "18px",
-                    border: "3px solid #000000",
-                    display: "flex",
-                    padding: "2px",
-                  }}
-                >
-                  <div style={{ width: `${yearPct}%`, height: "100%", backgroundColor: "#000000", display: "flex" }} />
-                </div>
-                <div style={{ display: "flex", fontSize: "21px", fontWeight: 800, color: "#000000" }}>
+                <div style={{ display: "flex" }}>
                   {`Còn ${daysLeft} ngày`}
                 </div>
               </div>
@@ -231,16 +285,16 @@ export async function GET(req: NextRequest) {
                 alignItems: "center",
                 borderBottom: "3px solid #000000",
                 paddingBottom: "8px",
-                marginBottom: "20px",
+                marginBottom: isDesk ? "18px" : "16px",
               }}
             >
-              <div style={{ display: "flex", fontSize: "26px", fontWeight: 900, letterSpacing: "1.5px", textTransform: "uppercase" }}>
+              <div style={{ display: "flex", fontSize: isDesk ? "27px" : "24px", fontWeight: 900, letterSpacing: "1.5px", textTransform: "uppercase" }}>
                 {title}
               </div>
               <div
                 style={{
                   display: "flex",
-                  fontSize: "17px",
+                  fontSize: isDesk ? "17px" : "15px",
                   fontWeight: 800,
                   border: "2px solid #000000",
                   padding: "2px 10px",
@@ -251,7 +305,7 @@ export async function GET(req: NextRequest) {
               </div>
             </div>
 
-            <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: isDesk ? "16px" : "14px" }}>
               {tasks.length > 0 ? (
                 tasks.map((task, idx) => (
                   <div
@@ -260,17 +314,17 @@ export async function GET(req: NextRequest) {
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "space-between",
-                      fontSize: "24px",
+                      fontSize: isDesk ? "27px" : "23px",
                       lineHeight: "1.3",
                     }}
                   >
-                    <div style={{ display: "flex", alignItems: "center", gap: "18px", flex: 1 }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: "16px", flex: 1 }}>
                       <div
                         style={{
-                          width: "24px",
-                          height: "24px",
+                          width: isDesk ? "27px" : "23px",
+                          height: isDesk ? "27px" : "23px",
                           border: "3px solid #000000",
-                          borderRadius: "4px",
+                          borderRadius: "5px",
                           display: "flex",
                           flexShrink: 0,
                         }}
@@ -283,11 +337,11 @@ export async function GET(req: NextRequest) {
                       <div
                         style={{
                           display: "flex",
-                          fontSize: "18px",
+                          fontSize: isDesk ? "18px" : "16px",
                           fontWeight: 800,
                           backgroundColor: task.status === "Doing" ? "#000000" : "#d5d5ce",
                           color: task.status === "Doing" ? "#f5f4ef" : "#000000",
-                          padding: "4px 14px",
+                          padding: "3px 12px",
                           borderRadius: "6px",
                           marginLeft: "16px",
                           flexShrink: 0,
@@ -300,22 +354,107 @@ export async function GET(req: NextRequest) {
                   </div>
                 ))
               ) : (
-                <div style={{ display: "flex", fontSize: "22px", fontStyle: "italic", color: "#333333", marginTop: "12px", fontWeight: 700 }}>
+                <div style={{ display: "flex", fontSize: isDesk ? "22px" : "20px", fontStyle: "italic", color: "#333333", marginTop: "10px", fontWeight: 700 }}>
                   Không có công việc nào cần xử lý. Thảnh thơi đọc sách! ☕
                 </div>
               )}
             </div>
           </div>
 
+          {/* Dải Lịch Tuần Ngang (Horizontal Week Calendar) */}
+          {showCalendar && (
+            <div
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                border: "3px solid #000000",
+                borderRadius: "12px",
+                backgroundColor: "#ffffff",
+                padding: isDesk ? "12px 18px" : "10px 14px",
+                marginTop: isDesk ? "18px" : "14px",
+                marginBottom: isDesk ? "18px" : "14px",
+                boxShadow: "3px 3px 0px #000000",
+              }}
+            >
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  borderBottom: "2px solid #e5e5e5",
+                  paddingBottom: "6px",
+                  marginBottom: "8px",
+                  fontSize: isDesk ? "16px" : "14px",
+                  fontWeight: 900,
+                  letterSpacing: "1px",
+                  color: "#444444",
+                  textTransform: "uppercase",
+                }}
+              >
+                <span style={{ display: "flex" }}>📅 LỊCH TUẦN {weekNumber}</span>
+                <span style={{ display: "flex" }}>
+                  THÁNG {vnTime.getMonth() + 1} / {vnTime.getFullYear()}
+                </span>
+              </div>
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  gap: "8px",
+                }}
+              >
+                {weekDays.map((d, idx) => (
+                  <div
+                    key={idx}
+                    style={{
+                      flex: 1,
+                      display: "flex",
+                      flexDirection: "column",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      padding: isDesk ? "7px 0" : "5px 0",
+                      borderRadius: "8px",
+                      backgroundColor: d.isToday ? "#000000" : "#ffffff",
+                      color: d.isToday ? "#f5f4ef" : "#000000",
+                      border: d.isToday ? "2px solid #000000" : "1.5px solid #d4d4d8",
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: "flex",
+                        fontSize: isDesk ? "15px" : "13px",
+                        fontWeight: 800,
+                        color: d.isToday ? "#e0e0e0" : "#666666",
+                      }}
+                    >
+                      {d.label}
+                    </div>
+                    <div
+                      style={{
+                        display: "flex",
+                        fontSize: isDesk ? "25px" : "21px",
+                        fontWeight: 900,
+                        marginTop: "2px",
+                      }}
+                    >
+                      {d.dayNum}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Vocabulary Card */}
           {showVocab && vocabCard && (
             <div
               style={{
-                marginTop: "auto",
-                marginBottom: showQuote ? "26px" : "0px",
+                marginTop: showCalendar ? "0px" : "auto",
+                marginBottom: showQuote ? (isDesk ? "20px" : "18px") : "0px",
                 border: "3.5px solid #000000",
                 borderRadius: "14px",
-                padding: "18px 22px",
+                padding: isDesk ? "16px 20px" : "14px 18px",
                 display: "flex",
                 flexDirection: "column",
                 backgroundColor: "#ffffff",
@@ -329,13 +468,13 @@ export async function GET(req: NextRequest) {
                   alignItems: "center",
                   borderBottom: "2px solid #e5e5e5",
                   paddingBottom: "8px",
-                  marginBottom: "12px",
+                  marginBottom: "10px",
                 }}
               >
                 <div
                   style={{
                     display: "flex",
-                    fontSize: "17px",
+                    fontSize: isDesk ? "18px" : "16px",
                     fontWeight: 900,
                     letterSpacing: "1.5px",
                     textTransform: "uppercase",
@@ -347,7 +486,7 @@ export async function GET(req: NextRequest) {
                 <div
                   style={{
                     display: "flex",
-                    fontSize: "15px",
+                    fontSize: isDesk ? "15px" : "13px",
                     fontWeight: 900,
                     backgroundColor: "#000000",
                     color: "#f5f4ef",
@@ -360,32 +499,65 @@ export async function GET(req: NextRequest) {
               </div>
 
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <div style={{ display: "flex", flexDirection: "column", flex: 1, paddingRight: "16px" }}>
-                  <div style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
-                    <span style={{ display: "flex", fontSize: "32px", fontWeight: 900, fontFamily: "serif", color: "#000000" }}>
+                <div style={{ display: "flex", flexDirection: "column", flex: 1, paddingRight: "18px" }}>
+                  <div style={{ display: "flex", alignItems: "baseline", gap: "10px", flexWrap: "wrap" }}>
+                    <span style={{ display: "flex", fontSize: isDesk ? "36px" : "31px", fontWeight: 900, fontFamily: "serif", color: "#000000" }}>
                       {vocabCard.word}
                     </span>
                     {vocabCard.ipa && (
-                      <span style={{ display: "flex", fontSize: "19px", fontStyle: "italic", color: "#444444", fontWeight: 700 }}>
+                      <span style={{ display: "flex", fontSize: isDesk ? "20px" : "18px", fontStyle: "italic", color: "#444444", fontWeight: 700 }}>
                         {vocabCard.ipa}
                       </span>
                     )}
                     {vocabCard.pos && (
-                      <span style={{ display: "flex", fontSize: "17px", fontWeight: 800, color: "#666666" }}>
+                      <span style={{ display: "flex", fontSize: isDesk ? "18px" : "16px", fontWeight: 800, color: "#666666" }}>
                         {`(${vocabCard.pos})`}
                       </span>
                     )}
                   </div>
 
-                  <div style={{ display: "flex", fontSize: "21px", fontWeight: 800, color: "#000000", marginTop: "4px" }}>
+                  <div style={{ display: "flex", fontSize: isDesk ? "24px" : "21px", fontWeight: 800, color: "#000000", marginTop: "4px" }}>
                     {vocabCard.meaning}
                   </div>
+
+                  {/* Từ trái nghĩa (Antonym) */}
+                  {vocabCard.antonym && (
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "8px",
+                        fontSize: isDesk ? "19px" : "17px",
+                        fontWeight: 800,
+                        marginTop: "6px",
+                      }}
+                    >
+                      <span
+                        style={{
+                          display: "flex",
+                          backgroundColor: "#000000",
+                          color: "#ffffff",
+                          fontSize: isDesk ? "13px" : "11px",
+                          fontWeight: 900,
+                          padding: "1px 7px",
+                          borderRadius: "4px",
+                          letterSpacing: "0.5px",
+                          textTransform: "uppercase",
+                        }}
+                      >
+                        Trái nghĩa
+                      </span>
+                      <span style={{ display: "flex", fontWeight: 800, color: "#111111" }}>
+                        {vocabCard.antonym}
+                      </span>
+                    </div>
+                  )}
 
                   {vocabCard.example && (
                     <div
                       style={{
                         display: "flex",
-                        fontSize: "18px",
+                        fontSize: isDesk ? "19px" : "17px",
                         fontStyle: "italic",
                         fontWeight: 700,
                         color: "#222222",
@@ -403,16 +575,17 @@ export async function GET(req: NextRequest) {
                 {/* E-ink sketch drawing illustration from Notion */}
                 <div
                   style={{
-                    width: "150px",
-                    height: "115px",
+                    width: isDesk ? "245px" : "180px",
+                    height: isDesk ? "170px" : "130px",
                     border: "2.5px solid #000000",
-                    borderRadius: "8px",
+                    borderRadius: "10px",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     backgroundColor: "#faf9f6",
                     overflow: "hidden",
                     flexShrink: 0,
+                    padding: "4px",
                   }}
                 >
                   {vocabImageDataUri ? (
@@ -421,8 +594,8 @@ export async function GET(req: NextRequest) {
                       src={vocabImageDataUri}
                       alt={vocabCard.word}
                       style={{
-                        width: "140px",
-                        height: "105px",
+                        width: isDesk ? "235px" : "170px",
+                        height: isDesk ? "160px" : "120px",
                         objectFit: "contain",
                       }}
                     />
@@ -452,10 +625,10 @@ export async function GET(req: NextRequest) {
           {showQuote && (
             <div
               style={{
-                marginTop: showVocab ? "0px" : "auto",
+                marginTop: (showVocab || showCalendar) ? "0px" : "auto",
                 border: "3px solid #000000",
                 borderRadius: "10px",
-                padding: "20px 24px",
+                padding: isDesk ? "16px 20px" : "18px 22px",
                 display: "flex",
                 flexDirection: "column",
                 backgroundColor: "#ffffff",
@@ -464,12 +637,12 @@ export async function GET(req: NextRequest) {
               <div
                 style={{
                   display: "flex",
-                  fontSize: "16px",
+                  fontSize: isDesk ? "16px" : "15px",
                   fontWeight: 900,
                   letterSpacing: "1.5px",
                   textTransform: "uppercase",
                   color: "#000000",
-                  marginBottom: "8px",
+                  marginBottom: "6px",
                 }}
               >
                 💡 TÂM THẾ HÔM NAY
@@ -477,9 +650,9 @@ export async function GET(req: NextRequest) {
               <div
                 style={{
                   display: "flex",
-                  fontSize: "23px",
+                  fontSize: isDesk ? "25px" : "22px",
                   fontStyle: "italic",
-                  lineHeight: "1.4",
+                  lineHeight: "1.35",
                   color: "#000000",
                   fontFamily: "serif",
                   fontWeight: 700,
@@ -496,10 +669,10 @@ export async function GET(req: NextRequest) {
               display: "flex",
               justifyContent: "space-between",
               alignItems: "center",
-              marginTop: "24px",
-              paddingTop: "14px",
+              marginTop: "auto",
+              paddingTop: "12px",
               borderTop: "2px solid #999999",
-              fontSize: "17px",
+              fontSize: isDesk ? "17px" : "15px",
               color: "#333333",
               fontWeight: 800,
             }}

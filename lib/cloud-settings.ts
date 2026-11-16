@@ -4,6 +4,9 @@ export interface CloudSettings {
   filterMode?: string;
   location?: string;
   showVocab?: boolean;
+  showCalendar?: boolean;
+  sizeMode?: "desk" | "standard";
+  resolution?: string;
   updatedAt?: string;
 }
 
