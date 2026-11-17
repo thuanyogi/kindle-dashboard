@@ -23,6 +23,10 @@ Hệ thống biến máy đọc sách **Kindle** thành màn hình để bàn th
 
 > *Lưu ý*: Nhớ vào trang Notion, mở bảng `Tasks` → Bấm `...` góc phải trên → **Add connection** → Chọn tên Integration bạn vừa tạo để cấp quyền đọc Task.
 
+Task trên Vercel cần `NOTION_API_KEY` riêng của ứng dụng; kết nối Notion trong trợ lý và bản xuất từ vựng đóng gói không tự cấp khóa này cho Vercel. Đặt khóa ở cấu hình bảo mật của Vercel, chia sẻ bảng Tasks với đúng integration, rồi triển khai lại để cấu hình có hiệu lực. Không lưu khóa trong mã nguồn hoặc gửi trong chat.
+
+Task được lấy mới mỗi lần xuất ảnh, loại `Done` từ truy vấn và đọc các trang còn lại trước khi áp dụng bộ lọc/số lượng đã chọn. Thiếu khóa hoặc lỗi Notion sẽ hiển thị lỗi trong phần công việc, phân biệt với danh sách rỗng; không thay bằng task mẫu. Bộ lọc ngày dùng giờ Việt Nam. Kiểm tra bằng `node tests/notion-tasks.test.mjs`.
+
 ---
 
 ## 📱 2. Cài đặt lên Kindle (Chỉ làm 1 lần)

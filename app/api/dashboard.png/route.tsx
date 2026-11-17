@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { NextRequest } from "next/server";
 import { solarToLunar } from "@/lib/lunar";
 import { fetchWeather, WeatherData } from "@/lib/weather";
-import { fetchNotionTasks, NotionTask } from "@/lib/notion";
+import { fetchNotionTasks, NotionTask, NotionTasksError } from "@/lib/notion";
 import { getCloudSettings } from "@/lib/cloud-settings";
 import { getWordOfTheDay } from "@/lib/vocab";
 
@@ -135,10 +135,13 @@ export async function GET(req: NextRequest) {
     }
 
     let tasks: NotionTask[] = [];
+    let taskError: string | null = null;
     try {
       tasks = await fetchNotionTasks(undefined, undefined, filterMode, limit);
-    } catch {
-      tasks = [];
+    } catch (error) {
+      taskError = error instanceof NotionTasksError
+        ? error.message
+        : "Không tải được công việc từ Notion. Vui lòng thử lại sau.";
     }
 
     return new ImageResponse(
@@ -311,7 +314,11 @@ export async function GET(req: NextRequest) {
             </div>
 
             <div style={{ display: "flex", flexDirection: "column", gap: isDesk ? "22px" : "18px" }}>
-              {tasks.length > 0 ? (
+              {taskError ? (
+                <div style={{ display: "flex", fontSize: isDesk ? "22px" : "20px", color: "#000000", marginTop: "10px", fontWeight: 800 }}>
+                  {taskError}
+                </div>
+              ) : tasks.length > 0 ? (
                 tasks.map((task, idx) => (
                   <div
                     key={idx}
