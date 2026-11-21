@@ -5,6 +5,7 @@ import { fetchWeather, WeatherData } from "@/lib/weather";
 import { fetchNotionTasks, NotionTask, NotionTasksError } from "@/lib/notion";
 import { getCloudSettings } from "@/lib/cloud-settings";
 import { getWordOfTheDay } from "@/lib/vocab";
+import { taskBadge, vietnamDateString } from "@/lib/task-deadline-label";
 
 import { SECTION_TITLES, sectionTitle } from "@/lib/dashboard-display-settings";
 
@@ -107,6 +108,10 @@ export async function GET(req: NextRequest) {
     const weekNumber = Math.ceil((pastDays + firstDayOfYear.getDay() + 1) / 7);
 
     const vocabCard = getWordOfTheDay(now);
+    // Yesterday's word (Vietnam calendar) for a one-line review under today's card.
+    const reviewCard = getWordOfTheDay(new Date(now.getTime() - 86400000));
+    const showReview = !!reviewCard && reviewCard.word !== vocabCard?.word;
+    const todayStr = vietnamDateString(now);
 
     let vocabImageDataUri: string | null = null;
     if (showVocab && vocabCard?.image) {
@@ -239,49 +244,6 @@ export async function GET(req: NextRequest) {
                 </div>
               )}
             </div>
-
-            {/* Year progress */}
-            {showProgress && (
-              <div
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                  marginTop: "14px",
-                  paddingTop: "12px",
-                  borderTop: "2px dashed #777777",
-                  fontSize: isDesk ? "19px" : "17px",
-                  fontWeight: 800,
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center", gap: "14px", flex: 1, marginRight: "24px" }}>
-                  <span style={{ display: "flex" }}>{`Năm ${vnTime.getFullYear()}: ${yearPct}%`}</span>
-                  <div
-                    style={{
-                      display: "flex",
-                      flex: 1,
-                      height: "14px",
-                      border: "1.5px solid #000000",
-                      borderRadius: "7px",
-                      backgroundColor: "#ffffff",
-                      overflow: "hidden",
-                    }}
-                  >
-                    <div
-                      style={{
-                        display: "flex",
-                        width: `${yearPct}%`,
-                        height: "100%",
-                        backgroundColor: "#000000",
-                      }}
-                    />
-                  </div>
-                </div>
-                <div style={{ display: "flex" }}>
-                  {`Còn ${daysLeft} ngày`}
-                </div>
-              </div>
-            )}
           </div>
 
           {/* Tasks */}
@@ -319,7 +281,9 @@ export async function GET(req: NextRequest) {
                   {taskError}
                 </div>
               ) : tasks.length > 0 ? (
-                tasks.map((task, idx) => (
+                tasks.map((task, idx) => {
+                  const badge = taskBadge(task, todayStr);
+                  return (
                   <div
                     key={idx}
                     style={{
@@ -345,26 +309,27 @@ export async function GET(req: NextRequest) {
                         {task.title}
                       </div>
                     </div>
-                    {task.tag && (
+                    {badge && (
                       <div
                         style={{
                           display: "flex",
                           fontSize: isDesk ? "18px" : "16px",
                           fontWeight: 800,
-                          backgroundColor: task.status === "Doing" ? "#000000" : "#d5d5ce",
-                          color: task.status === "Doing" ? "#f5f4ef" : "#000000",
+                          backgroundColor: badge.urgent ? "#000000" : "#d5d5ce",
+                          color: badge.urgent ? "#f5f4ef" : "#000000",
                           padding: "3px 12px",
                           borderRadius: "6px",
                           marginLeft: "16px",
                           flexShrink: 0,
-                          border: task.status === "Doing" ? "none" : "1.5px solid #000000",
+                          border: badge.urgent ? "none" : "1.5px solid #000000",
                         }}
                       >
-                        {task.tag}
+                        {badge.text}
                       </div>
                     )}
                   </div>
-                ))
+                  );
+                })
               ) : (
                 <div style={{ display: "flex", fontSize: isDesk ? "22px" : "20px", fontStyle: "italic", color: "#333333", marginTop: "10px", fontWeight: 700 }}>
                   Không có công việc nào cần xử lý. Thảnh thơi đọc sách! ☕
@@ -632,6 +597,43 @@ export async function GET(req: NextRequest) {
                   )}
                 </div>
               </div>
+
+              {/* Ôn từ hôm qua */}
+              {showReview && (
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "10px",
+                    marginTop: "12px",
+                    paddingTop: "10px",
+                    borderTop: "2px solid #e5e5e5",
+                    fontSize: isDesk ? "19px" : "17px",
+                    fontWeight: 800,
+                    color: "#111111",
+                  }}
+                >
+                  <span
+                    style={{
+                      display: "flex",
+                      border: "1.5px solid #000000",
+                      fontSize: isDesk ? "13px" : "11px",
+                      fontWeight: 900,
+                      padding: "1px 7px",
+                      borderRadius: "4px",
+                      letterSpacing: "0.5px",
+                      flexShrink: 0,
+                    }}
+                  >
+                    Ôn hôm qua
+                  </span>
+                  <span style={{ display: "flex", fontFamily: "serif", fontWeight: 900, flexShrink: 0 }}>{reviewCard.word}</span>
+                  <span style={{ display: "flex", color: "#333333" }}>{`— ${reviewCard.meaning}`}</span>
+                  {reviewCard.antonym && (
+                    <span style={{ display: "flex", color: "#555555", fontWeight: 700 }}>{`≠ ${reviewCard.antonym}`}</span>
+                  )}
+                </div>
+              )}
             </div>
           )}
 
@@ -693,12 +695,34 @@ export async function GET(req: NextRequest) {
               fontWeight: 800,
             }}
           >
-            <div style={{ display: "flex" }}>
-              {`Chu kỳ: 4 tiếng/lần • Vercel Serverless`}
-            </div>
-            <div style={{ display: "flex" }}>
-              {`Kindle Paperwhite 3 • Wi-Fi OFF • Pin bền`}
-            </div>
+            {showProgress ? (
+              <div style={{ display: "flex", alignItems: "center", gap: "14px", flex: 1 }}>
+                <span style={{ display: "flex" }}>{`Năm ${vnTime.getFullYear()}: ${yearPct}%`}</span>
+                <div
+                  style={{
+                    display: "flex",
+                    flex: 1,
+                    height: "10px",
+                    border: "1.5px solid #000000",
+                    borderRadius: "5px",
+                    backgroundColor: "#ffffff",
+                    overflow: "hidden",
+                  }}
+                >
+                  <div style={{ display: "flex", width: `${yearPct}%`, height: "100%", backgroundColor: "#000000" }} />
+                </div>
+                <span style={{ display: "flex" }}>{`Còn ${daysLeft} ngày`}</span>
+              </div>
+            ) : (
+              <div style={{ display: "flex", justifyContent: "space-between", flex: 1 }}>
+              <div style={{ display: "flex" }}>
+                {`Chu kỳ: 4 tiếng/lần • Vercel Serverless`}
+              </div>
+              <div style={{ display: "flex" }}>
+                {`Kindle Paperwhite 3 • Wi-Fi OFF • Pin bền`}
+              </div>
+              </div>
+            )}
           </div>
         </div>
       ),

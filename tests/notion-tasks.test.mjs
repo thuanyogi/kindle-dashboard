@@ -15,6 +15,8 @@ class FrozenDate extends Date {
   constructor(...args) { super(...(args.length ? args : ['2026-11-16T18:00:00Z'])); }
 }
 const notion = {};
+const deadline = {};
+vm.runInNewContext(compile('../lib/task-deadline-label.ts'), { exports: deadline, Date: FrozenDate, Intl });
 vm.runInNewContext(compile('../lib/notion.ts'), {
   exports: notion, process: { env }, Date: FrozenDate, Intl,
   fetch: async (url, options) => {
@@ -86,6 +88,7 @@ vm.runInNewContext(compile('../app/api/dashboard.png/route.tsx'), {
     if (name === '@/lib/lunar') return { solarToLunar: () => ({ formatted: '' }) };
     if (name === '@/lib/weather') return { fetchWeather: async () => null };
     if (name === '@/lib/vocab') return { getWordOfTheDay: () => null };
+    if (name === '@/lib/task-deadline-label') return deadline;
     if (name === '@/lib/dashboard-display-settings') return { SECTION_TITLES: {}, sectionTitle: () => 'Tasks' };
     throw new Error(`Unexpected import ${name}`);
   },
@@ -101,4 +104,6 @@ routeError = null;
 assert.match(await render(), /Không có công việc/);
 routeTasks = [{ id: 'real', title: 'Actual Notion task', status: 'Doing', dueDate: null }];
 assert.match(await render(), /Actual Notion task/);
+routeTasks = [{ id: 'late', title: 'Late task', status: 'Inbox', tag: 'Inbox', dueDate: '2026-11-15' }];
+assert.match(await render(), /Quá hạn 2 ngày/);
 console.log('PASS Notion errors, empty results, configured database, pagination, filters, Vietnam date and image task states');
