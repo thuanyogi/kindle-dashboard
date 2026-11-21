@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "name": "Bat tu cap nhat 4 gio va khi khoi dong",
+      "action": "/bin/sh /mnt/us/extensions/dashboard/schedule-control.sh enable",
+      "priority": -4,
+      "exitmenu": false,
+      "refresh": false,
+      "status": false,
+      "internal": "status Dang bat lich 4 gio. Cho thong bao roi Quit va khoa may."
+    },
+    {
+      "name": "Tat lich tu cap nhat",
+      "action": "/bin/sh /mnt/us/extensions/dashboard/schedule-control.sh disable",
+      "priority": -2,
+      "exitmenu": false,
+      "refresh": false
+    },
+    {
+      "name": "Xem va luu trang thai lich tu dong",
+      "action": "/bin/sh /mnt/us/extensions/dashboard/schedule-control.sh status",
+      "priority": -3,
+      "exitmenu": false,
+      "refresh": false,
+      "status": false,
+      "internal": "status Dang luu trang thai lich. Cho 5 giay, Quit roi cam USB."
+    },
+    {
+      "name": "Thu tu cap nhat khi ngu (1 lan)",
+      "action": "./wake-test.sh --refresh-on-wake",
+      "priority": -1,
+      "exitmenu": true,
+      "refresh": false
+    },
+    {
+      "name": "Lay ket qua thu danh thuc",
+      "action": "/bin/sh /mnt/us/extensions/dashboard/collect-wake-result.sh > /mnt/us/dashboard/wake-collector-launch.log 2>&1",
+      "priority": 0,
+      "exitmenu": false,
+      "refresh": false,
+      "status": false,
+      "internal": "status Dang lay nhat ky. Cho 5 giay, bam Quit roi cam USB."
+    },
+    {
+      "name": "Cap nhat Dashboard ngay",
+      "action": "./sync.sh",
+      "priority": 1,
+      "exitmenu": true,
+      "refresh": true
+    },
+    {
+      "name": "Thu danh thuc sau khi ngu (1 lan)",
+      "action": "./wake-test.sh",
+      "priority": 3,
+      "exitmenu": true,
+      "refresh": false
+    },
+    {
+      "name": "Kiem tra ket noi va lich cap nhat",
+      "action": "./diagnose.sh",
+      "priority": 2,
+      "exitmenu": true,
+      "refresh": true
+    }
+  ]
+}
