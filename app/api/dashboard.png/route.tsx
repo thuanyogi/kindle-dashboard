@@ -674,6 +674,8 @@ export async function GET(req: NextRequest) {
                   fontFamily: "serif",
                   fontWeight: 700,
                   textAlign: "center",
+                  maxWidth: "720px",
+                  alignSelf: "center",
                 }}
               >
                 {`“${quote}”`}
